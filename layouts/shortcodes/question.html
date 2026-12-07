@@ -1,4 +1,4 @@
-<div class="accordion-box">
+<div class="accordion-box"{{ with .Get "id" }} id="{{ . }}"{{ end }}>
   <button class="accordion">
     {{ .Get "question" }}
   </button>

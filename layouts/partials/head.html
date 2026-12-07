@@ -4,6 +4,12 @@
   <!-- Site Title changes according to current page . -->
   <title>{{ .Params.metatitle | default .Title }} | Safespring</title>
   <meta charset="utf-8">
+  {{- with .Params.translationGroup }}
+    {{- $languageCodes := dict "Se" "sv" "No" "no" "En" "en" "Dk" "da" }}
+    {{- range where site.RegularPages "Params.translationgroup" . }}
+      <link rel="alternate" hreflang="{{ index $languageCodes .Params.language }}" href="{{ .Permalink }}">
+    {{- end }}
+  {{- end }}
   <script src="https://cdn.cookietractor.com/cookietractor.js" data-lang='{{ if eq .Params.language "En"}}en-GB{{else if eq .Params.language "No"}}nb-NO{{else if eq .Params.language "Dk"}}da-DK{{else}}sv-SE{{end}}' data-id="17d1053b-7aec-41f1-b5b5-673ec4739d5a"defer></script> 
   <link rel="preload" as="image" href="/img/logos/safespring_logotype_blue_svg.svg" fetchpriority="high" type="image/svg+xml" importance="high">
   {{ $bg := replaceRE "^/+" "" (.Params.background | default "safespring-blue-fade2.svg") }}
