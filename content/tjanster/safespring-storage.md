@@ -74,9 +74,13 @@ När du ser [vårt webbinarium om fysisk säkerhet](/webinar/ta-kontroll/fysisk-
 
 {{< distance >}}
 
-## Vad kostar S3-lagring? {#pris}
+## S3-lagring från 350 kr per TB för 30 dagar {#pris}
 
-För 30 dagars lagring kostar Standard **500 kr per TB** och Archive **350 kr per TB**, exklusive moms. Trafik till och från våra infrastrukturtjänster ingår.
+Det priset gäller **Archive**, som passar för större filer som du sällan hämtar, till exempel en extra säkerhetskopia.
+
+För data som dina applikationer använder ofta kostar **Standard 500 kr per TB** för samma period.
+
+Priserna är exklusive moms. Trafik till och från våra infrastrukturtjänster ingår.
 
 [Se prislistan för Storage](/pris/#safespring-storage-s3)
 
