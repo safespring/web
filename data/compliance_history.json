@@ -32,9 +32,9 @@
       "source_sha256": "6176795680169e5f25e11a87ccf719bdb1fb0312a0f6698799ad0e762e1f8cad"
     },
     "compliance/support_process.md": {
-      "author_date": "2026-11-24T10:37:02+01:00",
-      "commit": "df12a5f8ef9a80df7f045cd6422ba366d74b4863",
-      "source_sha256": "1883b09e3ce6b37a44c115bfa05958c8acb9306648fcdb8ac4d537d15e61b99e"
+      "author_date": "2026-12-07T09:46:59+01:00",
+      "commit": "236306f17da06d12739be3378eb99f8ea1f3af70",
+      "source_sha256": "faffb98dbb9ab635895fad22ea5c5b70d50263418cfffeea0d363f88b8e5aa12"
     }
   }
 }
