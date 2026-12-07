@@ -46,8 +46,15 @@ Ja, vi erbjuder PUB-avtal eller DPA. För att få en kopia av dokumentet, vänli
 Vi har tillgång till tre säkra datacenter, två belägna i Stockholm (STO1 och STO2) och ett i Oslo (OSL1), så att våra kunder kan välja den geografiska plats som passar deras behov bäst.
 {{% /question %}}
 
-{{% question question="Vilken tillgänglighet garantierar ni?" %}}
-Safespring strävar efter att alltid erbjuda högsta möjliga tillgänglighet för våra tjänster. Vi lämnar en Service Level Agreement (SLA) på 99.9% upptid. Tillgängligheten beräknas enligt Uptime Institute's definition. För mer information, kontakta oss och fråga efter vårt SLA.
+{{% question question="Vilken tillgänglighet garanterar ni?" %}}
+Vårt SLA anger tillgänglighetsmål per kalendermånad för respektive tjänst:
+
+- Compute (IaaS), nätverk och blocklagring: **99,99 %**.
+- Kubernetes kontrollplan: **99,95 %**.
+- Objektlagring (S3): **99,95 %**.
+- Backup: **99,9 %**.
+
+Kubernetes-målet gäller kontrollplanet. Workernoder omfattas av Compute-målet. Nivåerna är inte en garanti för tillgängligheten i kundens kompletta applikation. Läs vårt [Service Level Agreement](/compliance/service_level_agreement/) för omfattning, mätning, undantag och kompensation.
 {{% /question %}}
 
 {{% question question="Har ni en policy för informationssäkerhet?" %}}
@@ -141,7 +148,7 @@ Ja, vi har ett separat nätverk för administration av virtuella hostar för att
 {{% /question %}}
 
 {{% question question="Vad ingår i er SLA (Service Level Agreement)?" %}}
-Vi erbjuder en SLA på 99.9%. Det innebär att vi garanterar en tillgänglighet på 99.9% för våra tjänster. Detta är kopplat till våra SLA-villkor.
+Vårt [Service Level Agreement](/compliance/service_level_agreement/) beskriver vilka tjänster som omfattas, deras tillgänglighetsmål per kalendermånad, hur avbrott mäts och vilken ekonomisk kompensation kunden kan begära om målen inte uppfylls. Där framgår också undantagen, bland annat planerat underhåll och hårdvarufel som påverkar en enskild compute-värd. Kunden ansvarar för att övervaka sina egna instanser och säkerställa att tjänsterna fungerar efter ett avbrott. Kontaktvägar, prioritering och svarstider finns i vår [supportprocess](/compliance/support_process/).
 {{% /question %}}
 
 </div></div>

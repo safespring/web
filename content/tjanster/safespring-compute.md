@@ -36,7 +36,7 @@ megamenu: "yes"
     {{< icon-block icon="fa-solid fa-lock-open" text="No vendor lock-in" link="" color="#195F8C" >}}
     {{< icon-block icon="fa-solid fa-chart-line" text="Skalbar infrastruktur" link="" color="#3C9BCD" >}}
     {{< icon-block icon="fa-solid fa-code" text="Open source" link="" color="#3C9BCD" >}}
-    {{< icon-block icon="fa-solid fa-cloud-upload-alt" text="99,9% tillgänglighet" link="" color="#32cd32" >}}
+    {{< icon-block icon="fa-solid fa-cloud-upload-alt" text="99,99 % enligt SLA" link="#tillganglighet-och-sla" color="#32cd32" >}}
 {{< /icon-block-container >}}
 
 
@@ -47,6 +47,10 @@ Safespring Compute ger organisationer en flexibel infrastrukturplattform för vi
 {{< /ingress >}}
 
 Med Safespring kan du skapa, starta och stoppa virtuella maskiner med bara några få enkla steg. Det är enkelt att anpassa efter dina behov tack vare vår självbetjäning och fullständiga automation.
+
+### Tillgänglighet och SLA {#tillganglighet-och-sla}
+
+Compute (IaaS), nätverk och blocklagring har ett tillgänglighetsmål på **99,99 % per kalendermånad**, enligt Safesprings [Service Level Agreement](/compliance/service_level_agreement/). Avtalet beskriver mätning, undantag och kompensation. Bland annat undantas hårdvarufel som påverkar en enskild compute-värd. Kunden ansvarar för applikationens redundans och för att övervaka sina egna instanser.
 
 ### Din data är GDPR säker
 

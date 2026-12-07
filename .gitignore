@@ -14,3 +14,6 @@ __pycache__/
 
 deploy/.kubeconfig
 /.playwright-cli
+/previews
+/deploy
+/deploy

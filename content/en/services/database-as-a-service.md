@@ -8,10 +8,9 @@ cardorder: "5"
 date: 2022-04-29T11:58:58+01:00
 draft: false
 section: "DBaaS"
-toplogo: "severalninses-logo.png"
-intro: "Managed PostgreSQL, MySQL, MariaDB and Valkey databases on Safespring infrastructure. Severalnines provides the service, and your agreement is with Severalnines."
-cardintro: "Managed databases from Severalnines on Safespring infrastructure."
-background: "safespring-background-dbaas.svg"
+intro: "Managed PostgreSQL, MySQL, MariaDB and Valkey databases on Safespring infrastructure."
+cardintro: "Managed databases on Safespring infrastructure."
+background: "safespring-dbaas-1.svg"
 card: ""
 socialmedia: "safespring_social_01.jpg"
 sidebarlinkname: "Contact Safespring"
@@ -36,14 +35,14 @@ darkmode: "off"
 {{< /icon-block-container >}}
 
 {{< ingress >}}
-Let Severalnines run your databases on Safespring infrastructure.
+Create and manage databases for your applications, with monitoring, backups and recovery in one service.
 {{< /ingress >}}
 
-With CCX Cloud, you can create and manage PostgreSQL, MySQL, MariaDB and Valkey databases. The service is built on Severalnines' ClusterControl platform and brings together monitoring, backups and recovery.
+You can choose from PostgreSQL, MySQL, MariaDB and Valkey.
 
-### Who is responsible for what?
+### Operations and support
 
-Safespring provides the infrastructure on which the databases run. Severalnines provides and manages the database service. Your agreement is with Severalnines and sets out the terms for support and service levels.
+Your databases run on Safespring infrastructure. Your agreement sets out the support and service levels you can expect.
 
 Want to know how the service fits your environment? Contact Safespring to discuss your database needs.
 
@@ -53,15 +52,15 @@ Want to know how the service fits your environment? Contact Safespring to discus
 
 ### Monitoring and backups
 
-Monitor database status and resource-intensive queries in CCX. The service supports backups and recovery, so you can plan how to protect and restore your data.
+Check the status of your databases and see which queries use the most resources. The service supports backups and recovery, so you can plan how to protect and restore your data.
 
 ### High availability and scaling
 
-CCX supports automatic fault handling and recovery, as well as adding or removing replicas. Configure the service to suit your database type and availability requirements.
+The service supports automatic fault handling and recovery. You can also add or remove replicas. Configure the service to suit your database type and availability requirements.
 
 ### Access and security
 
-Manage database users and permissions in CCX. Firewall features help you control which connections are allowed.
+Manage database users and permissions. Firewall features help you control which connections are allowed.
 
 ## Price
 
@@ -69,4 +68,4 @@ Prices are converted from USD and shown per node per hour, excluding VAT.
 
 {{< ccx-pricing >}}
 
-{{% horisontal-card image="/img/graphics/safespring-image.svg" link="/en/services/compute/" linktext="Read about Safespring Compute" cardtitle="The infrastructure behind the database service" text="CCX Cloud from Severalnines runs on Safespring infrastructure. Learn more about Safespring Compute, which underpins the service." %}}
+{{% horisontal-card image="/img/graphics/safespring-image.svg" link="/en/services/compute/" linktext="Read about Safespring Compute" cardtitle="The infrastructure behind the database service" text="Your databases run on Safespring Compute." %}}

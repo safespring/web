@@ -99,8 +99,9 @@ Maximera potentialen hos dina maskininlärnings- och AI-projekt genom att lägga
 
 ## Support och tillgänglighet
 
-Denna tjänst kan levereras med en tillgänglighet på upp till 99,9 procent under förutsättning att kunden följer våra krav på datacenter-specifikationer och gränser för användning av kapacitet. Detaljer om detta ingår i standardkontraktet som blir känt under försäljningsprocessen.
-Utöver detta gäller standardstödprocessen som beskrivs i [Safesprings dokumentation](https://docs.safespring.com/service/policies).
+Tillgänglighetsnivå och förutsättningar för Safespring On-Premise Cloud anges i tjänsteavtalet. De omfattar bland annat krav på kundens datacenter och användning av kapacitet. Villkoren gås igenom under försäljningsprocessen.
+
+Supporten följer Safesprings [supportprocess](/compliance/support_process/).
 
 ### Kundens ansvar
 Kunderna ansvarar för att övervaka sina egna instanser och säkerställa att deras tjänster fungerar efter ett avbrott. Kunden ansvarar för följande:
