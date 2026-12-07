@@ -144,21 +144,3 @@ E-mail: End of next business day.
 ### Resolution Time
 In a coming software update.
 {{% /note %}}
-
-## Contact information
-
-{{< contact 
-    picture="rob.webp" 
-    title="Head of Engineering" 
-    name="Rob Haverkamp" 
-    phone="+31 637 17 46 61" 
-    email="rob.haverkamp@safespring.com" 
->}}
-
-{{< contact 
-    picture="johan.webp" 
-    title="CEO" 
-    name="Johan Harrysson" 
-    phone="+46 708 37 55 66" 
-    email="johan.harrysson@safespring.com" 
->}}

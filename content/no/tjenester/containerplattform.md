@@ -49,6 +49,8 @@ Ingeniørteamet får et Kubernetes-miljø uten å drifte kontrollplanet. Virksom
 
 Safespring Kubernetes Engine setter tjenestegrensen før det første clusteret opprettes. Safespring drifter kontrollplanet. Deres team oppretter clustere i portalen og eier deretter workloads og applikasjonskonfigurasjon inne i clusteret. API-basert clusterprovisionering er under utvikling.
 
+Kubernetes-kontrollplanet har et tilgjengelighetsmål på **99,95 % per kalendermåned**. Workernoder omfattes av Compute-målet på **99,99 %**. Målene gjelder tjenestene som er definert i vår [Service Level Agreement](/compliance/service_level_agreement/), med avtalens målemetode og unntak. De er ikke en garanti for tilgjengeligheten til kundens komplette applikasjon.
+
 {{% custom-card image="/img/graphics/safespring-image.svg" cardtitle="Hva dette betyr i praksis" %}}
 Tjenesten inneholder:
 

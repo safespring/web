@@ -49,6 +49,8 @@ Engineering teams get a Kubernetes environment without operating the control pla
 
 Safespring Kubernetes Engine sets a service boundary before the first cluster is created. Safespring runs the control plane. Your team creates clusters in the portal and then owns the workloads and application configuration inside the cluster. API-based cluster provisioning is under development.
 
+The Kubernetes control plane has a **99.95% monthly uptime objective**. Worker nodes are governed by the **99.99% Compute objective**. These objectives apply to the services defined in our [Service Level Agreement](/compliance/service_level_agreement/), subject to its measurement rules and exclusions. They do not guarantee the availability of the customer's complete application.
+
 {{< custom-card-logo image="/img/graphics/safespring-cloud.webp" logo="/img/graphics/safespring-byline-blue.svg" logoAlt="Safespring logo" cardtitle="What this means in practice" >}}
 The service includes:
 

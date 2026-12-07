@@ -275,21 +275,21 @@
       "instance": "Instans",
       "price_heading": "Ca SEK/nod/timme",
       "price_note": "Ungefärligt pris, exklusive moms. Omräknat från USD med genomsnittlig dagskurs 19 september–18 oktober 2026.",
-      "table_label": "Ungefärliga nodpriser för CCX Cloud på Safespring, exklusive moms"
+      "table_label": "Ungefärliga nodpriser för databastjänsten, exklusive moms"
     },
     "en": {
       "currency": "EUR",
       "instance": "Instance",
       "price_heading": "Approx. EUR/node/hour",
       "price_note": "Approximate price, excluding VAT. Converted from USD using the average daily exchange rate for 19 September–18 October 2026.",
-      "table_label": "Approximate node prices for CCX Cloud on Safespring, excluding VAT"
+      "table_label": "Approximate prices per node for the database service, excluding VAT"
     },
     "nb": {
       "currency": "NOK",
       "instance": "Instans",
       "price_heading": "Ca. NOK/node/time",
       "price_note": "Omtrentlig pris, ekskl. mva. Omregnet fra USD med gjennomsnittlig dagskurs 19. september–18. oktober 2026.",
-      "table_label": "Omtrentlige nodepriser for CCX Cloud på Safespring, ekskl. mva."
+      "table_label": "Omtrentlige priser per node for databasetjenesten, ekskl. mva."
     },
     "da": {
       "currency": "DKK",

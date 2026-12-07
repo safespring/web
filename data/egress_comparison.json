@@ -1,0 +1,118 @@
+{
+  "verified_on": "2026-11-11",
+  "verified_label": "11 november 2026",
+  "providers": [
+    {
+      "id": "safespring",
+      "name": "Safespring",
+      "product": "Våra egna infrastrukturtjänster",
+      "monthly_usd": 0,
+      "amount_label": "0",
+      "scope": "Inkommande och utgående trafik ingår i priset för våra egna infrastrukturtjänster.",
+      "calculation": "Trafikavgift: 0 kr, oavsett volymen i det här exemplet. Servrar och lagring debiteras separat.",
+      "source": "/pris/#nätverk",
+      "source_label": "Våra priser"
+    },
+    {
+      "id": "hetzner",
+      "name": "Hetzner",
+      "product": "Cloud CPX02 · Tyskland eller Finland",
+      "monthly_usd": 36,
+      "amount_label": "36",
+      "scope": "50 TB under en hel månad. 20 TB per server ingår. Vi använder Hetzners USD-listpris: 1,20 USD per extra TB.",
+      "calculation": "(50 − 20) × 1,20 = 36 USD.",
+      "source": "https://www.hetzner.com/cloud/regular-performance/",
+      "source_label": "Hetzners priser",
+      "additional_source": "https://www.hetzner.com/_resources/app/data/bench/cloud_data.json",
+      "additional_source_label": "Kalkylatorns prisdata"
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle",
+      "product": "OCI · Europa",
+      "monthly_usd": 350,
+      "amount_label": "350",
+      "scope": "51 200 GB enligt prislistans volymenheter. De första 10 240 GB ingår; därefter 0,0085 USD/GB.",
+      "calculation": "(51 200 − 10 240) × 0,0085 = 348,16 USD, avrundat till cirka 350 USD.",
+      "source": "https://www.oracle.com/cloud/price-list/#networking",
+      "source_label": "Oracles priser",
+      "additional_source": "https://www.oracle.com/a/ocom/docs/cloudestimator2/data/products.json?ver=509",
+      "additional_source_label": "Kalkylatorns prissteg (B88327)"
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "product": "Basic Droplet · 1 GiB RAM, 1 vCPU",
+      "monthly_usd": 500,
+      "amount_label": "500",
+      "scope": "51 200 GiB (50 TiB) under en hel månad. Den valda instansen bidrar med 1 000 GiB till teamets gemensamma trafikpott; därefter 0,01 USD/GiB.",
+      "calculation": "(51 200 − 1 000) × 0,01 = 502 USD, avrundat till cirka 500 USD.",
+      "source": "https://www.digitalocean.com/pricing/droplets",
+      "source_label": "DigitalOceans priser",
+      "additional_source": "https://docs.digitalocean.com/platform/billing/bandwidth/",
+      "additional_source_label": "Trafikvillkor"
+    },
+    {
+      "id": "alibaba",
+      "name": "Alibaba Cloud",
+      "product": "EIP/ECS via CDT · Frankfurt, BGP Multi-ISP",
+      "monthly_usd": 3410,
+      "amount_label": "3 410",
+      "scope": "51 200 GB enligt prislistans volymenheter. Kontots fria 200 GB utanför Kina är tillgängliga. Första 10 240 GB efter frikvoten kostar 0,074 USD/GB, därefter 0,065 USD/GB i det aktuella steget.",
+      "calculation": "10 240 × 0,074 + (51 200 − 200 − 10 240) × 0,065 = 3 407,16 USD, avrundat till cirka 3 410 USD.",
+      "source": "https://www.alibabacloud.com/help/en/cdt/internet-data-transfers",
+      "source_label": "Alibabas priser",
+      "additional_source": "https://www.alibabacloud.com/help/en/cdt/product-overview/terms",
+      "additional_source_label": "Volymenheter och beräkning"
+    },
+    {
+      "id": "azure",
+      "name": "Azure",
+      "product": "Europa · Microsoft Premium Global Network",
+      "monthly_usd": 4180,
+      "amount_label": "4 180",
+      "scope": "50 000 GB enligt Azures definition av 50 TB. Första 100 GB är fria, nästa 10 000 GB kostar 0,087 USD/GB och resterande volym 0,083 USD/GB.",
+      "calculation": "10 000 × 0,087 + 39 900 × 0,083 = 4 181,70 USD, avrundat till cirka 4 180 USD.",
+      "source": "https://azure.microsoft.com/en-us/pricing/details/bandwidth/",
+      "source_label": "Azures priser"
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "product": "EC2 · Stockholm till internet",
+      "monthly_usd": 4400,
+      "amount_label": "4 400",
+      "scope": "51 200 GB enligt AWS volymenheter. Kontots gemensamma 100 GB-frikvot är tillgänglig. Första betalda steget kostar 0,09 USD/GB, därefter 0,085 USD/GB i det aktuella steget.",
+      "calculation": "10 240 × 0,09 + (51 200 − 100 − 10 240) × 0,085 ≈ 4 395 USD, avrundat till cirka 4 400 USD. Frikvotens placering i prisstegen kan påverka beloppet med cirka 0,50 USD.",
+      "source": "https://aws.amazon.com/ec2/pricing/on-demand/",
+      "source_label": "AWS priser",
+      "additional_source": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/useconsolidatedbilling-effective.html",
+      "additional_source_label": "Volymsteg och enheter"
+    },
+    {
+      "id": "google",
+      "name": "Google Cloud",
+      "product": "Compute Engine · Stockholm till Europa, Premium Tier",
+      "monthly_usd": 4410,
+      "amount_label": "4 410",
+      "scope": "51 200 GiB (50 TiB). Ingen fri volym i detta Stockholmsexempel. Första 1 024 GiB kostar 0,12 USD/GiB, nästa 9 216 GiB 0,11 och återstående 40 960 GiB 0,08.",
+      "calculation": "1 024 × 0,12 + 9 216 × 0,11 + 40 960 × 0,08 = 4 413,44 USD, avrundat till cirka 4 410 USD. Välj Stockholm i prislistans regionväljare.",
+      "source": "https://cloud.google.com/vpc/network-pricing",
+      "source_label": "Googles priser"
+    },
+    {
+      "id": "ibm",
+      "name": "IBM Cloud",
+      "product": "Classic VSI · Europa, standardkvot",
+      "monthly_usd": 4480,
+      "amount_label": "4 480",
+      "scope": "Vi räknar med 50 000 GB för en månadsdebiterad instans med publik anslutning. Standardkvoten är 250 GB, därefter 0,09 USD/GB. Inget extra trafikpaket är valt.",
+      "calculation": "(50 000 − 250) × 0,09 = 4 477,50 USD, avrundat till cirka 4 480 USD.",
+      "note": "Med tillvalet 20 000 GB för 999 USD blir samma trafikvolym i stället 3 699 USD. Stapeln visar standardkvoten, inte det billigaste trafikpaketet.",
+      "source": "https://cloud.ibm.com/docs/bandwidth-metering?topic=bandwidth-metering-faqs",
+      "source_label": "IBMs trafikpriser",
+      "additional_source": "https://cloud.ibm.com/docs/virtual-servers?topic=virtual-servers-ordering-vs-public",
+      "additional_source_label": "Villkor för månadsinstanser"
+    }
+  ]
+}

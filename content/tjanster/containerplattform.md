@@ -72,6 +72,8 @@ Safespring Kubernetes Engine passar särskilt bra när ni:
 
 Safespring Kubernetes Engine sätter tjänstegränsen innan det första klustret skapas. Safespring driver kontrollplanet. Ert team skapar kluster i portalen och äger sedan workloads och applikationskonfiguration inne i klustret. API-baserad klusterprovisionering är under utveckling.
 
+Kubernetes kontrollplan har ett tillgänglighetsmål på **99,95 % per kalendermånad**. Workernoder omfattas av Compute-målet på **99,99 %**. Målen gäller de tjänster som beskrivs i vårt [Service Level Agreement](/compliance/service_level_agreement/), med dess mätmetod och undantag. De är inte en garanti för tillgängligheten i kundens kompletta applikation.
+
 {{< custom-card-logo image="/img/graphics/safespring-cloud.webp" logo="/img/graphics/safespring-byline-blue.svg" cardtitle="Vad det här betyder i praktiken" >}}
 Tjänsten innehåller:
 
