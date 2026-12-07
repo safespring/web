@@ -1,41 +1,35 @@
 <script>
-var acc = document.getElementsByClassName("accordion");
-var i;
-
-for (i = 0; i < acc.length; i++) {
-  acc[i].addEventListener("click", function() {
-    this.classList.toggle("accordion-active");
-    var panel = this.nextElementSibling;
-    if (panel.style.maxHeight) {
-      panel.style.maxHeight = null;
-      panel.style.marginBottom = 0 + "px";
-    } else {
-      panel.style.maxHeight = panel.scrollHeight + "px";
-      panel.style.marginBottom = 10 + "px";
-    }
+document.querySelectorAll('.accordion').forEach(button => {
+  button.setAttribute('aria-expanded', 'false');
+  button.addEventListener('click', () => {
+    const expanded = button.classList.toggle('accordion-active');
+    const panel = button.nextElementSibling;
+    button.setAttribute('aria-expanded', String(expanded));
+    panel.style.maxHeight = expanded ? panel.scrollHeight + 'px' : '';
+    panel.style.marginBottom = expanded ? '10px' : '0px';
   });
-}
+});
 
-function openAccordion(id) {
-  var accordionBox = document.getElementById(id);
-  if (accordionBox) {
-    var button = accordionBox.getElementsByClassName("accordion")[0];
-    if (button) {
-      button.click();
-      accordionBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
-
-    }
+function openLinkedAccordion() {
+  let id = location.hash.slice(1);
+  if (!id) return;
+  try {
+    id = decodeURIComponent(id);
+  } catch {
+    // An id may contain a literal percent sign.
   }
+  const box = document.getElementById(id);
+  if (!box || !box.classList.contains('accordion-box')) return;
+  const button = box.querySelector('.accordion');
+  if (button && !button.classList.contains('accordion-active')) button.click();
 }
 
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function (e) {
-    var targetId = this.getAttribute('href').substr(1);
-    var targetElement = document.getElementById(targetId);
-    if (targetElement && targetElement.classList.contains('accordion-box')) {
-      e.preventDefault();
-      openAccordion(targetId);
-    }
+document.addEventListener('DOMContentLoaded', openLinkedAccordion);
+window.addEventListener('hashchange', openLinkedAccordion);
+// Following the current fragment again does not fire hashchange.
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', () => {
+    if (link.hash === location.hash) openLinkedAccordion();
   });
 });
 </script>

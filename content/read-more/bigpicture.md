@@ -28,3 +28,5 @@ Our services are available for procurement through the OCRE (Open Clouds for Res
 {{% accordion title="GDPR Compliant Services" %}}
 As a fully Swedish company, Safespring operates from Swedish data centers. Our services are fully GDPR compliant, ensuring that your project will meet the stringent data protection requirements set by the European Union.
 {{% /accordion %}}
+
+{{< accordion-script >}}

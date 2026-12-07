@@ -1,108 +1,107 @@
 ---
-title: "Safespring S3: Scalable, and high-performance object storage"
+title: "S3 storage in Sweden and Norway"
+metatitle: "S3 storage in Sweden and Norway"
+intro: "S3-compatible object storage in Stockholm and Oslo. Store application files, lock an extra backup copy or archive large files in Stockholm."
+cardintro: "S3-compatible object storage for applications, archives and extra backup copies."
 language: "En"
+documentation: "Storage"
 cardtitle: "Storage"
+megamenutitle: "Storage"
 cardicon: "fak fa-safespring-s3"
 cardcolor: "#f4670f"
 cardorder: "4"
 date: 2024-09-20T10:50:10+02:00
 draft: false
-intro: "Cloud-based storage is provided from secure data centers in the nordics and is based on the market-leading Ceph storage technology."
-cardintro: "Scalable object storage with control, performance, and Nordic operations."
 background: "safespring-storage-background.svg"
 form: "no"
-sidebarlinkname: "Get started"
+distanceContactAnchor: false
+translationGroup: storage
+sidebarlinkname: "Contact us about S3"
 sidebarlinkurl: "#contact"
-sidebarlinkname2: "Price for Storage"
+sidebarlinkname2: "Storage pricing"
 sidebarlinkurl2: "/en/price/#safespring-storage-s3"
 section: "Public Cloud"
-documentation: "Storage"
 socialmedia: "/safespring-start.jpg"
+sidebarimage: "safespring-fredric.webp"
+sidebartext: "I’m Fredric Wallsten. If you have questions about Storage, get in touch."
+sidebarphone: "+46855107370"
+sidebarmail: "hello@safespring.com"
 megamenu: "yes"
 ---
 
+{{< icon-block-horisontal icon="fa-solid fa-layer-group" color="#3C9BCD" text="S3 Standard for applications" description="For data you read or write frequently." link="#standard" >}}
 
-{{< icon-block-container >}}
-    {{< icon-block icon="fa-solid fa-shield-alt" text="European Security" link="" color="#32cd32">}}
-    {{< icon-block icon="fa-solid fa-layer-group" text="Scalable Storage" link="" color="#417DA5">}}
-    {{< icon-block icon="fa-solid fa-tachometer-alt" text="High Performance" link="" color="#3C9BCD">}}
-    {{< icon-block icon="fa-kit fa-safespring-s3" text="S3 Compatibile" link="" color="#3C9BCD">}}
-    {{< icon-block icon="fa-solid fa-sync-alt" text="High Availability" link="" color="#FA690F">}}
-    {{< icon-block icon="fa-solid fa-dollar-sign" text="Cost Effective" link="" color="#32cd32">}}
-{{< /icon-block-container >}}
+{{< icon-block-horisontal icon="fa-solid fa-box-archive" color="#3C9BCD" text="S3 Archive for long-term storage" description="For large files you rarely retrieve." link="#archive" >}}
 
-{{< ingress >}}
-Discover the power of Safespring Storage — an S3-compatible object storage solution designed to meet the demands of European organisations. With a focus on compliance, scalability, and performance, Safespring Storage provides a reliable foundation for your data storage needs.
-{{< /ingress >}}
-
-With **data encryption**, you can safeguard your data with end-to-end encryption, ensuring integrity and confidentiality during transit and at rest. Our **object locking** feature protects your critical data from accidental deletion or ransomware attacks by making objects immutable for a specified period.
-
-Cloud native applications rely on low-latency data retrieval and high-speed transfers. Our **optimized transfers** enable efficient data handling through performance optimizations like parallel uploads and multipart transfers. 
-
-Additionally, our solution provides easy integration with existing S3 tools and applications, eliminating the need for modifications. With wide application support, Safespring Storage is compatible with popular software like Veeam Backup, Nextcloud, Cyberduck, and more.
-
-
-## Safespring Storage comes in two versions
-Do your application need high speed access to the stored data or are you looking for a long-term storage solution for an offsite-backup?
-
-{{< icon-block-horisontal icon="fa-solid fa-rabbit-running" color="#3C9BCD" text="S3 Standard Storage" description="Our default low latency, high-performance S3 service. Optimized for applications that require fast and reliable data access." >}}
-{{< icon-block-horisontal icon="fa-solid fa-boxes-packing" color="#3C9BCD" text="S3 Archive Storage" description="A cost-effective S3 service designed for archiving purposes, ideal for storing larger objects that are written once and read occasionally." >}}
-
-## Key features
-
-1. No traffic cost is charged from the service, what is called egress-cost and ingress-cost.
-1. Safespring Storage prioritizes your data security. With features like Object Locking and ACLs, you have full control over your data's accessibility and protection.
-2. Only pay for the storage you use. Safespring Storage offers [flexible pricing](/en/price/#safespring-storage-s3) models that can be tailored to your specific needs, providing cost savings as you scale.
-3. Our expert customer experience team is available to assist you with any questions or issues, ensuring a smooth experience with Safespring Storage.
-
-### Use cases
-
-#### Content Storage and Distribution
-
-Store and distribute large media files, documents, and other digital assets efficiently to your global audience. Use Safespring Storage as a media server to stream video over HLS. Safespring uses our own services. [This webinar is streamed from Safespring Storage](/webinar/safespring-partner-webinar-elastisys-1/).
-
-#### Big Data Analytics
-
-Leverage Safespring Storage for storing large datasets required for analytics and machine learning applications. Read more about how [SciLifeLab uses Safespring to reasearch life science](http://localhost:1313/en/services/case/scilifelab/).
-
-#### Data Backup and Recovery
-
-Read our [guide to immutable object storage](/en/whitepaper/immutable-storage/) for more about object locking and backups.
-
-Our Backup service uses Safesprings Storage as a base to securely back up your critical data and ensure quick recovery in case of disasters or data loss events.
-
-#### Compliance and Archiving
-
-Meet regulatory compliance requirements by securely storing and archiving data with immutability and audit capabilities.
-
-## Get started with our configuration guides
-
-{{< icon-block-small-container >}}
-    {{< icon-block-small icon="fa-solid fa-terminal" text="s3fs" link="https://docs.safespring.com/storage/howto/configs/s3fs/" color="#32cd32">}}
-    {{< icon-block-small icon="fa-solid fa-cloud" text="CloudBerry" link="https://docs.safespring.com/storage/howto/configs/cloudberry/" color="#417DA5">}}
-    {{< icon-block-small icon="fa-solid fa-duck" text="CyberDuck" link="https://docs.safespring.com/storage/howto/configs/cyberduck/" color="#3C9BCD">}}
-    {{< icon-block-small icon="fa-solid fa-duck" text="Duck CLI" link="https://docs.safespring.com/storage/howto/configs/duck-cli/" color="#3C9BCD">}}
-    {{< icon-block-small icon="fa-solid fa-server" text="MinIO Client" link="https://docs.safespring.com/storage/howto/configs/minio-client/" color="#FA690F">}}
-    {{< icon-block-small icon="fa-solid fa-cloud-upload-alt" text="AWS-CLI" link="https://docs.safespring.com/storage/howto/configs/aws-cli/" color="#32cd32">}}
-    {{< icon-block-small icon="fa-solid fa-cloud" text="NextCloud" link="https://docs.safespring.com/storage/howto/configs/nextcloud-s3/" color="#32cd32">}}
-{{< /icon-block-small-container >}}
-
-## Frequently Asked Questions
-
-{{% question question="What is Object Locking and how does it protect my data?" %}}
-Object Locking is a feature that allows you to make objects immutable for a specified period, preventing them from being deleted or overwritten. This protects your data from accidental deletions and ransomware attacks.
-{{% /question %}}
-
-{{% question question="Is Safespring Storage compatible with my existing S3 tools?" %}}
-Yes, Safespring Storage is fully S3-compatible, allowing you to leverage your existing tools and applications without modification.
-{{% /question %}}
+{{< icon-block-horisontal icon="fa-solid fa-copy" color="#3C9BCD" text="An extra copy with your backup tool" description="Keep a backup copy in another location." link="#extra-copy" >}}
 
 {{< distance >}}
 
-{{% custom-card image="/img/card/safespring-fredric.webp" cardtitle="Contact us today" alt="Contact Safespring" %}}
-Unlock the full potential of your data with Safespring Storage. Our team is ready to assist you in finding the perfect storage solution for your business needs.
+## Protect a file version with S3 Object Lock {#object-lock}
 
-[hello@safespring.com](mailto:hello@safespring.com)
-{{% /custom-card %}}
+S3 Object Lock is available on all Safespring Storage accounts. It protects a specific version of a file from deletion or overwriting for a period you choose. Enable Object Lock when you create the bucket. You can set a retention period when you upload a file or set a default for new object versions in the bucket. The [retention mode](#lock-modes) determines who can override the lock.
+
+### An extra copy with your backup tool {#extra-copy}
+
+You can use your existing backup tool to send an extra copy to Safespring. Choose a different location from the one you use for your usual backups. Check that your version of the tool supports our S3 endpoint. If you want to lock the copy, check that the tool supports the retention mode and period you need.
+
+Safespring Storage does not automatically back up your buckets or objects. You manage the backups and restores. Make a test backup with your tool and restore a file from it. If you need a locked copy, check that the object version has the retention period you chose.
+
+Read more about [the 3-2-1 backup rule](/en/whitepaper/immutable-storage/). Looking for backup as a service? See [Safespring Backup](/en/services/backup/).
+
+{{< distance >}}
+
+## Where do you want to store your data? {#data-location}
+
+If your data must stay entirely in Sweden or entirely in Norway, specify the country when you order. [S3 endpoints by location](https://docs.safespring.com/storage/getting-started/#connection-details) · [Data processing agreement](/compliance/data_processing_agreement/)
+
+Our information security management system is certified to ISO/IEC 27001. [See the certificate and what it covers](/en/iso-27001/).
+
+### Standard for applications {#standard}
+
+Choose Standard for files such as images served by a web application or documents that users download frequently. Standard is available in Stockholm and Oslo. Connect your application to the S3 endpoint for your project’s location.
+
+### Archive for larger objects {#archive}
+
+Archive is available in Stockholm (STO2). Choose it for larger files you write once and rarely retrieve, such as video recordings. If you need to retrieve a file within a certain time, test with a file of the size you normally use.
+
+### Object storage in practice
+
+When you watch our [Swedish-language webinar on physical security](/webinar/ta-kontroll/fysisk-sakerhet/), the player streams the video from Storage in Stockholm. SciLifeLab uses our object storage to [deliver research data to scientists](/en/services/case/scilifelab/).
+
+{{< distance >}}
+
+## How much does S3 storage cost? {#pricing}
+
+For 30 days of storage, our [prices in Swedish kronor](/pris/#safespring-storage-s3) are **SEK 500 per TB** for Standard and **SEK 350 per TB** for Archive, excluding VAT. Data transfer to and from our infrastructure services is included.
+
+[See Storage pricing in euros](/en/price/#safespring-storage-s3)
+
+{{< distance >}}
+
+## Frequently asked questions {#faq}
+
+<div>
+{{< question id="lock-modes" question="How do Compliance and Governance modes differ?" >}}
+In Compliance mode, the retention period applies even to the account owner. No user can shorten it, delete the locked object version or overwrite that version before the period ends. In Governance mode, a user with permission to bypass retention can override the lock. <a href="https://docs.safespring.com/storage/object-locking/">Read the Object Lock guide</a>.
+{{< /question >}}
+
+{{< question question="Can I buy S3 storage without buying Compute?" >}}
+Yes. You can run your application in your own environment and buy object storage on its own. <a href="https://docs.safespring.com/storage/getting-started/">Get started with S3</a>.
+{{< /question >}}
+
+{{< question question="Will my S3 tool work with Safespring Storage?" >}}
+Check which S3 operations your tool uses against our <a href="https://docs.safespring.com/storage/s3-compatibility/">list of supported operations</a>. Then test writing and reading an object in your chosen location. See our <a href="https://docs.safespring.com/storage/getting-started/#client-configuration-examples">configuration examples for AWS CLI, Cyberduck and other tools</a>.
+{{< /question >}}
+
+</div>
 
 {{< accordion-script >}}
+
+{{< distance >}}
+
+## Discuss your Storage requirements {#contact}
+
+Tell us which tool and version you use, how much data you want to store and where. If you want to lock a copy, tell us the retention mode and how long it should stay locked, for example 30 or 90 days.
+
+{{< contact-form >}}

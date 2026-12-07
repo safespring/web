@@ -6115,7 +6115,7 @@ details[open] summary {
 
 /* ICON BLOCK */
 
-@media screen and (max-width:900px) {
+@media screen and (max-width:600px) {
 	.icon-block-horisontal {
 		flex-direction: column;
 		padding-right: 0px !important;
