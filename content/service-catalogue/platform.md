@@ -109,7 +109,7 @@ Safespring’s managed Kubernetes service is built on Compliant Kubernetes (CK8s
 ![Safespring Managed Kubernetes service Description](/img/graphics/safespring-openshift-2024.png)
 
 ### Managed Kubernetes – SLA
-The service come with support ”twenty-four hours a day, seven days a week” and has a 99.9 percent availability SLA.
+The service comes with support twenty-four hours a day, seven days a week. Safespring’s [Service Level Agreement](/compliance/service_level_agreement/) specifies a 99.95% monthly uptime objective for the Kubernetes control plane. Worker nodes are governed by the underlying Compute objective of 99.99%. These objectives do not represent end-to-end availability guarantees for customer applications or additional platform components.
 
 ## PaaS – Managed PostgreSQL
 The Managed PostgreSQL service offers regular updates, daily backups, point-in-time recovery, and log storage in Elasticsearch for up to 30 days or 50 GB.
