@@ -20,14 +20,6 @@ aliases:
 
 Den seneste tids debat om Cloud Act og udenlandske skytjenester har fået mange i den offentlige sektor til at tænke sig om ved implementeringen af digitale systemer. Mange har efterlyst mere hjælp til, hvad de kan vælge efter eSams udtalelse om risiciene ved skyen.
 
-Med den nye rammeaftale, hvor ArkivIT er aftalepart over for SKL, kan hele 952 afropsberettigede myndigheder bruge svenske, sikre skytjenester via Safespring uden at data forlader landet. Læs gerne pressemeddelelsen for at se, hvad det indebærer.
+Med den nye rammeaftale, hvor ArkivIT er aftalepart over for SKL, kan hele 952 afropsberettigede myndigheder bruge svenske, sikre skytjenester via Safespring uden at data forlader landet.
 
-<br>
-<a href="{{% relref "/blog/2019-01-skl-ramavtal.md" %}}" id="button">Pressemeddelelse</a>
-<br><br>
-
-### Kontakt gerne Fredric, hvis I har spørgsmål,
-
-- Fredric Wallsten, administrerende direktør hos Safespring
-- mobil: +46 76-629 25 02‬
-- fredric.wallsten@safespring.se
+[Læs pressemeddelelsen fra 14. januar 2019 på svensk]({{< ref path="/blog/2019-01-skl-ramavtal.md#pressmeddelande" lang="sv" >}})

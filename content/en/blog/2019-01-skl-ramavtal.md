@@ -20,14 +20,6 @@ aliases:
 
 The recent debate about the Cloud Act and foreign cloud services has made many in the public sector think twice when implementing digital systems. Many have asked for more guidance on what they can choose following eSam’s statement about the risks of the cloud.
 
-With the new framework agreement, in which ArkivIT is the contracting party with SKL, as many as 952 call-off eligible authorities can use secure Swedish cloud services through Safespring without data leaving the country. Please read the press release to see what this means.
+With the new framework agreement, in which ArkivIT is the contracting party with SKL, as many as 952 call-off eligible authorities can use secure Swedish cloud services through Safespring without data leaving the country.
 
-<br>
-<a href="{{% relref "/blog/2019-01-skl-ramavtal.md" %}}" id="button">Press release</a>
-<br><br>
-
-### Feel free to contact Fredric if you have any questions,
-
-- Fredric Wallsten, CEO at Safespring
-- mobile: +46 76-629 25 02‬
-- fredric.wallsten@safespring.se
+[Read the press release of 14 January 2019 in Swedish]({{< ref path="/blog/2019-01-skl-ramavtal.md#pressmeddelande" lang="sv" >}})
