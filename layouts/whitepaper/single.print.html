@@ -1,0 +1,7 @@
+{{- $date := .Date.Format "2006-01-02" -}}
+{{- $meta := slice
+  (slice "Utgiven av" "Safespring")
+  (slice "Datum" $date)
+  (slice "Klassificering" "Offentlig")
+-}}
+{{ partial "document-pdf.html" (dict "page" . "category" "Guide" "date" $date "meta" $meta "guide" true) }}

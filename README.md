@@ -56,6 +56,8 @@ The local build installs Node dependencies if needed, installs the Playwright Ch
 
 Pages are treated as noindex when frontmatter has `noindex: true` or the Hugo section is `internal`. Use only boolean `noindex: true` or `noindex: false`; the build validates this before rendering.
 
+The two Swedish cloud guides use the same document template and PDF renderer as compliance. After Hugo renders the site, `scripts/build-guide-pdfs.mjs` prints each guide’s `pdf.html` to a downloadable PDF alongside its HTML page. Use the site build script for a preview that includes these downloads.
+
 Compliance PDFs are generated before Hugo renders the site. The Caddy v2 repo watcher that publishes beta should run:
 
 ```bash

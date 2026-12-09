@@ -1,29 +1,31 @@
 {{- $copy := hugo.Data.molnguider -}}
 {{- $guide := index $copy .Page.Params.guide -}}
 <section class="guide-worksheet" id="arbetsblad" data-matomo-mask aria-labelledby="arbetsblad-rubrik" tabindex="-1">
+  <img class="guide-print-logo" src="/img/logos/safespring_logotype_blue_svg.svg" alt="Safespring" width="160" height="34">
   <h2 id="arbetsblad-rubrik">{{ $guide.title }}</h2>
   <p>{{ $guide.intro }}</p>
-  <p class="guide-screen-only guide-note">{{ $copy.notice }}</p>
-  {{ range $index, $label := $guide.fields }}
-    <label class="guide-field">
-      <span>{{ $label }}</span>
-      <textarea rows="{{ if eq $index 0 }}1{{ else }}2{{ end }}" maxlength="500" autocomplete="off" spellcheck="false" data-matomo-mask></textarea>
-      <span class="guide-answer" aria-hidden="true"></span>
-    </label>
-  {{ end }}
-  <fieldset>
-    <legend>{{ $copy.details }}</legend>
-    <p>{{ $copy.help }}</p>
-    <div class="guide-screen-only guide-meter" hidden>
-      <progress max="{{ len $copy.questions }}" value="0" aria-label="{{ $copy.details }}"></progress>
-      <output aria-live="polite"></output>
-    </div>
-    {{ range $copy.questions }}
-      <label class="guide-check"><input type="checkbox" autocomplete="off"><span>{{ . }}</span></label>
+  <div class="contact-form">
+    <p class="guide-screen-only contact-form-hint">{{ $copy.notice }}</p>
+    {{ range $index, $label := $guide.fields }}
+      <div class="guide-field form-field form-field--message">
+        <textarea id="guide-field-{{ $index }}" rows="2" placeholder=" " maxlength="500" autocomplete="off" spellcheck="false" data-matomo-mask></textarea>
+        <label for="guide-field-{{ $index }}">{{ $label }}</label>
+        <span class="guide-answer" aria-hidden="true"></span>
+      </div>
     {{ end }}
-  </fieldset>
+    <fieldset>
+      <legend><h3>{{ $copy.details }}</h3></legend>
+      <p>{{ $copy.help }}</p>
+      {{ range $index, $question := $copy.questions }}
+        <div class="guide-check inputGroup">
+          <input type="checkbox" id="guide-check-{{ $index }}" autocomplete="off">
+          <label for="guide-check-{{ $index }}">{{ $question }}</label>
+        </div>
+      {{ end }}
+    </fieldset>
+  </div>
   <div class="guide-screen-only guide-actions" hidden>
-    <button type="button" data-print="worksheet">{{ $copy.print }}</button>
-    <button type="button" data-print="all">{{ $copy.printall }}</button>
+    <button class="button" type="button" data-print="worksheet">{{ $copy.print }}</button>
+    <button class="text-button" type="button" data-print="all">{{ $copy.printall }}</button>
   </div>
 </section>

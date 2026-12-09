@@ -1,119 +1,42 @@
-/* Only loaded on the two Swedish guides. Keep inputs independent of the contact form. */
+/* Buttons use the site defaults. Worksheet fields use the contact page stylesheet on screen. */
 .guide-tools, .guide-actions {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 14px 22px;
-  margin: 0 0 30px;
+  gap: 8px 0;
+  margin-bottom: 30px;
 }
-.guide-actions[hidden], .guide-meter[hidden], .guide-answer { display: none; }
-.guide-tools a, .guide-actions button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  box-sizing: border-box;
-  min-height: 44px;
-  gap: 9px;
-  margin: 0;
-  color: #155779;
-  font: 600 17px/1.3 var(--hind-font, sans-serif);
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  text-transform: none;
-  background: none;
-  cursor: pointer;
-  padding: 0;
-  border: 0;
-}
-.guide-tools a:first-child, .guide-actions button:first-child {
-  background: #195f8c;
-  color: white;
-  border-radius: 6px;
-  padding: 12px 20px;
-  text-decoration: none;
-}
-.guide-tools a:first-child:hover, .guide-actions button:first-child:hover { background: #124565; }
-.guide-tools a:focus-visible, .guide-worksheet :is(button,input,textarea):focus-visible {
-  outline: 3px solid #14618b;
+.guide-actions { margin-top: 24px; }
+.guide-actions[hidden], .guide-print-logo, .guide-answer { display: none; }
+.guide-actions button { cursor: pointer; }
+.guide-actions .text-button { padding: 0; background: none; line-height: 1.25; min-height: 44px; }
+.guide-tools a:focus-visible, .guide-actions button:focus-visible {
+  outline: 2px solid var(--main-color);
   outline-offset: 4px;
-}
-.guide-figure { margin: 26px 0; }
-.guide-figure svg { width: 100%; height: auto; display: block; }
-.guide-figure figcaption, .guide-worksheet .guide-note {
-  font: 400 16px/1.45 var(--hind-font, sans-serif);
-  color: #445f70;
-  margin: 12px 0 18px;
 }
 .guide-tools ~ h2, .guide-tools ~ h3, .guide-worksheet { scroll-margin-top: 114px; }
 .guide-tools ~ h3 { line-height: 1.32; text-wrap: pretty; }
 .guide-tools ~ table { font-variant-numeric: tabular-nums; }
 .guide-tools ~ table :is(td,th) { vertical-align: top; }
-.guide-worksheet {
-  border-top: 4px solid #195f8c;
-  background: #eef5f8;
-  border-radius: 8px;
-  padding: clamp(16px, 4vw, 32px);
-  margin: 48px 0 28px;
-  color: #153f58;
-}
-.guide-worksheet h2 { margin: 0 0 12px; }
-.guide-worksheet fieldset { min-width: 0; margin: 28px 0 0; padding: 0; border: 0; }
-.guide-worksheet legend, .guide-end strong {
-  font: 600 22px/1.28 var(--hind-font, sans-serif);
-  color: #195f8c;
-  padding: 0;
-  margin: 0 0 8px;
-}
-.guide-worksheet label {
-  display: block;
-  font: 600 17px/1.38 var(--hind-font, sans-serif);
-  color: #123f5d;
-  letter-spacing: normal;
-  text-transform: none;
-  margin: 16px 0 0;
-}
-.guide-worksheet textarea {
-  display: block;
-  box-sizing: border-box;
-  width: 100%;
-  padding: 10px 12px;
-  margin: 6px 0 0;
-  resize: vertical;
-  min-height: 46px;
-  border: 1px solid #839fad;
-  background: white;
-  color: #183c50;
-  border-radius: 5px;
-  font: 400 17px/1.45 var(--hind-font, sans-serif);
-}
-.guide-worksheet .guide-check {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  margin: 0;
-  padding: 13px 0;
-  border-bottom: 1px solid #c5dbe5;
-  cursor: pointer;
-  font-weight: 400;
-}
-.guide-worksheet input[type=checkbox] {
-  flex: 0 0 21px;
-  width: 21px;
-  height: 21px;
-  margin: 1px 0 0;
-  cursor: pointer;
-  accent-color: #166c70;
-}
-.guide-meter { display: flex; align-items: center; gap: 16px; }
-.guide-meter progress { flex: 1; min-width: 0; height: 13px; accent-color: #166c70; }
-.guide-meter output { font: 600 16px/1.4 var(--hind-font, sans-serif); }
-.guide-actions { margin: 28px 0 0; }
+.guide-worksheet { margin: 48px 0 28px; }
+.guide-worksheet fieldset { min-width: 0; margin: 30px 0 0; padding: 0; border: 0; }
+.guide-worksheet legend { padding: 0; }
+.guide-worksheet legend h3 { margin: 0; }
 .guide-end { margin: 36px 0; }
+@media screen {
+  .guide-worksheet .form-field--message textarea { height: 92px; min-height: 92px; }
+  .guide-worksheet .form-field--message label { max-width: calc(100% - 50px); }
+  /* Keep a wrapped floating label centred on the outline at narrow widths. */
+  .guide-worksheet .form-field--message.is-focused label,
+  .guide-worksheet .form-field--message textarea:not(:placeholder-shown) ~ label {
+    transform: translateY(calc(-50% - 30px));
+  }
+  .guide-worksheet .guide-check label { padding-right: 24px; line-height: 1.35; }
+}
 @media (max-width: 650px) {
+  .guide-tools, .guide-actions { column-gap: 20px; }
   .guide-tools ~ table :is(td,th) { padding: 9px 5px; font-size: 14px; white-space: normal; line-height: 1.3; }
-  .guide-tools ~ table :is(td,th):not(:first-child) { white-space: nowrap; }
   .guide-tools ~ table { margin: 18px 0; }
-  .guide-figure svg { min-width: 0; }
 }
 @media print {
   @page { size: A4; margin: 17mm; padding: 0; }
@@ -151,9 +74,12 @@
   .content-default-single h3 { font-size: 13pt; }
   .content-default-single :is(th,td) { padding: 1.5mm 2mm; }
   .content-default-single :is(table, blockquote, .guide-end) { margin: 3mm 0; break-inside: avoid; }
-  .guide-figure { margin: 4mm auto; width: 136mm; }
-  .guide-figure figcaption { margin: 2mm 0; font-size: 10pt; }
-  .guide-worksheet { border: 0; }
+  .guide-worksheet { border: 0; font: 400 10pt/1.45 var(--mon-font, sans-serif); }
+  .guide-worksheet .guide-print-logo { display: block; width: 40mm; height: auto; margin: 0 0 5mm; }
+  .guide-worksheet .guide-field label { font: 600 10pt/1.3 var(--hind-font, sans-serif); }
+  .guide-worksheet .guide-answer { font: 400 10pt/1.45 var(--mon-font, sans-serif); }
+  .guide-worksheet legend h3 { margin: 0 0 2mm; }
+  .content-default-single > h2#krav ~ h2:last-of-type { break-before: page; }
   body:not(.guide-print-sheet) .guide-worksheet { break-before: page; }
   .guide-print-sheet main > .heading-default-single { display: none !important; }
   .guide-worksheet label, .guide-worksheet p, .guide-worksheet span { font-size: 11pt; line-height: 1.3; }
@@ -161,6 +87,7 @@
   .guide-worksheet fieldset { margin-top: 4mm; }
   .guide-worksheet h2 { font-size: 18pt; }
   .guide-worksheet textarea { display: none; }
+  .guide-field label { display: block; }
   .guide-answer {
     display: block;
     white-space: pre-wrap;
@@ -169,8 +96,19 @@
     border-bottom: 1px solid #98b3c2;
     font-weight: 400;
   }
-  .guide-worksheet .guide-check { margin: 0; padding: 2mm 0; align-items: center; }
-  .guide-figure, .guide-check, table, .guide-field { break-inside: avoid; }
-  .guide-worksheet input[type=checkbox] { margin: 0; width: 4mm; height: 4mm; flex-basis: 4mm; }
+  /* Revert the site's interactive checkbox decoration to the real checked state on paper. */
+  .guide-worksheet .guide-check {
+    display: flex;
+    align-items: center;
+    gap: 3mm;
+    margin: 0;
+    padding: 1.5mm 0;
+  }
+  .guide-check label, .guide-check input[type=checkbox] { all: revert; }
+  .guide-check label { font: 400 11pt/1.3 var(--hind-font); }
+  .guide-check input:checked ~ label { border: 0; color: inherit; }
+  .guide-check label::before, .guide-check label::after { display: none; }
+  .guide-check input[type=checkbox] { flex: 0 0 4mm; margin: 0; width: 4mm; height: 4mm; }
+  .guide-check, table, .guide-field { break-inside: avoid; }
   h2, h3, legend { break-after: avoid; }
 }

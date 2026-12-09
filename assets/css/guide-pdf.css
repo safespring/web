@@ -1,0 +1,68 @@
+/* Supplement the shared document stylesheet only for printed worksheets and pagination. */
+.pdf-content :is(p, li) {
+  widows: 3;
+  orphans: 3;
+}
+
+.pdf-content :is(blockquote, table, li, .guide-end) {
+  break-inside: avoid;
+}
+
+.pdf-content p:has(+ table, + ul, + ol) {
+  break-after: avoid;
+}
+
+/* Keep the recovery test and the final decision together in the migration guide. */
+.pdf-content__body > #kostnad ~ h2:nth-last-of-type(2) {
+  break-before: page;
+}
+
+.guide-worksheet {
+  break-before: page;
+}
+
+.guide-worksheet h2 {
+  margin-top: 0;
+}
+
+.guide-field {
+  margin-bottom: 2mm;
+  border-bottom: 1px solid rgba(65, 125, 165, .35);
+  break-inside: avoid;
+}
+
+.guide-field::after {
+  content: "";
+  display: block;
+  height: 6mm;
+  margin-bottom: 6mm;
+  border-bottom: 1px solid rgba(65, 125, 165, .35);
+}
+
+.guide-worksheet h3 {
+  margin: 4mm 0 2mm;
+}
+
+.guide-worksheet ul {
+  margin-left: 0;
+  list-style: none;
+}
+
+.guide-end p {
+  margin-bottom: 1mm;
+}
+
+.guide-worksheet li {
+  position: relative;
+  padding-left: 7mm;
+}
+
+.guide-worksheet li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .6mm;
+  width: 3mm;
+  height: 3mm;
+  border: 1px solid #417da5;
+}

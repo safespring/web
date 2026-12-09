@@ -1,0 +1,12 @@
+{{- $copy := hugo.Data.molnguider -}}
+{{- $guide := index $copy .Page.Params.guide -}}
+<section class="guide-worksheet" id="arbetsblad">
+  <h2>{{ $guide.title }}</h2>
+  <p>{{ $guide.intro }}</p>
+  {{ range $guide.fields }}
+    <div class="guide-field">{{ . }}</div>
+  {{ end }}
+  <h3>{{ $copy.details }}</h3>
+  <p>{{ $copy.help }}</p>
+  <ul>{{ range $copy.questions }}<li>{{ . }}</li>{{ end }}</ul>
+</section>

@@ -1,98 +1,101 @@
 ---
 title: "15 frågor ledningen bör ställa inför ett molnbeslut"
 slug: "15-fragor-infor-ett-molnbeslut"
-intro: "Hur länge kan ni ta emot beställningar om ordersystemet ligger nere? Ta med frågorna till ledningsmötet och bestäm vad ni behöver veta innan ni säger ja till en flytt."
+intro: "Vilka it-tjänster kan ni flytta till molnet och vilka behöver ni kunna driva själva? Använd frågorna inför en upphandling, en avtalsförlängning eller ett beslut om ny driftmiljö."
 section: "White Paper"
 language: "sv"
 date: 2026-12-09
 draft: false
+outputs: ["HTML", "PRINT"]
 tags: ["Svenska"]
 toc: "Innehåll"
 guide: "ledning"
 ---
 {{< guide-tools >}}
 
-Be den som ansvarar för verksamheten och den som sköter driften att förbereda mötet tillsammans. Välj ett system som ni överväger att flytta. Skriv ner vad ni vill förbättra och hur ni ska avgöra om flytten var värd arbetet.
+Börja med att formulera det beslut som ledningen ska fatta. Det kan gälla var en gemensam it-plattform ska drivas de kommande åren eller vilka krav ni ska ställa på den leverantör som tar över driften.
 
-Löper ett avtal snart ut? Börja gärna med fråga 11. Om kunderna redan drabbas av avbrott kan ni gå direkt till fråga 7.
+Välj de frågor som ni saknar underlag för. Låt verksamhetsansvariga förbereda svaren tillsammans med kollegor inom it, inköp, juridik och informationssäkerhet. Anteckna i arbetsbladet vilka besked ni behöver och vem som ska ta fram dem.
 
-## Vad ska bli bättre?
+## Vad ska beslutet omfatta?
 
-### 1. Vilket problem ska flytten lösa?
+### 1. Vilket problem vill vi lösa?
 
-Om ni går miste om beställningar under högsäsong, gå igenom vad som hände vid den senaste försäljningstoppen. Var det svårt att lägga varor i korgen, betala eller få en orderbekräftelse? Bedöm om en flytt skulle lösa problemet där det uppstod.
+Beskriv vad som behöver ändras och hur ni ska avgöra om ni har lyckats. Det kan till exempel ta för lång tid att ge en ny verksamhet tillgång till en gemensam plattform. Hur lång är väntetiden i dag och vad vore rimligt? Ett annat skäl att se över driften kan vara ett nytt avtalskrav. Klarar ni det med dagens lösning?
 
-### 2. Hur ser ett bra resultat ut för kunden?
+### 2. Vilka verksamheter berörs av beslutet?
 
-Hur många av tusen påbörjade köp slutförde kunderna under årets mest belastade timme? Sätt ett mål och bestäm vem som följer upp det under nästa försäljningstopp.
+Ta reda på vilka som använder tjänsten och vilka andra system som är beroende av den. Låt varje berörd verksamhet beskriva vad ett avbrott skulle innebära. Vem avgör vilken verksamhet som får företräde om kapaciteten är begränsad?
 
-### 3. Vilken del kan vi pröva först?
+### 3. Vilka alternativ har vi när avtalet löper ut?
 
-Lagret kan behöva nya order varje minut, medan försäljningsrapporten kan vänta till nästa morgon. En provkörning av rapporten kan visa om det går att läsa orderdata i den nya miljön. Vill ni veta hur kassan klarar hög belastning behöver ni testa själva kassan.
+Jämför vad det skulle innebära att förlänga avtalet, byta leverantör eller ta hem delar av driften. Ta reda på när ni senast måste säga upp avtalet. Räkna bakåt för att se om ni hinner genomföra en upphandling och pröva den nya lösningen medan det gamla avtalet fortfarande gäller.
 
-## Vad kostar alternativen?
+## Vem har kontroll över informationen?
 
-### 4. Vad kostar det att fortsätta som i dag?
+### 4. Var lagras och behandlas våra uppgifter?
 
-Låt den ekonomiansvariga och it-chefen räkna på samma tidsperiod. Ta med nästa hårdvarubyte, licenser, bemanning och avtal som förlängs automatiskt. Vilka kostnader finns kvar efter flytten? Om andra system står kvar i serverrummet kan ni till exempel behöva fortsätta betala för lokalen.
+Begär en översikt som även omfattar säkerhetskopior, loggar och de uppgifter som följer med till supporten vid felsökning. Från vilka länder kan personalen komma åt informationen? När har ni rätt att få besked i förväg om leverantören vill flytta driften?
 
-### 5. När har flytten betalat sig?
+### 5. Vilka lagar kan påverka åtkomsten till våra uppgifter?
 
-Anta att ni kan minska den löpande kostnaden med 3 000 kronor i månaden. Om flyttarbetet och den dubbla driften kostar 90 000 kronor tar det 30 månader att tjäna in beloppet. Med halva månadsbesparingen tar det fem år. I räkneexemplet är månadskostnaderna oförändrade och vi har bortsett från ränta.
+Låt juristerna gå igenom vilka bolag som deltar i leveransen, var de hör hemma och vilka rättsliga krav de kan behöva följa. Hur hanterar leverantören en begäran från en myndighet om att lämna ut uppgifter? I vilka fall får ni veta att en sådan begäran har kommit in?
 
-Gör samma beräkning med era egna siffror. Hinner flytten löna sig innan ni byter ut systemet?
+### 6. Vad kan vi sköta utan leverantörens hjälp?
 
-### 6. Vad kostar det om vi får dubbelt så många beställningar?
+Be driftansvarig visa hur ni kommer åt säkerhetskopior, krypteringsnycklar och instruktioner om leverantörens administrationsportal ligger nere. Vilka moment klarar den egna personalen och när behöver ni hjälp av leverantören eller en underleverantör?
 
-Låt it-teamet visa vilka kostnader som följer antalet order, mängden lagrade data eller trafiken under en sådan månad. Bestäm vem som får öka kapaciteten och när det behövs ett nytt beslut om kostnaden.
+### Exempel från ett forskningssamarbete
 
-## Vad händer när driften stannar?
+Anta att flera lärosäten delar en analysmiljö. Projektets data finns i Sverige. Det lärosäte som tecknade avtalet sköter inloggningen och en extern partner förvaltar krypteringsnycklarna. När projektet avslutas behöver ett annat lärosäte ta över materialet. Kan mottagaren öppna det och återskapa analysen när projektets konton har stängts?
 
-### 7. Hur länge klarar vi oss utan systemet?
+## Hur länge kan verksamheten vänta?
 
-Fråga lagerchefen när dagens sista transport går. Räkna bakåt från avgången. När måste personalen senast kunna skriva ut fraktsedlar igen? Be sedan om resultatet från det senaste återställningstestet.
+### 7. Vad måste fungera först efter ett avbrott?
 
-{{< guide-figure >}}
+Låt verksamhetsansvariga ange vilken arbetsuppgift de måste kunna utföra, hur länge den kan vänta och vad de gör under tiden. Be att få se resultatet från det senaste testet där personalen utförde uppgiften efter ett avbrott.
 
-I exemplet tar det tre timmar att få igång systemet. Lagret behöver sedan ytterligare en och en halv timme för att skicka den första beställningen. Hur kan ni vinna den halvtimme som saknas? Skulle en reservrutin hjälpa?
+### 8. Hur mycket information kan vi behöva återskapa?
 
-### 8. Hur många beställningar kan vi behöva återskapa?
+Hur aktuella var uppgifterna i den senaste säkerhetskopia som ni kunde återställa vid testet? Vilka ändringar saknades? Bedöm hur mycket arbete det skulle kräva att återskapa dem och vilka uppgifter som skulle vara förlorade för gott.
 
-Anta att den senaste användbara säkerhetskopian är 20 minuter gammal när systemet stannar. Hur hittar ni köpen från de sista 20 minuterna? Be någon på kundtjänsten visa hur ni stämmer av betalningar mot order. Bestäm hur mycket arbete ni klarar för hand och hur ofta nya uppgifter behöver säkras.
+### 9. Vem har mandat att agera vid en störning?
 
-### 9. Vem får fatta beslut mitt i ett avbrott?
+Gå igenom vem som får aktivera reservrutiner, besluta om återgång till den tidigare miljön och informera berörda verksamheter. Vem fattar besluten på kvällar och helger om den ordinarie beslutsfattaren inte går att nå?
 
-Be den som har jouren beskriva vad som händer om felet inträffar en lördag. Vem får stoppa nya beställningar, vem tar kontakt med leverantören och vem informerar kunderna? Utse en ersättare för den som får besluta att ni ska gå tillbaka till den gamla miljön.
+### Exempel från en leverantör av e-hälsotjänster
 
-## Vem har kontroll över våra uppgifter?
+Anta att en leverantör av e-hälsotjänster har avtal med flera regioner. Efter ett avbrott kan personalen i en region logga in igen. I en annan region fungerar kopplingen till den egna inloggningstjänsten fortfarande inte. Hur lång avbrottstid redovisar leverantören för varje region i incidentrapporten?
 
-### 10. Vem kan läsa eller ändra uppgifterna?
+## Vad kostar åtagandet?
 
-Kartlägg var ni har kunduppgifter, loggar och säkerhetskopior. Vilka administratörer och underleverantörer kan komma åt dem, från vilka länder och på vems uppdrag? Låt supporten visa hur ni i efterhand kan spåra en ändring.
+### 10. Vilka kostnader finns kvar efter flytten?
 
-### 11. Vad har vi rätt att få ut när avtalet upphör?
+Be ekonomiansvarig jämföra alternativen över samma period. Ta med kostnader för övergången och ange vilka befintliga avtal som går att säga upp. Om andra system finns kvar i dagens miljö, hur stor del av kostnaden för lokaler, licenser och beredskap kan ni då räkna bort?
 
-Leta i avtalsförslaget efter villkoren för att få ut data, inställningar och dokumentation. Be om ett exempel på en export som går att öppna i ett annat system. Gör en lista över det ni själva behöver återskapa och ta upp luckorna i förhandlingen.
+### 11. När kan leverantören ge oss den kapacitet vi behöver?
 
-### 12. Hur visar vi att vi uppfyller kraven?
+Kan leverantören reservera de resurser ni behöver på rätt driftplats och i tid för flytten? Be om ett skriftligt besked som skiljer tillgänglig kapacitet från planerad utbyggnad. Vad händer med er tidsplan och era kostnader om leveransen dröjer?
 
-Gå igenom kundavtal och regler med de ansvariga. Vilka underlag behöver ni kunna ta fram? Ett avtal kan exempelvis kräva att ni visar hur ni testar återställning. Vem tar fram protokollet, och får ni tillgång till leverantörens del av det? [Läs om regler som kan beröra flytten i guiden för it-teamet](/vitbok/planera-en-molnflytt/#krav).
+### 12. Hur känslig är kalkylen för förseningar?
 
-## Vilket beslut kan vi fatta i dag?
+Anta att flytten kostar 1,2 miljoner kronor och att driften därefter blir 50 000 kronor billigare per månad. Det tar då två år att tjäna in flytten. Räkna också på vad som händer om ni måste betala för båda miljöerna längre än planerat. [Se treårskalkylen i guiden för it-teamet](/vitbok/planera-en-molnflytt/#kostnad).
 
-### 13. Hur tar vi oss vidare om leverantören försvinner?
+## Vad behöver vi pröva innan vi går vidare?
 
-Be om en plan för den första arbetsdagen utan leverantörens hjälp. Var finns en kopia som ni kommer åt, vem har nycklarna och vem kan starta tjänsten i en annan miljö? Be teamet visa när de senast provade det.
+### 13. Kan vi byta leverantör igen?
 
-### 14. När ska vi avbryta försöket?
+Be att få se resultatet av ett test där ett annat driftteam har läst in exporterade data och använt dem i en ny miljö. Hur lång tid tog det? Vilka funktioner behövde teamet ersätta och vad skulle arbetet kosta för hela tjänsten?
 
-Kom överens om en gräns innan ni startar. Om en betald order saknas efter testet kan ni exempelvis kräva att teamet hittar orsaken och gör om provet innan ni låter kunderna börja använda systemet. Skriv ner vem som får ge klartecken.
+### 14. Vilka risker återstår och vem får acceptera dem?
 
-### 15. Vad ger vi klartecken till nu?
+Skilj på krav som ni måste uppfylla och risker som ni har mandat att väga mot kostnaden. Låt de ansvariga redovisa vilka [regelverk och avtalsvillkor](/vitbok/planera-en-molnflytt/#krav) de har bedömt. Ange vilka brister som måste åtgärdas innan ni får börja använda tjänsten.
 
-Gäller beslutet ett försök eller en flytt av den dagliga driften? Så här kan ni avgränsa ett försök.
+### 15. Vad ger vi klartecken till i dag?
 
-> Vi provar orderflödet med testdata under två veckor. Lagerchefen och it-chefen redovisar hur lång tid det tog innan lagret kunde skicka den första beställningen och visar hur de har stämt av betalningarna. Därefter tar vi ställning till om vi ska gå vidare.
+Skriv in omfattning, kostnadsram och datum för uppföljning i beslutet. Om ni behöver mer underlag kan ni till exempel fatta följande beslut.
+
+> It-chefen får i uppdrag att tillsammans med två förvaltningar testa om det gemensamma ärendesystemet går att återställa och använda i en annan driftmiljö. Provet ska göras med testdata. Vid nästa ledningsmöte redovisar it-chefen resultatet, kvarstående beroenden och kostnaden för en flytt. Beslut om drift fattas separat.
 
 {{< guide-worksheet >}}
 

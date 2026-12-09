@@ -1,0 +1,68 @@
+{{- $doc := . -}}
+{{- with .page -}}
+<!DOCTYPE html>
+<html lang="{{ .Params.language | default .Site.Language.Lang }}">
+<head>
+  <meta charset="utf-8">
+  <title>{{ .Title }} | Safespring</title>
+  {{ if $doc.guide }}
+    <meta name="robots" content="noindex,follow">
+    {{ with .OutputFormats.Get "HTML" }}
+      <link rel="canonical" href="{{ .Permalink }}">
+      <base href="{{ .Permalink }}">
+    {{ end }}
+  {{ end }}
+  {{ partial "local-font-faces.html" . }}
+  {{ $pdfCSS := resources.Get "css/compliance-pdf.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $pdfCSS.RelPermalink }}">
+  {{ if $doc.guide }}
+    {{ $guideCSS := resources.Get "css/guide-pdf.css" | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $guideCSS.RelPermalink }}">
+  {{ end }}
+</head>
+<body data-pdf-date="{{ $doc.date }}" data-pdf-version="{{ $doc.version | default "" }}" data-pdf-id="{{ $doc.id | default "" }}">
+  <article class="pdf-document">
+    <section class="pdf-cover">
+      <img class="pdf-cover__logo" src="/img/logos/safespring_logotype_blue_svg.svg" width="560" height="120" alt="Safespring">
+      <div class="pdf-cover__rule"></div>
+
+      <p class="pdf-cover__category">{{ $doc.category }}</p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.intro }}<p class="pdf-cover__intro">{{ . }}</p>{{ end }}
+
+      <dl class="pdf-meta">
+        {{ range $doc.meta }}{{ if index . 1 }}
+        <div>
+          <dt>{{ index . 0 }}</dt>
+          <dd>{{ index . 1 }}</dd>
+        </div>
+        {{ end }}{{ end }}
+      </dl>
+
+      <div class="pdf-cover__footer">
+        <div>
+          Safespring AB<br>
+          {{ if $doc.guide }}Rättarvägen{{ else }}Rattarvagen{{ end }} 3, 169 68 Solna<br>
+          www.safespring.com
+        </div>
+        <div>
+          Tel: +46 (0)8-551 073 70<br>
+          hello@safespring.com
+        </div>
+      </div>
+    </section>
+
+    <section class="pdf-content">
+      <header class="pdf-content__header">
+        <span>{{ .Title }}</span>
+        <span>{{ $doc.date }}</span>
+      </header>
+      <main class="pdf-content__body">
+        {{ .Content }}
+      </main>
+    </section>
+  </article>
+  {{ partial "fa-sprite.html" . }}
+</body>
+</html>
+{{- end -}}

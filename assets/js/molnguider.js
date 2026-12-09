@@ -1,30 +1,23 @@
-// Keep the worksheet in the current document. Do not send or persist answers.
+// These controls only print the worksheet. No contact form or submission handler.
 (() => {
   const sheet = document.querySelector('.guide-worksheet');
   if (!sheet) return;
-  const answers = [...sheet.querySelectorAll('textarea')];
-  const boxes = [...sheet.querySelectorAll('input[type="checkbox"]')];
-  const meter = sheet.querySelector('.guide-meter');
   const actions = sheet.querySelector('.guide-actions');
-
-  function update() {
-    const checked = boxes.filter(box => box.checked).length;
-    meter.querySelector('progress').value = checked;
-    meter.querySelector('output').textContent = checked + ' / ' + boxes.length;
-  }
+  const fields = [...sheet.querySelectorAll('.guide-field')].map(wrapper => {
+    const input = wrapper.querySelector('textarea');
+    input.addEventListener('focus', () => wrapper.classList.add('is-focused'));
+    input.addEventListener('blur', () => wrapper.classList.remove('is-focused'));
+    return { input, answer: wrapper.querySelector('.guide-answer') };
+  });
 
   function preparePrint() {
-    for (const field of answers) {
-      field.nextElementSibling.textContent = field.value;
-    }
+    for (const { input, answer } of fields) answer.textContent = input.value;
   }
 
-  sheet.addEventListener('change', update);
-  window.addEventListener('pageshow', update);
   window.addEventListener('beforeprint', preparePrint);
   window.addEventListener('afterprint', () => {
     document.body.classList.remove('guide-print-sheet');
-    for (const field of answers) field.nextElementSibling.textContent = '';
+    for (const { answer } of fields) answer.textContent = '';
   });
   actions.addEventListener('click', event => {
     const button = event.target.closest('button[data-print]');
@@ -33,6 +26,5 @@
     preparePrint();
     window.print();
   });
-  update();
-  meter.hidden = actions.hidden = false;
+  actions.hidden = false;
 })();

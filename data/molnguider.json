@@ -1,63 +1,43 @@
 {
-  "download": "Ladda ner guiden som PDF",
+  "download": "Ladda ner PDF",
   "jump": "Till arbetsbladet",
   "print": "Skriv ut arbetsbladet",
   "printall": "Skriv ut hela guiden",
   "details": "Frågor till leverantören",
-  "help": "Kryssa för de frågor ni fått svar på. Be om ett exempel eller en hänvisning till avtalet om ni behöver kontrollera svaret.",
+  "help": "Kryssa för de frågor ni fått svar på. Be gärna leverantören visa var i avtalet ni hittar villkoren.",
   "questions": [
-    "Var lagras driftdata, loggar och säkerhetskopior?",
-    "Vilka underleverantörer kan få åtkomst och hur får vi veta om de byts ut?",
-    "Vem gör vad vid ett avbrott och hur får vi kontakt med er under jourtid?",
-    "När provade ni senast att återställa tjänsten och vad visade testet?",
-    "Hur får vi ut våra data och inställningar? Vilka format kan vi få dem i och vad kostar det?",
-    "Vad händer med kvarvarande kopior när avtalet upphör?"
+    "Var behandlar ni våra uppgifter, inklusive loggar och säkerhetskopior?",
+    "Vilka bolag kan få åtkomst till uppgifterna och från vilka länder?",
+    "Hur hanterar ni en myndighets begäran om att få ut uppgifter?",
+    "Vilken kapacitet kan ni reservera åt oss och från vilket datum?",
+    "När testade ni senast att återställa tjänsten och vad visade testet?",
+    "Vad kan vi ta med oss när vi byter leverantör? Hur lång tid tar bytet och vad kostar det?"
   ],
-  "notice": "Använd gärna ett arbetsnamn för systemet. Undvik personuppgifter och känslig information. Anteckningarna finns bara på den här sidan. Skriv ut arbetsbladet eller spara det som PDF innan ni lämnar sidan.",
-  "meeting": "Vill ni diskutera ert system med oss?",
-  "contact": "Kontakta Safespring för att boka ett samtal",
+  "notice": "Skriv inte in personuppgifter eller känslig information. Webbplatsen sparar inte era svar. Skriv ut arbetsbladet eller spara det som PDF innan ni lämnar sidan.",
+  "meeting": "Vill ni diskutera era krav på driftmiljön?",
+  "contact": "Kontakta Safespring",
   "ledning": {
-    "figure": "Systemet är igång efter tre timmar. Efter ytterligare en och en halv timme kan lagret skicka den första beställningen. Det är en halvtimme för sent.",
-    "caption": "I exemplet måste lagret kunna skicka den första beställningen inom fyra timmar.",
-    "labels": [
-      "Systemet startar",
-      "Första leverans",
-      "Gräns",
-      "3 tim",
-      "4 tim",
-      "4 tim 30 min"
-    ],
     "title": "Underlag för ledningsmötet",
-    "intro": "Välj en fråga som ni behöver ta ställning till. Skriv ner vad ni vet och vad ni behöver ta reda på.",
+    "intro": "Välj en fråga som ledningen behöver ta ställning till. Ange vad som återstår att utreda och när ni kan fatta beslut.",
     "fields": [
-      "System eller process",
-      "Vilken fråga ska vi avgöra?",
-      "Vad visar underlaget?",
-      "Beslut och avgränsning",
-      "Vem följer upp och när?"
+      "Tjänst och berörda verksamheter",
+      "Beslut som behövs",
+      "Underlag som saknas",
+      "Risker och villkor",
+      "Ansvarig och datum för uppföljning"
     ],
-    "other": "Så planerar it-teamet en provflytt"
+    "other": "Planera en molnflytt i åtta steg"
   },
   "flytt": {
-    "figure": "Webbutiken skickar en order via ordertjänsten till lagret. Lagret bekräftar mottagandet. Om bekräftelsen uteblir kan samma order skickas igen.",
-    "caption": "Använd samma ordernummer i varje led så att ni kan följa vad som händer om lagrets svar uteblir.",
-    "labels": [
-      "Webbutik",
-      "Ordertjänst",
-      "Lager",
-      "Beställning",
-      "Plockorder",
-      "Bekräftelse"
-    ],
     "title": "Arbetsblad för provflytten",
-    "intro": "Fyll i ett arbetsblad per system. Bestäm innan testet börjar vad som krävs för att gå vidare.",
+    "intro": "Fyll i ett arbetsblad per tjänst. Skriv ner vad ni ska pröva innan testet börjar och jämför resultatet med era krav.",
     "fields": [
-      "System och ansvarig roll",
+      "Tjänst och ansvarig",
       "Beroenden och informationsklass",
-      "Dagens kostnad och beräknad kostnad efter flytten",
-      "Längsta tillåtna avbrott och godtagbar dataförlust",
-      "När avbryter vi och hur går vi tillbaka?",
-      "Testresultat och nästa beslut"
+      "Kostnad för drift och flytt",
+      "Krav på återställning",
+      "När och hur går vi tillbaka?",
+      "Testresultat och beslut"
     ],
     "other": "15 frågor att ta med till ledningsmötet"
   }

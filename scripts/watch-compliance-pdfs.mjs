@@ -7,6 +7,8 @@ const watchTargets = [
   path.join(root, 'content', 'compliance'),
   path.join(root, 'assets', 'css', 'compliance-pdf.css'),
   path.join(root, 'layouts', 'compliance'),
+  path.join(root, 'layouts', 'partials', 'document-pdf.html'),
+  path.join(root, 'scripts', 'render-document-pdf.mjs'),
 ];
 
 let timer = null;
