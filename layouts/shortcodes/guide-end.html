@@ -1,0 +1,9 @@
+{{- $copy := hugo.Data.molnguider -}}
+{{- $guide := index $copy .Page.Params.guide -}}
+{{- $other := cond (eq .Page.Params.guide "ledning") "planera-en-molnflytt" "15-fragor-infor-ett-molnbeslut" -}}
+<div class="guide-end">
+  <p><a href="{{ relref . (printf "/whitepaper/%s.md" $other) }}">{{ $guide.other }}</a></p>
+  <p><strong>{{ $copy.meeting }}</strong><br>
+    <a href="{{ relref . "/contact.md" }}#contact-form">{{ $copy.contact }}</a>
+  </p>
+</div>

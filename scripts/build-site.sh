@@ -18,3 +18,4 @@ fi
 python3 scripts/validate_noindex_frontmatter.py
 npm run pdf:compliance
 hugo "$@"
+node scripts/build-guide-pdfs.mjs "$@"

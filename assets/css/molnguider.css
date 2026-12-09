@@ -1,0 +1,176 @@
+/* Only loaded on the two Swedish guides. Keep inputs independent of the contact form. */
+.guide-tools, .guide-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px 22px;
+  margin: 0 0 30px;
+}
+.guide-actions[hidden], .guide-meter[hidden], .guide-answer { display: none; }
+.guide-tools a, .guide-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 44px;
+  gap: 9px;
+  margin: 0;
+  color: #155779;
+  font: 600 17px/1.3 var(--hind-font, sans-serif);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-transform: none;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+  border: 0;
+}
+.guide-tools a:first-child, .guide-actions button:first-child {
+  background: #195f8c;
+  color: white;
+  border-radius: 6px;
+  padding: 12px 20px;
+  text-decoration: none;
+}
+.guide-tools a:first-child:hover, .guide-actions button:first-child:hover { background: #124565; }
+.guide-tools a:focus-visible, .guide-worksheet :is(button,input,textarea):focus-visible {
+  outline: 3px solid #14618b;
+  outline-offset: 4px;
+}
+.guide-figure { margin: 26px 0; }
+.guide-figure svg { width: 100%; height: auto; display: block; }
+.guide-figure figcaption, .guide-worksheet .guide-note {
+  font: 400 16px/1.45 var(--hind-font, sans-serif);
+  color: #445f70;
+  margin: 12px 0 18px;
+}
+.guide-tools ~ h2, .guide-tools ~ h3, .guide-worksheet { scroll-margin-top: 114px; }
+.guide-tools ~ h3 { line-height: 1.32; text-wrap: pretty; }
+.guide-tools ~ table { font-variant-numeric: tabular-nums; }
+.guide-tools ~ table :is(td,th) { vertical-align: top; }
+.guide-worksheet {
+  border-top: 4px solid #195f8c;
+  background: #eef5f8;
+  border-radius: 8px;
+  padding: clamp(16px, 4vw, 32px);
+  margin: 48px 0 28px;
+  color: #153f58;
+}
+.guide-worksheet h2 { margin: 0 0 12px; }
+.guide-worksheet fieldset { min-width: 0; margin: 28px 0 0; padding: 0; border: 0; }
+.guide-worksheet legend, .guide-end strong {
+  font: 600 22px/1.28 var(--hind-font, sans-serif);
+  color: #195f8c;
+  padding: 0;
+  margin: 0 0 8px;
+}
+.guide-worksheet label {
+  display: block;
+  font: 600 17px/1.38 var(--hind-font, sans-serif);
+  color: #123f5d;
+  letter-spacing: normal;
+  text-transform: none;
+  margin: 16px 0 0;
+}
+.guide-worksheet textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 12px;
+  margin: 6px 0 0;
+  resize: vertical;
+  min-height: 46px;
+  border: 1px solid #839fad;
+  background: white;
+  color: #183c50;
+  border-radius: 5px;
+  font: 400 17px/1.45 var(--hind-font, sans-serif);
+}
+.guide-worksheet .guide-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 0;
+  padding: 13px 0;
+  border-bottom: 1px solid #c5dbe5;
+  cursor: pointer;
+  font-weight: 400;
+}
+.guide-worksheet input[type=checkbox] {
+  flex: 0 0 21px;
+  width: 21px;
+  height: 21px;
+  margin: 1px 0 0;
+  cursor: pointer;
+  accent-color: #166c70;
+}
+.guide-meter { display: flex; align-items: center; gap: 16px; }
+.guide-meter progress { flex: 1; min-width: 0; height: 13px; accent-color: #166c70; }
+.guide-meter output { font: 600 16px/1.4 var(--hind-font, sans-serif); }
+.guide-actions { margin: 28px 0 0; }
+.guide-end { margin: 36px 0; }
+@media (max-width: 650px) {
+  .guide-tools ~ table :is(td,th) { padding: 9px 5px; font-size: 14px; white-space: normal; line-height: 1.3; }
+  .guide-tools ~ table :is(td,th):not(:first-child) { white-space: nowrap; }
+  .guide-tools ~ table { margin: 18px 0; }
+  .guide-figure svg { min-width: 0; }
+}
+@media print {
+  @page { size: A4; margin: 17mm; padding: 0; }
+  body > :not(main), main > :not(.heading-default-single, .main-default-single),
+  .main-default-single > :not(.content-default-single), .content-default-single > :not(.guide-tools ~ *),
+  .heading-default-single .section, .guide-screen-only, .guide-tools,
+  .guide-print-sheet .heading-default-single,
+  .guide-print-sheet .content-default-single > :not(.guide-worksheet) { display: none !important; }
+  html, body, main, .heading-default-single, .heading-default-single > div, .main-default-single,
+  .main-default-single .content-default-single, .guide-worksheet {
+    display: block !important;
+    overflow: visible !important;
+    position: static !important;
+    background: white !important;
+    color: #123f5d !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-width: 0 !important;
+    width: auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-width: none !important;
+  }
+  .heading-default-single h1 { margin: 0 0 4mm; font-size: 25pt; line-height: 1.15; }
+  .heading-default-single p { margin: 0 0 6mm; font-size: 13pt; line-height: 1.4; }
+  .content-default-single :is(p, li, th, td, blockquote) {
+    font: 400 11pt/1.38 var(--hind-font, sans-serif);
+    orphans: 3;
+    widows: 3;
+  }
+  .content-default-single p { margin: 0 0 3mm; }
+  .content-default-single :is(ul, ol) { margin: 2mm 0 3mm; padding-left: 6mm; }
+  .content-default-single li { margin: 0 0 1.5mm; break-inside: avoid; }
+  .content-default-single :is(h2,h3) { margin: 5mm 0 2mm; font-size: 17pt; line-height: 1.18; }
+  .content-default-single h3 { font-size: 13pt; }
+  .content-default-single :is(th,td) { padding: 1.5mm 2mm; }
+  .content-default-single :is(table, blockquote, .guide-end) { margin: 3mm 0; break-inside: avoid; }
+  .guide-figure { margin: 4mm auto; width: 136mm; }
+  .guide-figure figcaption { margin: 2mm 0; font-size: 10pt; }
+  .guide-worksheet { border: 0; }
+  body:not(.guide-print-sheet) .guide-worksheet { break-before: page; }
+  .guide-print-sheet main > .heading-default-single { display: none !important; }
+  .guide-worksheet label, .guide-worksheet p, .guide-worksheet span { font-size: 11pt; line-height: 1.3; }
+  .guide-worksheet label, .guide-worksheet p { margin: 0 0 2mm; padding: 0; }
+  .guide-worksheet fieldset { margin-top: 4mm; }
+  .guide-worksheet h2 { font-size: 18pt; }
+  .guide-worksheet textarea { display: none; }
+  .guide-answer {
+    display: block;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    min-height: 9mm;
+    border-bottom: 1px solid #98b3c2;
+    font-weight: 400;
+  }
+  .guide-worksheet .guide-check { margin: 0; padding: 2mm 0; align-items: center; }
+  .guide-figure, .guide-check, table, .guide-field { break-inside: avoid; }
+  .guide-worksheet input[type=checkbox] { margin: 0; width: 4mm; height: 4mm; flex-basis: 4mm; }
+  h2, h3, legend { break-after: avoid; }
+}

@@ -1,0 +1,29 @@
+{{- $copy := hugo.Data.molnguider -}}
+{{- $guide := index $copy .Page.Params.guide -}}
+<section class="guide-worksheet" id="arbetsblad" data-matomo-mask aria-labelledby="arbetsblad-rubrik" tabindex="-1">
+  <h2 id="arbetsblad-rubrik">{{ $guide.title }}</h2>
+  <p>{{ $guide.intro }}</p>
+  <p class="guide-screen-only guide-note">{{ $copy.notice }}</p>
+  {{ range $index, $label := $guide.fields }}
+    <label class="guide-field">
+      <span>{{ $label }}</span>
+      <textarea rows="{{ if eq $index 0 }}1{{ else }}2{{ end }}" maxlength="500" autocomplete="off" spellcheck="false" data-matomo-mask></textarea>
+      <span class="guide-answer" aria-hidden="true"></span>
+    </label>
+  {{ end }}
+  <fieldset>
+    <legend>{{ $copy.details }}</legend>
+    <p>{{ $copy.help }}</p>
+    <div class="guide-screen-only guide-meter" hidden>
+      <progress max="{{ len $copy.questions }}" value="0" aria-label="{{ $copy.details }}"></progress>
+      <output aria-live="polite"></output>
+    </div>
+    {{ range $copy.questions }}
+      <label class="guide-check"><input type="checkbox" autocomplete="off"><span>{{ . }}</span></label>
+    {{ end }}
+  </fieldset>
+  <div class="guide-screen-only guide-actions" hidden>
+    <button type="button" data-print="worksheet">{{ $copy.print }}</button>
+    <button type="button" data-print="all">{{ $copy.printall }}</button>
+  </div>
+</section>

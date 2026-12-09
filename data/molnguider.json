@@ -1,0 +1,64 @@
+{
+  "download": "Ladda ner guiden som PDF",
+  "jump": "Till arbetsbladet",
+  "print": "Skriv ut arbetsbladet",
+  "printall": "Skriv ut hela guiden",
+  "details": "Frågor till leverantören",
+  "help": "Kryssa för de frågor ni fått svar på. Be om ett exempel eller en hänvisning till avtalet om ni behöver kontrollera svaret.",
+  "questions": [
+    "Var lagras driftdata, loggar och säkerhetskopior?",
+    "Vilka underleverantörer kan få åtkomst och hur får vi veta om de byts ut?",
+    "Vem gör vad vid ett avbrott och hur får vi kontakt med er under jourtid?",
+    "När provade ni senast att återställa tjänsten och vad visade testet?",
+    "Hur får vi ut våra data och inställningar? Vilka format kan vi få dem i och vad kostar det?",
+    "Vad händer med kvarvarande kopior när avtalet upphör?"
+  ],
+  "notice": "Använd gärna ett arbetsnamn för systemet. Undvik personuppgifter och känslig information. Anteckningarna finns bara på den här sidan. Skriv ut arbetsbladet eller spara det som PDF innan ni lämnar sidan.",
+  "meeting": "Vill ni diskutera ert system med oss?",
+  "contact": "Kontakta Safespring för att boka ett samtal",
+  "ledning": {
+    "figure": "Systemet är igång efter tre timmar. Efter ytterligare en och en halv timme kan lagret skicka den första beställningen. Det är en halvtimme för sent.",
+    "caption": "I exemplet måste lagret kunna skicka den första beställningen inom fyra timmar.",
+    "labels": [
+      "Systemet startar",
+      "Första leverans",
+      "Gräns",
+      "3 tim",
+      "4 tim",
+      "4 tim 30 min"
+    ],
+    "title": "Underlag för ledningsmötet",
+    "intro": "Välj en fråga som ni behöver ta ställning till. Skriv ner vad ni vet och vad ni behöver ta reda på.",
+    "fields": [
+      "System eller process",
+      "Vilken fråga ska vi avgöra?",
+      "Vad visar underlaget?",
+      "Beslut och avgränsning",
+      "Vem följer upp och när?"
+    ],
+    "other": "Så planerar it-teamet en provflytt"
+  },
+  "flytt": {
+    "figure": "Webbutiken skickar en order via ordertjänsten till lagret. Lagret bekräftar mottagandet. Om bekräftelsen uteblir kan samma order skickas igen.",
+    "caption": "Använd samma ordernummer i varje led så att ni kan följa vad som händer om lagrets svar uteblir.",
+    "labels": [
+      "Webbutik",
+      "Ordertjänst",
+      "Lager",
+      "Beställning",
+      "Plockorder",
+      "Bekräftelse"
+    ],
+    "title": "Arbetsblad för provflytten",
+    "intro": "Fyll i ett arbetsblad per system. Bestäm innan testet börjar vad som krävs för att gå vidare.",
+    "fields": [
+      "System och ansvarig roll",
+      "Beroenden och informationsklass",
+      "Dagens kostnad och beräknad kostnad efter flytten",
+      "Längsta tillåtna avbrott och godtagbar dataförlust",
+      "När avbryter vi och hur går vi tillbaka?",
+      "Testresultat och nästa beslut"
+    ],
+    "other": "15 frågor att ta med till ledningsmötet"
+  }
+}
