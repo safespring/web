@@ -36,7 +36,7 @@ slug: "compute"
     {{< icon-block icon="fa-solid fa-lock-open" text="No vendor lock-in" link="" color="#195F8C" >}}
     {{< icon-block icon="fa-solid fa-chart-line" text="Scalable Infrastructure" link="" color="#3C9BCD" >}}
     {{< icon-block icon="fa-solid fa-code" text="Open source" link="" color="#3C9BCD" >}}
-    {{< icon-block icon="fa-solid fa-cloud-upload-alt" text="99.9% availability" link="" color="#32cd32" >}}
+    {{< icon-block icon="fa-solid fa-cloud-upload-alt" text="99.99% SLA objective" link="#compute-sla" color="#32cd32" >}}
 {{< /icon-block-container >}}
 
 
@@ -47,6 +47,10 @@ Safespring Compute gives organizations a flexible infrastructure platform for vi
 {{< /ingress >}}
 
 With Safespring, you can create, start, and stop virtual machines in just a few simple steps. It is easy to adapt to your needs thanks to our self-service and complete automation.
+
+### Availability and SLA {#compute-sla}
+
+Compute (IaaS), networking and block storage have a **99.99% monthly uptime objective** under Safespring’s [Service Level Agreement](/compliance/service_level_agreement/). The agreement describes measurement, exclusions and service credits. Exclusions include hardware failures affecting a single compute host. You are responsible for application redundancy and monitoring your own instances.
 
 ### Your data is GDPR-secure
 
@@ -104,6 +108,9 @@ This enables high availability and reliability. Through a distributed Ceph clust
 
 
 ## OpenStack and Kubernetes
+
+If you need infrastructure in your own data center, explore [Safespring On-Premise Cloud]({{< relref "/services/managed-infrastructure.md" >}}).
+
 OpenStack and Kubernetes make it easy to automate and scale your application setup. No matter where you choose to run your applications, Safespring can offer a unified and smooth solution.
 
 Although our platform is based on open source and Linux, we also support Windows on our virtual machines. Safespring works with CloudBase to offer ready-to-use Windows images, so you can get started quickly.

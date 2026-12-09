@@ -5,6 +5,11 @@ slug: "dockyards"
 language: "da"
 date: 2023-05-19
 draft: false
+layout: "redirect"
+redirecturl: "/tjenester/kubernetes/"
+noindex: true
+build:
+  list: never
 section: "Offentlig sky"
 intro: "Kraftfulde virtuelle servere med NVMe-lagring og optimeret netværksdesign til din Dockyards-platform. Håndter det selv eller køb det som en administreret tjeneste."
 background: ""

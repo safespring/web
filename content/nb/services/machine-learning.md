@@ -85,7 +85,7 @@ Les teknisk dokumentasjon om GPU-instanser, en praktisk veiledning for å kjøre
   >}}
   {{< manual-document-row
     title="Kjør en lokal språkmodell med Ollama"
-    href="/blogg/2025/2025-12-run-llm-in-safespring-container-platform/"
+    href="/deep-dive/2025-12-run-llm-in-safespring-container-platform/"
     icon="fa-solid fa-terminal"
     label="Blogg"
     description="Installer NVIDIA-drivere, Ollama og Open-WebUI på en GPU-instans med Ubuntu."
@@ -99,7 +99,7 @@ Les teknisk dokumentasjon om GPU-instanser, en praktisk veiledning for å kjøre
   >}}
   {{< manual-document-row
     title="Føderert maskinlæring med Scaleout"
-    href="/tjenester/case/scaleout/"
+    href="/tjenester/scaleout-systems-leverer-gdpr-sikker-maskinlaering-med-safespring/"
     icon="fa-solid fa-people-arrows"
     label="Kundecase"
     description="Scaleout forteller om føderert maskinlæring, databeskyttelse og arbeidet sitt i Safesprings infrastruktur."

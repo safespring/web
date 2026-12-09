@@ -75,6 +75,8 @@ Safespring Kubernetes Engine is a good fit when you:
 
 Safespring Kubernetes Engine sets a service boundary before the first cluster is created. Safespring runs the control plane. Your team creates clusters in the portal and then owns the workloads and application configuration inside the cluster. API-based cluster provisioning is under development.
 
+The Kubernetes control plane has a **99.95% monthly uptime objective**. Worker nodes are governed by the **99.99% Compute objective**. These objectives apply to the services defined in our [Service Level Agreement](/compliance/service_level_agreement/), subject to its measurement rules and exclusions. They do not guarantee the availability of the customer's complete application.
+
 {{< custom-card-logo image="/img/graphics/safespring-cloud.webp" logo="/img/graphics/safespring-byline-blue.svg" logoAlt="Safespring logo" cardtitle="What this means in practice" >}}
 The service includes:
 
@@ -96,6 +98,8 @@ The service includes:
 {{< icon-block-horisontal color="#3C9BCD" icon="fa-solid fa-arrow-up-right-dots" text="Workloads can use storage, traffic handling, and GPU nodes" description="Cinder CSI provides persistent volumes. Cilium Gateway API and Traefik support traffic handling. GPU-capable worker nodes are available for workloads that need them." >}}
 
 The service is delivered from Safespring data centers in Sweden and Norway and runs on 100% renewable energy. It is for organizations that need control over jurisdiction, data location, and supplier dependency.
+
+For other Kubernetes offerings in our partner ecosystem, explore [Elastisys Welkin on Safespring]({{< relref "/services/compliant-kubernetes.md" >}}) and [Stakater's Kubernetes and OpenShift services]({{< relref "/services/stakater.md" >}}).
 
 ## Go deeper before technical evaluation
 

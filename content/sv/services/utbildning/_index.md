@@ -112,21 +112,9 @@ Våra kurser är noggrant researchade och strukturerade för att ge intensiv och
 - Interaktiva rundabordsdiskussioner och gruppsessioner
 - Praktiskt ”learning by doing”
 
-## Om instruktörerna
+## Kontakta oss om utbildning
 
-Kursplanen är utformad av experter och våra instruktörer är alla erfarna yrkespersoner. Kursmaterialet är alltid aktuellt och uppdaterat med de senaste tekniska framstegen.
-
-### Max Andersson
-
-_Teknisk projektledare och mjukvaruingenjör_
-
-Max har en bakgrund inom både datavetenskap och företagsekonomi. Han är specialiserad på utveckling av distribuerade applikationer och affärsutveckling. Tidigare arbete har handlat om att migrera äldre system till cloud-native samt bygga molninfrastruktur för att hantera storskaliga driftsättningar i hybridmolnsmiljöer.
-
-### Gabriel Paues
-
-_Molnarkitekt_
-
-Gabriel har en bakgrund inom nätverk och molntjänster och flera års erfarenhet av professionell utbildning. Gabriels energiska attityd gör att du lär dig det du behöver samtidigt som du har roligt.
+Har ni frågor om våra kurser eller vill ni diskutera vilken utbildning ert team behöver? Mejla [hello@safespring.com](mailto:hello@safespring.com) eller ring [08-55 10 73 70](tel:+46855107370).
 
 <script>
 var acc = document.getElementsByClassName("accordion");

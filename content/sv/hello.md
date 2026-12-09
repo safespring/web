@@ -3,6 +3,7 @@ title: "Hej, kul att du vill veta mer om Safespring"
 language: "sv"
 date: 2019-01-07T13:58:58+01:00
 draft: false
+noindex: true
 section: "Se demo"
 intro: "Safespring är den svenska publika molnplattformen som uppfyller europeiska dataskyddslagar. Vi är glada över att kunna erbjuda en säker och pålitlig plattform för våra kunder och deras data."
 background: "safespring-blue-fade2.svg"

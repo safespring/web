@@ -13,14 +13,17 @@ socialmediabild: ""
 section: "Teknologioppdatering"
 language: "nb"
 toc: ""
-sidebarlinkname: "Slik migrerer du"
-sidebarlinkurl: "https://docs.safespring.com/new/migrate-from-legacy/"
-sidebarlinkname2: "Kontakt kundestøtte"
-sidebarlinkurl2: "mailto:support@safespring.com"
+sidebarlinkname: "Kontakt kundestøtte"
+sidebarlinkurl: "mailto:support@safespring.com"
 aliases:
   - /blogg/2023/2023-01-updates-to-legacy-platform/
   - /tekniske-oppdateringer/2023-01-updates-to-legacy-platform/
 ---
+
+{{% note "Arkivert melding" %}}
+Denne meldingen er fra 2023. Migreringsveiledningen vi viste til, er fjernet. Kontakt [kundestøtte](mailto:support@safespring.com) hvis du har spørsmål.
+{{% /note %}}
+
 {{< ingress >}}
 Kjære kunder, Vi vil informere om at vår gamle plattform i sto1 blir stengt 1. mai.
 {{< /ingress >}}
@@ -36,12 +39,12 @@ Vi forstår at denne overgangen kan medføre ulemper, og vi vil forsikre deg om 
 - {{< inline "1. mai 2023:" >}} Den gamle plattformen i sto1 blir stengt.
 
 {{% note "Ingen ekstra kostnad ved migrering" %}}
-Når du flytter fra den gamle plattformen til den nye, trenger du ikke å betale for to miljøer. Les denne [veiledningen om hvordan du migrerer](https://docs.safespring.com/new/migrate-from-legacy/) for mer informasjon
+Når du flytter fra den gamle plattformen til den nye, trenger du ikke å betale for to miljøer. Les denne veiledningen om hvordan du migrerer for mer informasjon
 {{% /note %}}
 
 ### Jeg bruker den gamle plattformen – hva gjør jeg?
 
-- Før 1. mars 2023: [Migrer til den nye plattformen](https://docs.safespring.com/new/migrate-from-legacy/), siden det ikke kan opprettes nye instanser på den gamle plattformen etter denne datoen.
+- Før 1. mars 2023: Migrer til den nye plattformen, siden det ikke kan opprettes nye instanser på den gamle plattformen etter denne datoen.
 - Før 1. april 2023: Sørg for at du er klar for at den gamle plattformen blir stengt, siden støtten for den vil være begrenset etter denne datoen.
 - Før 1. mai 2023: Fullfør migreringen til den nye plattformen, ettersom den gamle plattformen i STO1 blir stengt denne datoen.
 - Hvis du har spørsmål eller bekymringer, kontakt Safesprings supportteam

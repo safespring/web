@@ -21,6 +21,8 @@ slug: "kontakt"
 
 ### Skriv til oss
 
+Vil du diskutere skyinfrastruktur og etterlevelse? [Snakk med en skyarkitekt](/demo/).
+
 Fyll ut skjemaet hvis du vil at vi kontakter deg. Du kan også sende e-post eller ringe oss direkte.
 
 {{< contact-form >}}
@@ -32,7 +34,7 @@ Fyll ut skjemaet hvis du vil at vi kontakter deg. Du kan også sende e-post elle
 Her finner du kontaktinformasjon til noen av våre ansatte. Ikke nøl med å ta kontakt hvis du har spørsmål eller trenger hjelp med noe spesifikt.
 
 {{< contact picture="fredric.webp" title="CCO" name="Fredric Wallsten" phone="+46766292502" email="fredric.wallsten@safespring.com" >}}
-{{< contact picture="gabriel.webp" title="Cloud Architect" name="Gabriel Paues" email="gabriel.paues@safespring.com" >}}
+{{< contact picture="rob-m.webp" title="CR&OO" name="Rob McCuaig" email="rob.mccuaig@safespring.com" >}}
 {{< contact picture="/marcus.webp" title="CMO" name="Marcus Boberg" phone="+46762117309" email="marcus.boberg@safespring.com" >}}
 
 {{< distance >}}

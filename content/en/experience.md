@@ -3,6 +3,7 @@ title: "Experience Safespring, based on OpenStack"
 language: "en"
 date: "2023-09-18"
 draft: false
+noindex: true
 tags: ""
 showthedate: false
 pageimage: ""

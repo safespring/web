@@ -49,6 +49,8 @@ Jag är CCO på Safespring och hjälper dig att använda våra tjänster som red
 {{< inline "E-post" >}} [hello@safespring.com](mailto:hello@safespring.com)
 {{% /custom-card %}}
 
+Läs om [NTT Securitys Samurai MDR på Safespring]({{< relref "/services/samurai.md" >}}).
+
 ## Några av våra partners
 
 <p class="partner-grid-intro">Vi samarbetar med specialister inom öppna plattformar, säker datahantering och nordisk digital infrastruktur.</p>

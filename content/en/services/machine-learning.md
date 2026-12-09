@@ -85,7 +85,7 @@ Explore technical documentation for GPU instances, a practical guide to running 
   >}}
   {{< manual-document-row
     title="Run a local language model with Ollama"
-    href="/blogg/2025/2025-12-run-llm-in-safespring-container-platform/"
+    href="/deep-dive/2025-12-run-llm-in-safespring-container-platform/"
     icon="fa-solid fa-terminal"
     label="Blog"
     description="Install NVIDIA drivers, Ollama, and Open-WebUI on an Ubuntu GPU instance."
@@ -99,7 +99,7 @@ Explore technical documentation for GPU instances, a practical guide to running 
   >}}
   {{< manual-document-row
     title="Federated machine learning with Scaleout"
-    href="/services/case/scaleout/"
+    href="/services/scaleout-systems-delivers-gdpr-secure-machine-learning-with-safespring/"
     icon="fa-solid fa-people-arrows"
     label="Case study"
     description="Scaleout discusses federated machine learning, data protection, and its work on Safespring's infrastructure."

@@ -83,11 +83,11 @@ Safespring lagrar eller övervakar inte SKE-klustrens loggar enligt tjänstens d
 <h2 id="ske-sla">Tillgänglighet och SLA</h2>
 <div class="service-sla-layout">
 <div class="service-sla-summary">
-<p class="service-sla-value">99,5 %</p>
-<p class="service-sla-label">Kontrollplan och Kubernetes-API</p>
+<p class="service-sla-value">99,95 %</p>
+<p class="service-sla-label">Kubernetes kontrollplan per kalendermånad</p>
 </div>
 <div class="service-sla-scope">
-<p>Workernoderna omfattas av Compute-SLA och ingår inte i detta kontrollplans-SLA. Exakta villkor framgår av avtalet.</p>
+<p>Workernoderna omfattas av Compute-målet på <strong>99,99 %</strong>. Läs om mätmetod och undantag i vårt <a href="/compliance/service_level_agreement/">Service Level Agreement</a>.</p>
 <p>Kontrollplanets SLA ska inte användas som ett löfte om hela applikationens tillgänglighet. Applikationens tillgänglighet beror också på antalet repliker och beroenden till lagring och databaser. <a href="https://docs.safespring.com/kubernetes/getting-started/">Läs tjänsteöversikten och SLA-avgränsningen</a>.</p>
 </div>
 </div>

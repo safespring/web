@@ -31,7 +31,7 @@ slug: "compute"
     {{< icon-block icon="fa-solid fa-lock-open" text="Ingen vendor lock-in" link="" color="#195F8C" >}}
     {{< icon-block icon="fa-solid fa-chart-line" text="Skalerbar infrastruktur" link="" color="#3C9BCD" >}}
     {{< icon-block icon="fa-solid fa-code" text="Open source" link="" color="#3C9BCD" >}}
-    {{< icon-block icon="fa-solid fa-cloud-upload-alt" text="99,9 % tilgængelighed" link="" color="#32cd32" >}}
+    {{< icon-block icon="fa-solid fa-cloud-upload-alt" text="99,99 % ifølge SLA" link="#compute-sla" color="#32cd32" >}}
 {{< /icon-block-container >}}
 
 
@@ -42,6 +42,10 @@ Safespring Compute giver organisationer en fleksibel infrastrukturplatform til v
 {{< /ingress >}}
 
 Med Safespring kan du oprette, starte og stoppe virtuelle maskiner med blot få enkle trin. Det er nemt at tilpasse efter dine behov takket være selvbetjening og fuld automatisering.
+
+### Tilgængelighed og SLA {#compute-sla}
+
+Compute (IaaS), netværk og bloklagring har et mål for oppetid på **99,99 % pr. kalendermåned** ifølge Safesprings [Service Level Agreement](/compliance/service_level_agreement/). Aftalen beskriver målemetode, undtagelser og kompensation. Undtagelserne omfatter blandt andet hardwarefejl, der påvirker en enkelt Compute-vært. Du har ansvar for redundans i applikationen og for at overvåge dine egne instanser.
 
 ### Dine data er GDPR-sikre
 

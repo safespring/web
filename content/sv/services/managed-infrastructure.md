@@ -118,7 +118,7 @@ I det publika molnet använder ni resurser i en gemensam plattform. För en priv
 <div>
 <h2 id="pc-ansvar">Ett tydligt ansvar på varje nivå</h2>
 <p>Safespring sköter molnplattformens driftsättning, löpande drift och programvaruunderhåll. Ni sköter applikationer och data, inklusive er strategi för säkerhetskopiering.</p>
-<p>Ström, kylning, anslutning och arbete på plats ligger hos er eller datacenterpartnern enligt valt upplägg. Exakt ansvar, support och servicenivåer fastställs i avtalet.</p>
+<p>Ström, kylning, anslutning och arbete på plats ligger hos er eller datacenterpartnern enligt valt upplägg. Avtalet anger ansvar, tillgänglighetsmål och krav på datacenter och kapacitetsanvändning. Supporten följer Safesprings <a href="/compliance/support_process/">supportprocess</a>.</p>
 </div>
 <div>{{< private-cloud-visual "responsibility" />}}</div>
 </section>
@@ -126,6 +126,7 @@ I det publika molnet använder ni resurser i en gemensam plattform. För en priv
 <section id="placering" class="service-section" aria-labelledby="pc-placering">
 <h2 id="pc-placering">Eget datacenter eller datacenterpartner</h2>
 <p>Om plattformen ska stå hos er behöver utrymme, el, kylning, anslutning och arbete på plats ingå i planeringen. Private Cloud kan även placeras hos T.Loop i Sverige; placering, kapacitet och villkor tas fram för lösningen.</p>
+<p>Läs även om <a href="{{< relref "/services/hybrid-infrastruktur.md" >}}">hybrid infrastruktur</a> och <a href="{{< relref "/services/tloop.md" >}}">Private Cloud i T.Loops Data Energy Center</a>.</p>
 {{< private-cloud-visual "placement" />}}
 </section>
 

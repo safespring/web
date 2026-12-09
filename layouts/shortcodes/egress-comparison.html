@@ -1,0 +1,118 @@
+{{- $data := hugo.Data.egress_comparison -}}
+{{- $language := .Site.Language.Lang -}}
+{{- $labels := index $data.locales $language -}}
+{{- $providers := sort $data.providers "monthly_usd" "asc" -}}
+{{- $maximum := 0.0 -}}
+{{- range $providers -}}
+  {{- if gt .monthly_usd $maximum -}}{{- $maximum = float .monthly_usd -}}{{- end -}}
+{{- end -}}
+{{- $id := printf "egress-comparison-%d" .Ordinal -}}
+
+<style>
+  .egress-comparison {
+    --egress-ink: #195f8c;
+    --egress-bar: #8fb4cb;
+    box-sizing: border-box;
+    margin: 2rem 0 1.5rem;
+    padding: clamp(20px, 4vw, 40px);
+    border-radius: 8px;
+    background: #e0ecf2;
+    color: var(--egress-ink);
+    font-family: var(--mon-font, "Montserrat", sans-serif);
+  }
+  .egress-comparison *, .egress-comparison *::before, .egress-comparison *::after { box-sizing: border-box; }
+  .egress-comparison .egress-comparison__header { margin: 0 0 24px; }
+  .egress-comparison .egress-comparison__title { margin: 0; color: var(--egress-ink); font-family: var(--hind-font, "Hind", sans-serif); font-size: clamp(27px, 3.2vw, 34px); font-weight: 500; line-height: 1.2; }
+  .egress-comparison .egress-comparison__unit { margin: 8px 0 0; color: var(--egress-ink); font-size: 12px; line-height: 1.5; }
+  .egress-comparison .egress-comparison__rows { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+  .egress-comparison .egress-comparison__row { display: grid; grid-template-columns: minmax(0, 1fr) 78px; align-items: center; gap: 18px; margin: 0; padding: 0; border: 0; color: var(--egress-ink); }
+  .egress-comparison .egress-comparison__row::before, .egress-comparison .egress-comparison__row::after { display: none; content: none; }
+  .egress-comparison .egress-comparison__logo { display: block; width: auto; height: 16px; max-width: none; margin: 0; padding: 0; object-fit: contain; object-position: left center; }
+  .egress-comparison .egress-comparison__plot { display: grid; grid-template-columns: 184px minmax(0, 1fr); min-width: 0; min-height: 46px; }
+  .egress-comparison .egress-comparison__brand { display: flex; align-items: center; padding: 8px 12px; border-radius: 4px 0 0 4px; background: var(--egress-bar); }
+  .egress-comparison .egress-comparison__track { min-width: 0; }
+  .egress-comparison .egress-comparison__bar { display: block; width: var(--egress-width); height: 100%; border-radius: 0 4px 4px 0; background: var(--egress-bar); }
+  .egress-comparison .egress-comparison__amount { text-align: right; white-space: nowrap; font-size: 21px; font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
+  .egress-comparison .egress-comparison__row--safespring .egress-comparison__amount { color: #267830; }
+  .egress-comparison .egress-comparison__row--safespring .egress-comparison__brand { border-radius: 4px; background: #eafaea; }
+  .egress-comparison .egress-comparison__caption { margin: 26px 0 0; color: var(--egress-ink); font-size: 11px; line-height: 1.6; }
+  details.egress-comparison-details, details.egress-comparison-details[open] { position: static; inset: auto; overflow: visible; z-index: auto; margin: 0 0 2rem; border-top: 1px solid #bed2df; border-bottom: 1px solid #bed2df; background: transparent; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; transition: none; }
+  details.egress-comparison-details > summary { position: static; inset: auto !important; display: flex; align-items: center; gap: 16px; float: none !important; width: auto; margin: 0 !important; padding: 16px 0 !important; border: 0; border-radius: 0; background: transparent; box-shadow: none; color: #195f8c; font-family: var(--hind-font, "Hind", sans-serif); font-size: 18px; font-weight: 400; line-height: 1.4; text-align: left; text-transform: none; white-space: normal; letter-spacing: normal; cursor: pointer; }
+  details.egress-comparison-details > summary::before { display: none !important; content: none !important; }
+  details.egress-comparison-details > summary::marker { content: ""; }
+  details.egress-comparison-details > summary::-webkit-details-marker { display: none; }
+  details.egress-comparison-details > summary::after { margin-left: auto; content: "+"; font-size: 26px; line-height: 1; }
+  details.egress-comparison-details[open] > summary::after { content: "−"; }
+  .egress-comparison-details > summary:hover { color: #123f5d; }
+  .egress-comparison-details > summary:focus-visible, .egress-comparison-details a:focus-visible { outline: 2px solid #195f8c; outline-offset: 4px; }
+  .egress-comparison-details .egress-comparison-details__intro { margin: 0 0 24px; font-size: 15px; line-height: 1.6; }
+  .egress-comparison-details .egress-comparison-details__list { margin: 0; }
+  .egress-comparison-details .egress-comparison-details__list dt { margin: 24px 0 6px; color: #195f8c; font-family: var(--hind-font, "Hind", sans-serif); font-size: 19px; font-weight: 600; line-height: 1.3; }
+  .egress-comparison-details .egress-comparison-details__list dt small { display: block; font-size: 15px; font-weight: 400; }
+  .egress-comparison-details .egress-comparison-details__list dd { margin: 0 0 24px; }
+  .egress-comparison-details .egress-comparison-details__list p { margin: 0 0 8px; font-size: 14px; line-height: 1.65; }
+  .egress-comparison-details .egress-comparison-details__list .egress-comparison-details__note { padding-left: 12px; border-left: 3px solid #bed2df; }
+  @media (max-width: 650px) {
+    .egress-comparison { padding: 24px 16px; }
+    .egress-comparison .egress-comparison__header { margin-bottom: 24px; }
+    .egress-comparison .egress-comparison__title { max-width: 260px; font-size: 28px; }
+    .egress-comparison .egress-comparison__row { grid-template-columns: minmax(0, 1fr) 54px; gap: 12px; }
+    .egress-comparison .egress-comparison__plot { grid-template-columns: 134px minmax(0, 1fr); min-height: 42px; }
+    .egress-comparison .egress-comparison__brand { padding: 8px; }
+    .egress-comparison .egress-comparison__logo { width: auto; height: 12px; }
+    .egress-comparison .egress-comparison__amount { font-size: 17px; }
+    .egress-comparison .egress-comparison__caption { font-size: 11px; }
+  }
+  @media print {
+    .egress-comparison { break-inside: avoid; print-color-adjust: exact; }
+    .egress-comparison-details { break-before: auto; }
+  }
+</style>
+
+<figure class="egress-comparison" aria-labelledby="{{ $id }}-title" aria-describedby="{{ $id }}-caption">
+  <header class="egress-comparison__header">
+    <h2 class="egress-comparison__title" id="{{ $id }}-title">{{ $labels.title }}</h2>
+    <p class="egress-comparison__unit">{{ $labels.unit }}</p>
+  </header>
+  <ol class="egress-comparison__rows" role="list" aria-label="{{ $labels.aria }}">
+    {{- range $providers -}}
+      {{- $width := div (mul (float .monthly_usd) 100.0) $maximum -}}
+    <li class="egress-comparison__row{{ if eq .id "safespring" }} egress-comparison__row--safespring{{ end }}">
+      <span class="egress-comparison__plot">
+        <span class="egress-comparison__brand"><img class="egress-comparison__logo" src="/img/logos/egress/{{ .id }}.svg" alt="{{ .name }}" width="116" height="30"></span>
+        <span class="egress-comparison__track" aria-hidden="true"><span class="egress-comparison__bar" style="--egress-width: {{ printf "%.4f%%" $width | safeCSS }}"></span></span>
+      </span>
+      <span class="egress-comparison__amount">{{ .amount_label }}</span>
+    </li>
+    {{- end }}
+  </ol>
+  <figcaption class="egress-comparison__caption" id="{{ $id }}-caption">
+    {{ $labels.caption }}
+  </figcaption>
+</figure>
+
+<details class="egress-comparison-details">
+  <summary>{{ $labels.summary }}</summary>
+  <p class="egress-comparison-details__intro">{{ $labels.scale }}</p>
+  <p class="egress-comparison-details__intro">{{ $labels.terms }}</p>
+  <p class="egress-comparison-details__intro">{{ $labels.method }}</p>
+  <dl class="egress-comparison-details__list">
+    {{- range $providers }}
+    {{- $copy := index .locales $language }}
+    {{- $source := .source }}
+    {{- if eq .id "safespring" }}
+      {{- $source = printf "%s#%s" (relref $.Page "/price.md") $labels.price_anchor }}
+    {{- end }}
+    <dt>{{ .name }}<small>{{ $copy.product }}</small></dt>
+    <dd>
+      <p>{{ $copy.scope }}</p>
+      <p>{{ if eq $language "en" }}{{ replace .calculation "," "." }}{{ else }}{{ .calculation }}{{ end }}</p>
+      {{- with $copy.note }}<p class="egress-comparison-details__note">{{ . }}</p>{{ end }}
+      <p>
+        <a href="{{ $source }}">{{ $copy.source_label | default (printf "%s – %s" .name $labels.prices) }}</a>
+        {{- with .additional_source }} · <a href="{{ . }}">{{ $copy.additional_source_label | default $labels.extra }}</a>{{ end }}
+      </p>
+    </dd>
+    {{- end }}
+  </dl>
+</details>

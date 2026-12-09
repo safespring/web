@@ -4,6 +4,7 @@ title: "Upplev Safespring – byggt på OpenStack"
 language: "sv"
 date: "2023-09-18"
 draft: false
+noindex: true
 tags: ""
 showthedate: false
 pageimage: ""

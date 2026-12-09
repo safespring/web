@@ -1,0 +1,317 @@
+{
+  "verified_on": "2026-11-11",
+  "locales": {
+    "sv": {
+      "title": "Trafikavgift för cirka 50 TB",
+      "unit": "USD per månad",
+      "aria": "Ungefärlig trafikavgift i USD per månad, lägst belopp först",
+      "caption": "Avrundade belopp. Volymer och villkor varierar.",
+      "summary": "Visa priser, beräkningar och källor",
+      "scale": "Varje stapel innehåller ett lika brett utrymme för logotypen. Den återstående längden är proportionell mot kostnaden.",
+      "terms": "Priser kontrollerade den 11 november 2026. Jämförelsen gäller utgående trafik till användare på internet, utan skatter eller avtalade rabatter. Google och DigitalOcean beräknas på 50 TiB, cirka 55 TB i decimalenheter.",
+      "method": "Vi räknar på en hel månad med hela den inkluderade trafikvolymen tillgänglig. Servrar, lagring och andra nätverkstjänster tillkommer. Exemplen gäller de valda produkterna och nätvägarna. Andra paket kan ge andra priser. Respektive leverantörs volymenheter anges nedan. Beloppen bygger på USD-priser, utan valutakonvertering.",
+      "price_anchor": "natverk",
+      "prices": "Priser",
+      "extra": "Villkor och prisunderlag"
+    },
+    "en": {
+      "title": "Data transfer charges for about 50 TB",
+      "unit": "USD per month",
+      "aria": "Estimated monthly data transfer charges in USD, lowest first",
+      "caption": "Rounded amounts. Volumes and terms vary.",
+      "summary": "Show prices, calculations and sources",
+      "scale": "The logo takes up the same amount of space in each bar. The remaining length is proportional to the charge.",
+      "terms": "Prices checked on 11 November 2026. We compare outbound traffic to users on the internet, excluding taxes and negotiated discounts. For Google and DigitalOcean we use 50 TiB, about 55 TB in decimal units.",
+      "method": "We assume a full month with the entire included traffic allowance available. Servers, storage and other network services cost extra. Prices depend on the product, network path and plan. Each example uses the provider’s own volume units and USD prices, with no currency conversion.",
+      "price_anchor": "network",
+      "prices": "Pricing",
+      "extra": "Terms and pricing data"
+    },
+    "nb": {
+      "title": "Trafikkavgift for cirka 50 TB",
+      "unit": "USD per måned",
+      "aria": "Anslått trafikkavgift i USD per måned, laveste beløp først",
+      "caption": "Avrundede beløp. Volumer og vilkår varierer.",
+      "summary": "Vis priser, beregninger og kilder",
+      "scale": "Logoen tar like mye plass i hver søyle. Resten av lengden er proporsjonal med kostnaden.",
+      "terms": "Prisene ble kontrollert 11. november 2026. Sammenligningen gjelder utgående trafikk til brukere på internett, uten avgifter eller avtalte rabatter. For Google og DigitalOcean bruker vi 50 TiB, omtrent 55 TB i desimalenheter.",
+      "method": "Vi regner med en hel måned der hele den inkluderte trafikkvoten er tilgjengelig. Servere, lagring og andre nettverkstjenester kommer i tillegg. Prisen avhenger av produkt, nettverksrute og abonnement. Vi bruker hver leverandørs egne volumenheter og priser i USD uten valutaomregning.",
+      "price_anchor": "nettverk",
+      "prices": "Priser",
+      "extra": "Vilkår og prisgrunnlag"
+    },
+    "da": {
+      "title": "Trafikafgift for cirka 50 TB",
+      "unit": "USD pr. måned",
+      "aria": "Anslået trafikafgift i USD pr. måned, laveste beløb først",
+      "caption": "Afrundede beløb. Mængder og vilkår varierer.",
+      "summary": "Vis priser, beregninger og kilder",
+      "scale": "Logoet fylder lige meget i hver søjle. Resten af længden er proportional med prisen.",
+      "terms": "Priserne blev kontrolleret den 11. november 2026. Vi sammenligner udgående trafik til brugere på internettet uden skatter eller aftalte rabatter. For Google og DigitalOcean regner vi med 50 TiB, cirka 55 TB i decimalenheder.",
+      "method": "Vi regner med en hel måned, hvor hele den inkluderede trafikmængde er til rådighed. Servere, lagerplads og andre netværkstjenester koster ekstra. Prisen afhænger af produkt, netværksrute og abonnement. Vi bruger de enkelte leverandørers enheder og priser i USD uden valutaomregning.",
+      "price_anchor": "netvrk",
+      "prices": "Priser",
+      "extra": "Vilkår og prisgrundlag"
+    }
+  },
+  "providers": [
+    {
+      "id": "safespring",
+      "name": "Safespring",
+      "monthly_usd": 0,
+      "amount_label": "0",
+      "calculation": "0 USD",
+      "locales": {
+        "sv": {
+          "product": "Våra egna infrastrukturtjänster",
+          "scope": "Inkommande och utgående trafik ingår i priset för våra egna infrastrukturtjänster. Servrar och lagring debiteras separat.",
+          "source_label": "Våra priser"
+        },
+        "en": {
+          "product": "Our own infrastructure services",
+          "scope": "Inbound and outbound traffic are included in the price of our own infrastructure services. Servers and storage are billed separately."
+        },
+        "nb": {
+          "product": "Våre egne infrastrukturtjenester",
+          "scope": "Innkommende og utgående trafikk er inkludert i prisen for våre egne infrastrukturtjenester. Servere og lagring faktureres separat."
+        },
+        "da": {
+          "product": "Vores egne infrastrukturtjenester",
+          "scope": "Indgående og udgående trafik er inkluderet i prisen for vores egne infrastrukturtjenester. Servere og lagerplads faktureres separat."
+        }
+      }
+    },
+    {
+      "id": "hetzner",
+      "name": "Hetzner",
+      "monthly_usd": 36,
+      "amount_label": "36",
+      "source": "https://www.hetzner.com/cloud/regular-performance/",
+      "additional_source": "https://www.hetzner.com/_resources/app/data/bench/cloud_data.json",
+      "calculation": "(50 − 20) × 1,20 = 36 USD",
+      "locales": {
+        "sv": {
+          "product": "Cloud CPX02 · Tyskland eller Finland",
+          "scope": "50 TB under en hel månad. 20 TB per server ingår. Vi använder Hetzners USD-listpris: 1,20 USD per extra TB.",
+          "source_label": "Hetzners priser",
+          "additional_source_label": "Kalkylatorns prisdata"
+        },
+        "en": {
+          "product": "Cloud CPX02 · Germany or Finland",
+          "scope": "50 TB over a full month. Each server includes 20 TB. We use Hetzner’s list price of USD 1.20 per additional TB."
+        },
+        "nb": {
+          "product": "Cloud CPX02 · Tyskland eller Finland",
+          "scope": "50 TB i løpet av en hel måned. 20 TB per server er inkludert. Vi bruker Hetzners listepris på 1,20 USD per ekstra TB."
+        },
+        "da": {
+          "product": "Cloud CPX02 · Tyskland eller Finland",
+          "scope": "50 TB på en hel måned. Hver server inkluderer 20 TB. Vi bruger Hetzners listepris på 1,20 USD pr. ekstra TB."
+        }
+      }
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle",
+      "monthly_usd": 350,
+      "amount_label": "350",
+      "source": "https://www.oracle.com/cloud/price-list/#networking",
+      "additional_source": "https://www.oracle.com/a/ocom/docs/cloudestimator2/data/products.json?ver=509",
+      "calculation": "(51 200 − 10 240) × 0,0085 = 348,16 USD",
+      "locales": {
+        "sv": {
+          "product": "OCI · Europa",
+          "scope": "51 200 GB enligt prislistans volymenheter. De första 10 240 GB ingår. Därefter kostar trafiken 0,0085 USD/GB.",
+          "source_label": "Oracles priser",
+          "additional_source_label": "Kalkylatorns prissteg (B88327)"
+        },
+        "en": {
+          "product": "OCI · Europe",
+          "scope": "51 200 GB using the units in the price list. The first 10 240 GB are included. Additional traffic costs USD 0.0085/GB."
+        },
+        "nb": {
+          "product": "OCI · Europa",
+          "scope": "51 200 GB i prislistens enheter. De første 10 240 GB er inkludert. Deretter er prisen 0,0085 USD/GB."
+        },
+        "da": {
+          "product": "OCI · Europa",
+          "scope": "51 200 GB i prislistens enheder. De første 10 240 GB er inkluderet. Derefter er prisen 0,0085 USD/GB."
+        }
+      }
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "monthly_usd": 500,
+      "amount_label": "500",
+      "source": "https://www.digitalocean.com/pricing/droplets",
+      "additional_source": "https://docs.digitalocean.com/platform/billing/bandwidth/",
+      "calculation": "(51 200 − 1 000) × 0,01 = 502 USD",
+      "locales": {
+        "sv": {
+          "product": "Basic Droplet · 1 GiB RAM, 1 vCPU",
+          "scope": "51 200 GiB (50 TiB) under en hel månad. Den valda instansen bidrar med 1 000 GiB till teamets gemensamma trafikpott. Därefter kostar trafiken 0,01 USD/GiB.",
+          "source_label": "DigitalOceans priser",
+          "additional_source_label": "Trafikvillkor"
+        },
+        "en": {
+          "product": "Basic Droplet · 1 GiB RAM, 1 vCPU",
+          "scope": "51 200 GiB (50 TiB) over a full month. This instance contributes 1 000 GiB to the team’s shared allowance. Additional traffic costs USD 0.01/GiB."
+        },
+        "nb": {
+          "product": "Basic Droplet · 1 GiB RAM, 1 vCPU",
+          "scope": "51 200 GiB (50 TiB) på en hel måned. Instansen bidrar med 1 000 GiB til teamets felles trafikkvote. Deretter er prisen 0,01 USD/GiB."
+        },
+        "da": {
+          "product": "Basic Droplet · 1 GiB RAM, 1 vCPU",
+          "scope": "51 200 GiB (50 TiB) på en hel måned. Instansen bidrager med 1 000 GiB til teamets fælles trafikpulje. Derefter er prisen 0,01 USD/GiB."
+        }
+      }
+    },
+    {
+      "id": "alibaba",
+      "name": "Alibaba Cloud",
+      "monthly_usd": 3410,
+      "amount_label": "3 410",
+      "source": "https://www.alibabacloud.com/help/en/cdt/internet-data-transfers",
+      "additional_source": "https://www.alibabacloud.com/help/en/cdt/product-overview/terms",
+      "calculation": "10 240 × 0,074 + (51 200 − 200 − 10 240) × 0,065 = 3 407,16 USD",
+      "locales": {
+        "sv": {
+          "product": "EIP/ECS via CDT · Frankfurt, BGP Multi-ISP",
+          "scope": "51 200 GB enligt prislistans volymenheter. Kontots fria 200 GB utanför Kina är tillgängliga. Första 10 240 GB efter frikvoten kostar 0,074 USD/GB, därefter 0,065 USD/GB i det aktuella steget.",
+          "source_label": "Alibabas priser",
+          "additional_source_label": "Volymenheter och beräkning"
+        },
+        "en": {
+          "product": "EIP/ECS via CDT · Frankfurt, BGP Multi-ISP",
+          "scope": "51 200 GB using the units in the price list. The full 200 GB allowance outside China is available. The first 10 240 GB beyond the allowance cost USD 0.074/GB and the next tier costs USD 0.065/GB."
+        },
+        "nb": {
+          "product": "EIP/ECS via CDT · Frankfurt, BGP Multi-ISP",
+          "scope": "51 200 GB i prislistens enheter. Hele gratiskvoten på 200 GB utenfor Kina er tilgjengelig. De første 10 240 GB etter gratiskvoten koster 0,074 USD/GB og neste trinn koster 0,065 USD/GB."
+        },
+        "da": {
+          "product": "EIP/ECS via CDT · Frankfurt, BGP Multi-ISP",
+          "scope": "51 200 GB i prislistens enheder. Hele den gratis kvote på 200 GB uden for Kina er til rådighed. De første 10 240 GB efter den gratis kvote koster 0,074 USD/GB og næste trin koster 0,065 USD/GB."
+        }
+      }
+    },
+    {
+      "id": "azure",
+      "name": "Azure",
+      "monthly_usd": 4180,
+      "amount_label": "4 180",
+      "source": "https://azure.microsoft.com/en-us/pricing/details/bandwidth/",
+      "calculation": "10 000 × 0,087 + 39 900 × 0,083 = 4 181,70 USD",
+      "locales": {
+        "sv": {
+          "product": "Europa · Microsoft Premium Global Network",
+          "scope": "50 000 GB enligt Azures definition av 50 TB. Första 100 GB är fria, nästa 10 000 GB kostar 0,087 USD/GB och resterande volym 0,083 USD/GB.",
+          "source_label": "Azures priser"
+        },
+        "en": {
+          "product": "Europe · Microsoft Premium Global Network",
+          "scope": "Azure defines 50 TB as 50 000 GB. The first 100 GB are free, the next 10 000 GB cost USD 0.087/GB and the rest cost USD 0.083/GB."
+        },
+        "nb": {
+          "product": "Europa · Microsoft Premium Global Network",
+          "scope": "Azure definerer 50 TB som 50 000 GB. De første 100 GB er gratis, de neste 10 000 GB koster 0,087 USD/GB og resten koster 0,083 USD/GB."
+        },
+        "da": {
+          "product": "Europa · Microsoft Premium Global Network",
+          "scope": "Azure definerer 50 TB som 50 000 GB. De første 100 GB er gratis, de næste 10 000 GB koster 0,087 USD/GB og resten koster 0,083 USD/GB."
+        }
+      }
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "monthly_usd": 4400,
+      "amount_label": "4 400",
+      "source": "https://aws.amazon.com/ec2/pricing/on-demand/",
+      "additional_source": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/useconsolidatedbilling-effective.html",
+      "calculation": "10 240 × 0,09 + (51 200 − 100 − 10 240) × 0,085 ≈ 4 395 USD",
+      "locales": {
+        "sv": {
+          "product": "EC2 · Stockholm till internet",
+          "scope": "51 200 GB enligt AWS volymenheter. Kontots gemensamma 100 GB-frikvot är tillgänglig. Första betalda steget kostar 0,09 USD/GB, därefter 0,085 USD/GB i det aktuella steget. Frikvotens placering i prisstegen kan påverka beloppet med cirka 0,50 USD.",
+          "source_label": "AWS priser",
+          "additional_source_label": "Volymsteg och enheter"
+        },
+        "en": {
+          "product": "EC2 · Stockholm to the internet",
+          "scope": "51 200 GB using AWS units. The full 100 GB shared account allowance is available. The first paid tier costs USD 0.09/GB and the next USD 0.085/GB. Where the allowance applies can change the total by about USD 0.50."
+        },
+        "nb": {
+          "product": "EC2 · Stockholm til internett",
+          "scope": "51 200 GB i AWS’ enheter. Hele kontoens felles gratiskvote på 100 GB er tilgjengelig. Første betalte trinn koster 0,09 USD/GB og neste 0,085 USD/GB. Hvor gratiskvoten trekkes fra, kan påvirke beløpet med rundt 0,50 USD."
+        },
+        "da": {
+          "product": "EC2 · Stockholm til internettet",
+          "scope": "51 200 GB i AWS’ enheder. Hele kontoens fælles gratis kvote på 100 GB er til rådighed. Første betalingstrin koster 0,09 USD/GB og næste trin 0,085 USD/GB. Placeringen af den gratis kvote kan påvirke beløbet med cirka 0,50 USD."
+        }
+      }
+    },
+    {
+      "id": "google",
+      "name": "Google Cloud",
+      "monthly_usd": 4410,
+      "amount_label": "4 410",
+      "source": "https://cloud.google.com/vpc/network-pricing",
+      "calculation": "1 024 × 0,12 + 9 216 × 0,11 + 40 960 × 0,08 = 4 413,44 USD",
+      "locales": {
+        "sv": {
+          "product": "Compute Engine · Stockholm till Europa, Premium Tier",
+          "scope": "51 200 GiB (50 TiB). Ingen fri volym i detta Stockholmsexempel. Första 1 024 GiB kostar 0,12 USD/GiB, nästa 9 216 GiB 0,11 och återstående 40 960 GiB 0,08. Välj Stockholm i prislistans regionväljare.",
+          "source_label": "Googles priser"
+        },
+        "en": {
+          "product": "Compute Engine · Stockholm to Europe, Premium Tier",
+          "scope": "51 200 GiB (50 TiB). This Stockholm example has no free allowance. The first 1 024 GiB cost USD 0.12/GiB, the next 9 216 GiB USD 0.11/GiB and the remaining 40 960 GiB USD 0.08/GiB. Select Stockholm in the region menu on the pricing page."
+        },
+        "nb": {
+          "product": "Compute Engine · Stockholm til Europa, Premium Tier",
+          "scope": "51 200 GiB (50 TiB). Dette eksemplet fra Stockholm har ingen gratiskvote. De første 1 024 GiB koster 0,12 USD/GiB, de neste 9 216 GiB 0,11 USD/GiB og de siste 40 960 GiB 0,08 USD/GiB. Velg Stockholm i regionmenyen i prislisten."
+        },
+        "da": {
+          "product": "Compute Engine · Stockholm til Europa, Premium Tier",
+          "scope": "51 200 GiB (50 TiB). Dette eksempel fra Stockholm har ingen gratis kvote. De første 1 024 GiB koster 0,12 USD/GiB, de næste 9 216 GiB 0,11 USD/GiB og de sidste 40 960 GiB 0,08 USD/GiB. Vælg Stockholm i prislistens regionsmenu."
+        }
+      }
+    },
+    {
+      "id": "ibm",
+      "name": "IBM Cloud",
+      "monthly_usd": 4480,
+      "amount_label": "4 480",
+      "source": "https://cloud.ibm.com/docs/bandwidth-metering?topic=bandwidth-metering-faqs",
+      "additional_source": "https://cloud.ibm.com/docs/virtual-servers?topic=virtual-servers-ordering-vs-public",
+      "calculation": "(50 000 − 250) × 0,09 = 4 477,50 USD",
+      "locales": {
+        "sv": {
+          "product": "Classic VSI · Europa, standardkvot",
+          "scope": "Vi räknar med 50 000 GB för en månadsdebiterad instans med publik anslutning. Standardkvoten är 250 GB, därefter 0,09 USD/GB. Inget extra trafikpaket är valt.",
+          "note": "Med tillvalet 20 000 GB för 999 USD blir samma trafikvolym i stället 3 699 USD. Stapeln visar standardkvoten, inte det billigaste trafikpaketet.",
+          "source_label": "IBMs trafikpriser",
+          "additional_source_label": "Villkor för månadsinstanser"
+        },
+        "en": {
+          "product": "Classic VSI · Europe, standard allowance",
+          "scope": "50 000 GB for a monthly instance with public connectivity. The standard allowance is 250 GB. Additional traffic costs USD 0.09/GB. No extra traffic package is selected.",
+          "note": "The optional 20 000 GB package costs USD 999 and brings the total for the same volume to USD 3 699. The chart uses the standard allowance."
+        },
+        "nb": {
+          "product": "Classic VSI · Europa, standardkvote",
+          "scope": "50 000 GB for en månedsfakturert instans med offentlig tilkobling. Standardkvoten er 250 GB. Deretter er prisen 0,09 USD/GB. Vi har ikke valgt noen ekstra trafikkpakke.",
+          "note": "Med tilleggspakken på 20 000 GB for 999 USD blir prisen for samme trafikkvolum 3 699 USD. Søylen viser standardkvoten."
+        },
+        "da": {
+          "product": "Classic VSI · Europa, standardkvote",
+          "scope": "50 000 GB for en månedsafregnet instans med offentlig forbindelse. Standardkvoten er 250 GB. Derefter er prisen 0,09 USD/GB. Vi har ikke valgt en ekstra trafikpakke.",
+          "note": "Med tilvalget på 20 000 GB til 999 USD bliver prisen for den samme trafikmængde 3 699 USD. Søjlen viser standardkvoten."
+        }
+      }
+    }
+  ]
+}

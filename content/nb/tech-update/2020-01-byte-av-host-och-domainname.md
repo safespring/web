@@ -38,7 +38,7 @@ Dette påvirker de kundene som tar backup mot TSM1 (tsm1.cloud.ipnett.se), de so
 <p>Filen dsm.sys (Unix-lignende) eller dsm.opt (Win) må endre parameteren til TCPSERVERADDRESS fra `tsm1.cloud.ipnett.se` til `tsm1.backup.sto2.safedc.net`, og root-sertifikatet for safedc.net skal inn i den keystore som brukes av IBM TSM `dsmcert.kdb`. </p><p>Eksisterende gamle sertifikater i keystoren kan bli stående, det gjør ingen skade. </p><p>Byttet vil heller ikke påvirke operativsystemets egne sertifikater eller andre installerte applikasjoner som bruker sertifikater.</p>
 <h3>Mer informasjon</h3>
 <ul>
-  <li><a href="https://docs.safespring.com/service/domain-changes/">Dokumentasjon: Endringer i Safespring-domenenavn</a></li>
+  <li>Dokumentasjon: Endringer i Safespring-domenenavn</li>
   <li><a href="https://github.com/safespring/cloud-BaaS/tree/master/pki">Hjelpeskript for migrering og CA rotsertifikat</a></li>
   <li><a href="https://github.com/safespring/cloud-BaaS/blob/master/pki/SafeDC-Net-Root-CA.pem">Sertifikat som skal legges til i keystore </a></li>
   <li><b>Linux:</b>
@@ -92,7 +92,7 @@ Dette påvirker kun kunder som tar backup mot TSM1 (tsm1.cloud.ipnett.se). Kunde
 <p>Filen dsm.sys (Unix-lignende OS) eller dsm.opt (Win) må få TCPSERVERADDRESS oppdatert fra tsm1.cloud.ipnett.se til <b>tsm1.backup.sto2.safedc.net</b> og root-CA for safedc.net må legges inn i IBM TSM-keystore (dsmcert.kdb).</p><p>Det/de gamle sertifikatene i keystoren kan bli værende; det gjør ingen skade om de blir liggende. Dette vil ikke påvirke operativsystemets sertifikatlager eller andre applikasjoner som bruker sertifikater. </p>
 <h3>Mer informasjon</h3>
 <ul>
-  <li><a href="https://docs.safespring.com/service/domain-changes/">Dokumentasjon: Endringer i Safespring-domenenavn</a></li>
+  <li>Dokumentasjon: Endringer i Safespring-domenenavn</li>
   <li><a href="https://github.com/safespring/cloud-BaaS/tree/master/pki">Hjelpeskript for migrering og CA rotsertifikat</a></li>
   <li><a href="https://github.com/safespring/cloud-BaaS/blob/master/pki/SafeDC-Net-Root-CA.pem">Sertifikat som skal legges til i keystore </a></li>
   <li><b>Linux:</b>

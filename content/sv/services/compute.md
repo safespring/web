@@ -100,6 +100,8 @@ Safespring sköter den infrastruktur där era virtuella servrar körs. Ni hanter
 Ni väljer operativsystem och sköter applikationer, uppdateringar och behörigheter. Automatiska backuper av era virtuella maskiner ingår inte i Compute.
   {{< /card-grid-item >}}
 {{< /card-grid >}}
+<h3 id="tillganglighet-och-sla">Tillgänglighet och SLA</h3>
+<p>Compute (IaaS), nätverk och blocklagring har ett tillgänglighetsmål på <strong>99,99 % per kalendermånad</strong>, enligt Safesprings <a href="/compliance/service_level_agreement/">Service Level Agreement</a>. Avtalet beskriver mätning, undantag och kompensation. Bland annat undantas hårdvarufel som påverkar en enskild compute-värd. Kunden ansvarar för applikationens redundans och för att övervaka sina egna instanser.</p>
 {{< note title="Planera återställningen" color="middle-blue" >}}
 Snapshots och redundant lagring ersätter inte en backupstrategi. Välj hur era data ska skyddas och prova att de kan återställas. S3-objektlagring är en separat tjänst: [Safespring Storage]({{< relref "services/storage" >}}).
 {{< /note >}}

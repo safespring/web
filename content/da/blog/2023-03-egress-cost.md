@@ -3,7 +3,8 @@ ai: true
 title: "Safespring opkræver ingen trafikgebyrer."
 slug: "safespring-opkraever-ingen-trafikgebyrer"
 date: "2023-03-20"
-intro: "Egress-omkostninger, eller udgående trafikomkostninger, er en omkostning, der ofte bliver glemt, når man bruger infrastruktur som en tjeneste, men som er en almindelig form for leverandørindlåsning."
+lastmod: "2026-11-11"
+intro: "Afgifter for udgående trafik kan påvirke både dine cloudomkostninger og dit valg af leverandør. Hos os er trafikken inkluderet i prisen for vores egne infrastrukturtjenester."
 draft: false
 tags: ["Svenska"]
 showthedate: true
@@ -21,26 +22,29 @@ aliases:
   - /blogg/2023/2023-03-egress-cost/
   - /blog/2023-03-egress-cost/
 ---
-![Safespring har nul egress-omkostninger for dataoverførsel](/img/blogg/safespring-zero-egress-cost.svg)
+
+*Opdateret den 11. november 2026. Oprindeligt udgivet den 20. marts 2023.*
+
+{{< egress-comparison >}}
 
 {{< ingress >}}
-Egress-omkostning refererer til omkostningen ved at sende data fra skyen til en brugers enhed eller en anden cloudtjeneste uden for den specifikke sky.
+Egress er udgående trafik fra skyen. Du kan blive opkrævet et gebyr for at sende data til en brugers enhed eller til en tjeneste i en anden cloud.
 {{< /ingress >}}
 
-Omkostningen ved at uploade og downloade data er en vigtig faktor at tage højde for, når man bruger cloudtjenester. Ved at være opmærksom på dens eksistens og planlægge for den på forhånd kan man undgå uønskede udgifter og maksimere omkostningseffektiviteten i brugen af cloudtjenester.
+Prisen for dataoverførsel er en vigtig faktor, når du bruger cloudtjenester. Ved at tage højde for trafikafgifter på forhånd kan du undgå uventede udgifter og bruge cloudtjenesterne mere omkostningseffektivt.
 
-### Hvorfor er egress-omkostninger en vigtig faktor at overveje, når man bruger cloudtjenester?
+## Hvordan påvirker trafikafgifter valget af cloudleverandør?
 
-For det første kan det blive en uventet omkostning for brugere, der ikke kender til den. Egress-omkostninger kan lægge betydelige udgifter til en virksomheds budget, og det kan være svært at forudsige eller planlægge for. For det andet kan det påvirke valget af, hvilken IaaS-leverandør man vælger at bruge. Da egress-omkostninger kan variere mellem forskellige cloududbydere, kan det påvirke, hvilket alternativ der er mest omkostningseffektivt for en konkret organisation eller anvendelse.
+Udgående trafik kan udgøre en betydelig del af budgettet, og det kan være svært at forudsige udgifterne. Leverandørerne har forskellige priser. Hvilken løsning der er mest omkostningseffektiv, afhænger derfor af, hvordan virksomheden bruger tjenesten.
 
-Trafikomkostninger kan fungere som en låsemekanisme for cloududbydere, fordi kunder kan have svært ved at skifte på grund af de høje omkostninger til udgående trafik. Det gør det vigtigt at overveje både direkte og indirekte omkostninger, når man vælger en cloududbyder.
+Trafikafgifter kan også medføre leverandørbinding og påvirke, hvordan du flytter og bruger dine data. [AWS](https://aws.amazon.com/ec2/faqs/), [Azure](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/cancel-azure-subscription) og [Google Cloud](https://cloud.google.com/exit-cloud) tilbyder nu gratis udflytning på visse betingelser. Løbende trafik kan stadig koste penge. Tag derfor højde for både direkte og indirekte omkostninger, når du vælger leverandør.
 
-### Hvorfor opkræver Safespring ikke trafikomkostninger?
+## Hvorfor inkluderer vi trafik i prisen?
 
-Safespring tror på vigtigheden af åbne standarder og open source-software for at fremme innovation, samarbejde og frihed i IT-branchen. Ved at bruge åbne standarder og open source-software kan Safespring tilbyde en cloudløsning, der er fleksibel og skalerbar, hvilket muliggør tilpasning efter kundernes behov og ønsker.
+Åbne standarder og open source-software fremmer innovation, samarbejde og valgfrihed inden for IT. De gør det muligt at tilbyde en fleksibel og skalerbar cloudløsning, der kan tilpasses kundernes behov.
 
-Safespring tror også på vigtigheden af digital suverænitet, hvilket betyder, at brugerne skal have kontrol over deres egne data. Safespring tilbyder en cloudløsning, der er bygget på en infrastruktur baseret på OpenStack, en åben platform for cloudtjenester. Dette giver en høj grad af kontrol over data og sikkerhed for Safesprings kunder.
+Vi tror også på digital suverænitet. Det betyder, at du skal have kontrol over dine egne data. Med [Safespring Compute]({{% relref "/services/compute.md" %}}) tilbyder vi infrastruktur baseret på OpenStack, en åben platform til cloudtjenester.
 
-Ved at fokusere på åbne standarder, open source-software og datasuverænitet kan Safespring tilbyde en cloudløsning, der både er pålidelig og fleksibel, samtidig med at kunderne har kontrol over deres egne data.
+Med åbne standarder, open source og datasuverænitet vil vi tilbyde en pålidelig og fleksibel cloudløsning, hvor du har kontrol over dine data. I vores egne infrastrukturtjenester [er både indgående og udgående trafik inkluderet i prisen]({{% relref "/price.md" %}}#netvrk).
 
-{{% horisontal-card image="/img/graphics/safespring-image.svg" linkref="/services/compute.md" linktext="Læs mere" cardtitle="En svensk public cloudplatform" text="Vores infrastrukturtjeneste kører i sikre datacentre inden for EU og er ikke påvirket af udenlandske love som CLOUD Act eller FISA 702." %}}
+{{% horisontal-card image="/img/graphics/safespring-image.svg" linkref="/services/compute.md" linktext="Læs mere om Compute" cardtitle="Virtuelle servere med OpenStack" text="Vi tilbyder virtuelle servere baseret på OpenStack. Indgående og udgående trafik er inkluderet i prisen." %}}

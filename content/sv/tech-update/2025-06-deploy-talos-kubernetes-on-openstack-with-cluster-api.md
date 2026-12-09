@@ -349,7 +349,7 @@ kubectl label secret -n safespring safespring-demo-cloud-config clusterctl.clust
 # https://cluster-api-openstack.sigs.k8s.io/clusteropenstack/configuration.html
 #  Set clusterctl.cluster.x-k8s.io/move label for the secret created from OPENSTACK_CLOUD_YAML_B64 in order to successfully move objects from bootstrap cluster to target cluster. 
 ```
-För mer information om hur du skaffar autentiseringsuppgifter för applikationer, se vår dokumentation om hur du [skapar autentiseringsuppgifter för applikationer](https://docs.safespring.com/new/app-creds/#creating-application-credentials-using-the-dashboard).
+För mer information om hur du skaffar autentiseringsuppgifter för applikationer, se vår dokumentation om hur du [skapar autentiseringsuppgifter för applikationer](https://docs.safespring.com/compute/app-creds/#creating-application-credentials-using-the-dashboard).
 ```yaml
 apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
 kind: OpenStackMachineTemplate

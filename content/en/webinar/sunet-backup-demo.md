@@ -56,8 +56,4 @@ Gabriel Paues from Safespring walks through the Sunet Backup Service (BaaS) toge
 
 ## Contact
 
-**Anders Nilsson**, Sunet  
-anders@sunet.se
-
-**Gabriel Paues**, Safespring  
-gabriel.paues@safespring.com
+Would you like to discuss Safespring Backup with a solution architect? Email [hello@safespring.com](mailto:hello@safespring.com) or call [+46 8 55 10 73 70](tel:+46855107370).

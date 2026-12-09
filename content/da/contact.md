@@ -32,7 +32,7 @@ Udfyld formularen, hvis du vil have os til at kontakte dig. Du kan også sende e
 Her finder du kontaktinformation til nogle af vores medarbejdere. Tøv ikke med at tage kontakt, hvis du har spørgsmål eller har brug for hjælp med noget specifikt.
 
 {{< contact picture="fredric.webp" title="CCO" name="Fredric Wallsten" phone="+46766292502" email="fredric.wallsten@safespring.com" >}}
-{{< contact picture="gabriel.webp" title="Cloud Architect" name="Gabriel Paues" email="gabriel.paues@safespring.com" >}}
+{{< contact picture="rob-m.webp" title="CR&OO" name="Rob McCuaig" email="rob.mccuaig@safespring.com" >}}
 {{< contact picture="/marcus.webp" title="Marketing Manager" name="Marcus Boberg" phone="+46762117309" email="marcus.boberg@safespring.com" >}}
 
 {{< distance >}}

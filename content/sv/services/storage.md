@@ -1,7 +1,7 @@
 ---
 layout: "service-landing"
-title: "S3-kompatibel objektlagring för företag"
-metatitle: "S3-kompatibel objektlagring i Sverige"
+title: "S3-lagring i Sverige och Norge"
+metatitle: "S3-lagring i Sverige och Norge"
 language: "sv"
 documentation: "Storage"
 cardtitle: "Storskalig lagring"
@@ -11,11 +11,11 @@ cardcolor: "#f4670f"
 cardorder: "4"
 date: 2024-09-22T10:50:10+02:00
 draft: false
-intro: "S3-kompatibel lagring för applikationer, arkiv och backupverktyg. Jämför Standard och Archive, kompatibilitet, kvoter och pris."
-cardintro: "S3-kompatibel objektlagring med Standard och Archive."
+intro: "S3-kompatibel objektlagring i Stockholm och Oslo. Lagra filer för din applikation, lås en extra säkerhetskopia eller arkivera stora filer i Stockholm."
+cardintro: "S3-kompatibel objektlagring för applikationer, arkiv och extra säkerhetskopior."
 background: "safespring-storage-background.svg"
-form: "yes"
-sidebarlinkname: "Kom igång"
+form: "no"
+sidebarlinkname: "Kontakta oss om S3"
 sidebarlinkurl: "#contact"
 sidebarlinkname2: "Pris för Storage"
 sidebarlinkurl2: "/pris/#safespring-storage-s3"
@@ -34,116 +34,102 @@ aliases:
   - /tjanster/safespring-storage/
 ---
 
-<section class="service-section service-split service-intro" aria-labelledby="storage-intro">
-<div>
-<p class="service-eyebrow">Safespring Storage</p>
-<h2 id="storage-intro">Objektlagring som ansluter till era system</h2>
-</div>
+<section id="storage-intro" class="service-section service-split service-intro" aria-labelledby="objektlasning">
 <div class="service-copy">
-<p>S3-kompatibel objektlagring för applikationer och dataarkiv, som också kan användas som lagringsmål för backupverktyg. Välj lagringstyp och dataplacering utifrån hur era data används.</p>
-<p>Åtkomsten sker via ett S3-API. En fildelningslösning med användargränssnitt behöver en separat applikation.</p>
-<div class="service-actions"><a class="button" href="/pris/#safespring-storage-s3">Se priser för Storage</a><a class="text-button" href="#lagringstyper">Jämför Standard och Archive</a></div>
-</div>
-</section>
 
-<section class="service-section" aria-labelledby="lagringstyper">
-<h2 id="lagringstyper">Löpande åtkomst eller långsiktigt arkiv?</h2>
-{{< card-grid columns="2" ariaLabel="Jämförelse av Standard och Archive" >}}
-  {{< card-grid-item code="STANDARD" title="För data som används ofta" >}}
-För applikationer som ofta läser och skriver data. Standard finns dokumenterad i Stockholm och Oslo.
+## Objektlåsning (S3 Object Lock) {#objektlasning}
 
-Publicerade standardkvoter: 10 buckets med 1 TB per bucket och en miljon objekt per bucket.
-  {{< /card-grid-item >}}
-  {{< card-grid-item code="ARCHIVE" title="För stora objekt som används sällan" >}}
-För större objekt som skrivs sällan och läses sporadiskt, exempelvis arkiv eller ett externt lagringsmål för ett backupverktyg. Archive är dokumenterad på STO2 i Stockholm.
+Objektlåsning finns för alla konton i Safespring Storage. Du kan skydda en viss version av en fil mot radering och överskrivning under en bestämd tid. Du aktiverar funktionen när du skapar en lagringsbehållare (bucket). Du kan ange låstiden när du laddar upp en fil eller välja en standardtid för nya objektversioner i behållaren. [Låsläget](#laslagen) avgör om någon kan kringgå skyddet.
 
-Publicerade standardkvoter: 2 buckets med 32 TB per bucket och en miljon objekt per bucket.
-  {{< /card-grid-item >}}
-{{< /card-grid >}}
-{{< note title="Archive har en separat kontotyp" color="middle-blue" >}}
-Archive är en separat tjänst, inte en automatisk övergång till en annan lagringsklass i samma bucket. Välj endpoint efter överenskommen variant och dataplacering. Stäm av större kvotbehov innan ni bygger lösningen kring dem.
-{{< /note >}}
-<p><a href="https://docs.safespring.com/storage/quota/">Läs om kvoter för Standard och Archive</a>.</p>
-</section>
-
-<section class="service-section service-split" aria-labelledby="storage-kompatibilitet">
-<div>
-<h2 id="storage-kompatibilitet">Utgå från de S3-funktioner ni använder</h2>
-<p>Vanliga S3-operationer och flera S3-klienter stöds. Kontrollera de funktioner applikationen faktiskt använder före en flytt.</p>
 </div>
 <div>
-{{< timeline ariaLabel="Kontroller inför en S3-integration" >}}
-  {{< timeline-item label="01" title="Anslut till rätt endpoint" >}}
-<p>Stäm av dataplacering, path-style-adressering och autentisering mot klientens konfigurationsguide.</p>
-  {{< /timeline-item >}}
-  {{< timeline-item label="02" title="Kontrollera funktioner och kryptering" >}}
-<p>Safespring Storage är inte identiskt med Amazon S3. AWS SSE-S3, SSE-KMS och Cross-Region Replication anges som ej stödda i kompatibilitetsmatrisen. Förutsätt inte en automatisk kopia mellan regioner.</p>
-  {{< /timeline-item >}}
-  {{< timeline-item label="03" title="Prova ert verktyg före dataflytten" >}}
-<p>Testa de operationer ni behöver, exempelvis uppladdning, läsning och radering, i en avgränsad miljö innan ni flyttar produktionsdata.</p>
-  {{< /timeline-item >}}
-{{< /timeline >}}
-<div class="service-actions"><a class="text-button" href="https://docs.safespring.com/storage/s3-compatibility/">Läs kompatibilitetsmatrisen</a></div>
+
+{{< icon-block-horisontal icon="fa-solid fa-layer-group" color="#3C9BCD" text="S3 Standard för applikationer" description="För data som du ofta läser eller skriver." link="#standard" >}}
+
+{{< icon-block-horisontal icon="fa-solid fa-boxes-packing" color="#3C9BCD" text="S3 Archive för arkivering" description="För stora filer som du sällan hämtar." link="#archive" >}}
+
+{{< icon-block-horisontal icon="fa-solid fa-cloud-arrow-up" color="#3C9BCD" text="En extra kopia med ditt backupverktyg" description="Lägg säkerhetskopian på en annan plats." link="#extra-kopia" >}}
+
 </div>
 </section>
 
-<section class="service-section" aria-labelledby="storage-backup">
-<h2 id="storage-backup">Ett lagringsmål i er backupstrategi</h2>
-{{< card-grid columns="2" ariaLabel="Lagring och kundens backupansvar" >}}
-  {{< card-grid-item code="LAGRING" title="Anslut ert backupverktyg" >}}
-Storage kan utvärderas som lagringsmål för ett backupverktyg. Det innebär inte att Safespring sköter hela backupflödet eller gör automatiska backuper av era buckets och objekt.
-  {{< /card-grid-item >}}
-  {{< card-grid-item code="ERT TEAM" title="Konfigurera och prova återställning" >}}
-Ni väljer vilka data som ska skyddas och konfigurerar verktyget. Redundans, versionshantering och eventuell objektlåsning ersätter inte en genomtänkt backupstrategi.
-  {{< /card-grid-item >}}
-{{< /card-grid >}}
-<p><a href="https://docs.safespring.com/storage/security-compliance/data-management/">Läs om ansvar och datahantering</a>.</p>
+<section id="storage-backup" class="service-section" aria-labelledby="extra-kopia">
+
+## En extra kopia med ditt backupverktyg {#extra-kopia}
+
+Har du redan backup kan du använda ditt verktyg för att skicka en extra kopia till oss. Välj en annan plats än den där du har din vanliga backup. Kontrollera att din version av verktyget kan använda vår S3-adress. Vill du låsa kopian behöver verktyget också fungera med det låsläge och den låstid du väljer.
+
+Storage säkerhetskopierar inte dina buckets eller objekt automatiskt. Du ansvarar för kopieringen och återläsningen. Gör en provkopia med ditt verktyg och testa att läsa tillbaka en fil. Om kopian ska vara låst, kontrollera också att objektversionen har fått den låstid du valt.
+
+Söker du backup som tjänst? Läs om [Safespring Backup]({{< relref "/services/backup.md" >}}).
+
 </section>
 
-<section class="service-section service-split" aria-labelledby="storage-kostnad">
+<section id="lagringstyper" class="service-section" aria-labelledby="lagringsplats">
+
+## Var vill du lagra dina data? {#lagringsplats}
+
+Måste dina data ligga enbart i Sverige eller enbart i Norge? Ange landet när du beställer. [S3-adresser per plats](https://docs.safespring.com/storage/getting-started/#connection-details) · [Personuppgiftsbiträdesavtal](/compliance/data_processing_agreement/)
+
+Vårt ledningssystem för informationssäkerhet är certifierat enligt ISO/IEC 27001. [Se certifikatet och vad det omfattar]({{< relref "/compliance/iso-27001.md" >}}).
+
+<div class="service-split">
 <div>
-<h2 id="storage-kostnad">Räkna på lagring och användning</h2>
-<p>Planera både datamängd och antal objekt. Lagringskostnaden behöver beräknas för vald tjänst och användning.</p>
-<div class="service-actions"><a class="button" href="/pris/#safespring-storage-s3">Se priser för Storage</a></div>
+
+### Standard för applikationer {#standard}
+
+Välj Standard för till exempel bilder i en webbtjänst eller dokument som användare hämtar ofta. Standard finns i Stockholm och Oslo. Anslut applikationen till S3-adressen för den plats där ditt projekt finns.
+
 </div>
 <div>
-{{< note title="Ingen separat ingress- eller egressavgift" color="middle-blue" >}}
-Safespring tar inte ut ingress- eller egressavgifter för Storage. Överföringen in till och ut från tjänsten har alltså ingen separat trafikavgift. Själva lagringen har fortfarande en kostnad.
-{{< /note >}}
+
+### Archive för större objekt {#archive}
+
+Archive finns i Stockholm (STO2). Välj arkivlagring för större filer som du skriver en gång och sedan sällan hämtar, till exempel inspelad video. Om hämtningen måste vara klar inom en viss tid kan du testa med en fil i den storlek du brukar använda.
+
 </div>
+</div>
+
+### Objektlagring i praktiken
+
+När du ser [vårt webbinarium om fysisk säkerhet]({{< relref "/webinar/ta-kontroll/fysisk-sakerhet.md" >}}) hämtar spelaren videon från Storage i Stockholm. SciLifeLab använder vår objektlagring för att [leverera data till forskare]({{< relref "/services/case/scilifelab.md" >}}).
+
 </section>
 
-<section class="service-section" aria-labelledby="storage-guider">
-<h2 id="storage-guider">Konfigurationsguider för era verktyg</h2>
-{{< manual-document-table >}}
-  {{< manual-document-row title="AWS CLI" href="https://docs.safespring.com/storage/howto/configs/aws-cli/" label="Guide" description="Konfiguration för kommandoradsverktyget." >}}
-  {{< manual-document-row title="Cyberduck" href="https://docs.safespring.com/storage/howto/configs/cyberduck/" label="Guide" description="Anslut Cyberduck till Storage." >}}
-  {{< manual-document-row title="MinIO Client" href="https://docs.safespring.com/storage/howto/configs/minio-client/" label="Guide" description="Konfiguration av MinIO Client." >}}
-{{< /manual-document-table >}}
+<section id="storage-kostnad" class="service-section" aria-labelledby="pris">
+
+## Vad kostar S3-lagring? {#pris}
+
+För 30 dagars lagring kostar Standard **500 kr per TB** och Archive **350 kr per TB**, exklusive moms. Trafik till och från våra infrastrukturtjänster ingår.
+
+[Se prislistan för Storage](/pris/#safespring-storage-s3)
+
 </section>
 
-<section class="service-section" aria-labelledby="storage-fragor">
-<h2 id="storage-fragor">Frågor inför en integration</h2>
-{{% accordion title="Kan vi använda Object Lock?" %}}
-Stäm av stöd för ert konto och den avsedda lagringsvarianten innan ni bygger ett retentionskrav på Object Lock. Gå igenom retention, bucketkonfiguration och skillnaden mellan governance- och compliance-läge. Objektlåsning innebär inte en garanti mot alla typer av dataförlust.
+<section id="storage-fragor" class="service-section" aria-labelledby="fragor">
 
-[Läs dokumentationen om objektlåsning](https://docs.safespring.com/storage/object-locking/).
+## Vanliga frågor {#fragor}
+
+{{% accordion id="laslagen" title="Vad skiljer Compliance från Governance?" %}}
+I läget Compliance gäller låstiden även för kontoägaren. Ingen användare kan förkorta tiden, radera den låsta objektversionen eller skriva över den innan låstiden har gått ut. I läget Governance kan en användare med särskild behörighet kringgå låsningen. <a href="https://docs.safespring.com/storage/object-locking/">Läs guiden för Object Lock</a>.
 {{% /accordion %}}
-{{% accordion title="Hur fungerar kryptering?" %}}
-Skilj på kryptering i lagringsplattformen och kryptering som er klient eller applikation ansvarar för. Kontrollera krypteringsmetod och nyckelhantering mot kompatibilitetsmatrisen. Stöd för AWS KMS ska inte förutsättas.
+
+{{% accordion title="Kan jag köpa S3 utan att köpa Compute?" %}}
+Ja. Du kan köra applikationen i din egen miljö och köpa enbart objektlagring. <a href="https://docs.safespring.com/storage/getting-started/">Kom igång med S3</a>.
 {{% /accordion %}}
-{{% accordion title="Får vi automatiskt en kopia i ett annat datacenter?" %}}
-Nej, utgå inte från automatisk geografisk kopiering. Om lösningen kräver en separat kopia behöver ni planera kopieringen, dess placering och hur återställning ska fungera.
+
+{{% accordion title="Hur vet jag om mitt S3-verktyg fungerar?" %}}
+Ta reda på vilka S3-anrop ditt verktyg använder och jämför med <a href="https://docs.safespring.com/storage/s3-compatibility/">listan över funktioner som stöds</a>. Testa sedan att skriva och läsa ett objekt på den valda platsen. Det finns <a href="https://docs.safespring.com/storage/getting-started/#client-configuration-examples">inställningsexempel för bland annat AWS CLI och Cyberduck</a>.
 {{% /accordion %}}
-{{% accordion title="Är Storage en färdig fildelningstjänst?" %}}
-Storage ger åtkomst till objekt via ett S3-API. Det är inte en färdig fildelningstjänst med användargränssnitt som Dropbox eller OneDrive. En sådan lösning behöver en separat applikation.
-{{% /accordion %}}
+
 </section>
 
-<section id="contact" class="service-section service-split" aria-labelledby="storage-kontakt">
-<h2 id="storage-kontakt">Hitta rätt konfiguration för era data</h2>
-<div>
-<p>Berätta vilket system som ska ansluta till lagringen och om behovet gäller applikationsdata, arkiv eller ett backupmål. Ta med datamängd, antal objekt, läs- och skrivmönster samt krav på placering, retention och återställning.</p>
-<div class="service-actions"><a class="button" href="#contact-form">Kontakta oss om Storage</a></div>
-</div>
+<section id="storage-kontakt" class="service-section service-form" aria-labelledby="contact">
+
+## Diskutera ert behov av Storage {#contact}
+
+Berätta vilket verktyg och vilken version du använder, hur mycket data du vill lagra och var. Vill du låsa kopian? Ange låsläge och önskad låstid, till exempel 30 eller 90 dagar.
+
+{{< contact-form >}}
+
 </section>

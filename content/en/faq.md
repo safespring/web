@@ -50,7 +50,14 @@ We have access to three secure data centers, two located in Stockholm (STO1 and 
 {{% /question %}}
 
 {{% question question="What availability do you guarantee?" %}}
-Safespring always strives to offer the highest possible availability for our services. We provide a Service Level Agreement (SLA) of 99.9% uptime. Availability is calculated according to the Uptime Institute's definition. For more information, contact us and ask for our SLA.
+Our SLA sets monthly uptime objectives for each service.
+
+- Compute (IaaS), networking and block storage – **99.99%**
+- Kubernetes control plane – **99.95%**
+- Object storage (S3) – **99.95%**
+- Backup – **99.9%**
+
+The Compute objective applies to Kubernetes worker nodes. Application availability also depends on how you configure and operate your workloads. See our [Service Level Agreement](/compliance/service_level_agreement/) for scope, measurement, exclusions and service credits.
 {{% /question %}}
 
 {{% question question="Do you have an information security policy?" %}}
@@ -144,7 +151,7 @@ Yes, we have a separate network for the administration of virtual hosts to ensur
 {{% /question %}}
 
 {{% question question="What is included in your SLA (Service Level Agreement)?" %}}
-We offer an SLA of 99.9%. This means we guarantee 99.9% availability for our services. This is linked to our SLA terms.
+Our [Service Level Agreement](/compliance/service_level_agreement/) lists the covered services, monthly uptime objectives, how downtime is measured and the service credits you can request if an objective is missed. Exclusions include scheduled maintenance and hardware failures affecting a single compute host. You are responsible for monitoring your instances and checking that services work after an outage. Our [support process](/compliance/support_process/) explains how to contact us, how we prioritize incidents and when you can expect a response.
 {{% /question %}}
 
 </div></div>

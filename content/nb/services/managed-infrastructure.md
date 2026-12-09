@@ -100,7 +100,9 @@ Maksimer potensialet i maskinlærings- og KI-prosjektene dine ved å legge til e
 
 ## Støtte og tilgjengelighet {#support-and-availability}
 
-Denne tjenesten kan leveres med opptil 99,9 prosent tilgjengelighet, forutsatt at kunden oppfyller våre datasenterspesifikasjoner og krav til kapasitetsbruk. Detaljer er inkludert i standardkontrakten, som gjøres tilgjengelig i salgsprosessen. I tillegg gjelder den standard støtteprosessen som er beskrevet i [Safesprings dokumentasjon](https://docs.safespring.com/service/policies/).
+Tjenesteavtalen for Safesprings lokale sky angir mål for tilgjengelighet og krav til kundens datasenter og kapasitetsbruk. Vi går gjennom vilkårene i salgsprosessen.
+
+Support følger Safesprings [supportprosess](/compliance/support_process/).
 
 ### Kundeansvar
 

@@ -8,10 +8,9 @@ cardorder: "5"
 date: 2022-04-29T11:58:58+01:00
 draft: false
 section: "DBaaS"
-toplogo: "severalninses-logo.png"
-intro: "Hanterade databaser med PostgreSQL, MySQL, MariaDB och Valkey på Safesprings infrastruktur. Severalnines levererar tjänsten och är din avtalspart."
-cardintro: "Hanterade databaser från Severalnines på Safesprings infrastruktur."
-background: "safespring-background-dbaas.svg"
+intro: "Hanterade databaser med PostgreSQL, MySQL, MariaDB och Valkey på Safesprings infrastruktur."
+cardintro: "Hanterade databaser på Safesprings infrastruktur."
+background: "safespring-dbaas-1.svg"
 card: ""
 socialmedia: "safespring_social_01.jpg"
 sidebarlinkname: "Kontakta Safespring"
@@ -40,14 +39,14 @@ aliases:
 {{< /icon-block-container >}}
 
 {{< ingress >}}
-Låt Severalnines sköta databasdriften på Safesprings infrastruktur.
+Skapa och hantera databaser för dina applikationer med övervakning, säkerhetskopiering och återställning i samma tjänst.
 {{< /ingress >}}
 
-Med CCX Cloud kan du skapa och hantera databaser med PostgreSQL, MySQL, MariaDB och Valkey. Tjänsten bygger på Severalnines plattform ClusterControl och samlar övervakning, säkerhetskopiering och återställning.
+Du kan välja mellan PostgreSQL, MySQL, MariaDB och Valkey.
 
-### Vem ansvarar för vad?
+### Drift och support
 
-Safespring tillhandahåller infrastrukturen som databaserna körs på. Severalnines levererar och hanterar databastjänsten och är din avtalspart. Support och servicenivå regleras i ditt avtal med Severalnines.
+Databaserna körs på Safesprings infrastruktur. Ditt avtal anger vilken support och servicenivå som ingår.
 
 Vill du veta hur tjänsten passar din miljö? Kontakta Safespring för att diskutera ditt databasbehov.
 
@@ -57,15 +56,15 @@ Vill du veta hur tjänsten passar din miljö? Kontakta Safespring för att disku
 
 ### Övervakning och säkerhetskopiering
 
-Följ databasernas status och resurskrävande databasfrågor i CCX. Tjänsten har stöd för säkerhetskopiering och återställning, så att du kan planera hur dina data ska skyddas och återställas.
+Följ databasernas status och se vilka databasfrågor som kräver mest resurser. Tjänsten har stöd för säkerhetskopiering och återställning, så att du kan planera hur dina data ska skyddas och återställas.
 
 ### Hög tillgänglighet och skalning
 
-CCX har stöd för automatisk felhantering och återställning samt för att lägga till eller ta bort repliker. Konfigurationen behöver anpassas till databasens typ och dina krav på tillgänglighet.
+Tjänsten har stöd för automatisk felhantering och återställning. Du kan också lägga till eller ta bort repliker. Konfigurationen behöver anpassas till databasens typ och dina krav på tillgänglighet.
 
 ### Åtkomst och säkerhet
 
-Hantera databasernas användare och behörigheter i CCX. Brandväggsfunktioner hjälper dig att styra vilka anslutningar som tillåts.
+Hantera databasernas användare och behörigheter. Brandväggsfunktioner hjälper dig att styra vilka anslutningar som tillåts.
 
 ## Pris
 
@@ -73,4 +72,4 @@ Priserna är omräknade från USD och anges per nod och timme, exklusive moms.
 
 {{< ccx-pricing >}}
 
-{{% horisontal-card image="/img/graphics/safespring-image.svg" link="/tjanster/compute/" linktext="Läs om Safespring Compute" cardtitle="Infrastrukturen bakom databastjänsten" text="CCX Cloud från Severalnines körs på Safesprings infrastruktur. Läs mer om Safespring Compute, som ligger till grund för tjänsten." %}}
+{{% horisontal-card image="/img/graphics/safespring-image.svg" link="/tjanster/compute/" linktext="Läs om Safespring Compute" cardtitle="Infrastrukturen bakom databastjänsten" text="Databaserna körs på Safespring Compute." %}}

@@ -515,6 +515,6 @@ Hvis du synes dette innlegget var nyttig, bør du sjekke ut resten av serien om 
 [netblog]: /blogg/2022-03-network/
 [tfdocs]: https://www.terraform.io/docs
 [tfreleases]: https://releases.hashicorp.com/terraform/
-[osclidoc]: https://docs.safespring.com/new/api/
+[osclidoc]: https://docs.safespring.com/compute/api/
 [appcred]: https://docs.safespring.com/new/app-creds/
 [mcdemo]: https://github.com/safespring-community/terraform-modules/tree/main/examples/openstack-multicloud

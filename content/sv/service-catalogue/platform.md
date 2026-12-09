@@ -116,7 +116,7 @@ Safesprings hanterade Kubernetes-tjänst är byggd på Compliant Kubernetes (CK8
 
 ### Hanterad Kubernetes – SLA
 
-Tjänsten levereras med support ”dygnet runt, sju dagar i veckan” och har ett tillgänglighets‑SLA på 99,9 procent.
+Tjänsten har support dygnet runt, alla dagar i veckan. Safesprings [Service Level Agreement](/compliance/service_level_agreement/) anger ett tillgänglighetsmål på 99,95 % per kalendermånad för Kubernetes kontrollplan. Workernoderna omfattas av Compute-målet på 99,99 %. Målen gäller de angivna tjänsterna och ger ingen garanti för kundens applikationer eller övriga plattformskomponenter.
 
 ## PaaS – Hanterad PostgreSQL
 

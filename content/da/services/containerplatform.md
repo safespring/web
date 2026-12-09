@@ -74,6 +74,8 @@ Safespring Kubernetes Engine passer særligt godt, når I:
 
 Safespring Kubernetes Engine fastlægger tjenestegrænsen, før det første cluster oprettes. Safespring driver kontrolplanet. Jeres team opretter clustre i portalen og har derefter ansvaret for workloads og applikationskonfiguration i clustret. API-baseret clusterprovisionering er under udvikling.
 
+Kontrolplanet i Kubernetes har et mål for oppetid på **99,95 % pr. kalendermåned**. For worker-noder gælder Compute-målet på **99,99 %**. Målene gælder for de tjenester, der er defineret i vores [Service Level Agreement](/compliance/service_level_agreement/), med de målemetoder og undtagelser, der fremgår af aftalen. De giver ingen garanti for hele applikationens oppetid.
+
 {{< custom-card-logo image="/img/graphics/safespring-cloud.webp" logo="/img/graphics/safespring-byline-blue.svg" logoAlt="Safespring-logo" cardtitle="Hvad det betyder i praksis" >}}
 Tjenesten omfatter:
 

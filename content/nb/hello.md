@@ -3,6 +3,7 @@ title: "Hei, hyggelig at du vil vite mer om Safespring"
 language: "nb"
 date: 2019-01-07T13:58:58+01:00
 draft: false
+noindex: true
 section: "Se demo"
 intro: "Safespring er den norske offentlige skyplattformen som oppfyller europeiske databeskyttelseslover. Vi er glade for å kunne tilby en sikker og pålitelig plattform for våre kunder og deres data."
 background: "safespring-blue-fade2.svg"

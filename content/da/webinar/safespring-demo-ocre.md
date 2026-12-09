@@ -54,9 +54,9 @@ Safespring er den foretrukne cloudplatform for forskning og uddannelse. Deltag g
 
 [Læs mere om vores OCRE-aftale]({{% relref "/industries/research-and-education.md" %}})
 
-{{< contact picture="/img/kontakt/fredric-wallsten-2023.webp" title="CCO" name="Fredric Wallsten" phone="+46766292502" email="fredric.wallsten@safespring.com" >}}
-{{< contact picture="/img/kontakt/gabriel-paues.jpg" title="Cloudarkitekt" name="Gabriel Paues" email="gabriel.paues@safespring.com" >}}
-{{< contact picture="/img/kontakt/jarle-bjorgeengen.jpg" title="Produktdirektør" name="Jarle Bjørgeengen" email="jarle.bjorgeengen@safespring.com" >}}
+## Kontakt Safespring
+
+Vil I drøfte jeres cloudinfrastruktur med en løsningsarkitekt hos Safespring? Skriv til [hello@safespring.com](mailto:hello@safespring.com), eller ring på [+46 8 55 10 73 70](tel:+46855107370).
 
 ## Referencer
 

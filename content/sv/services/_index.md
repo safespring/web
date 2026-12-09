@@ -14,6 +14,12 @@ nosidebar: ""
 
 {{< services >}}
 
+## Fler tjänster
+
+- [Private Cloud i eget datacenter]({{< relref "/services/managed-infrastructure.md" >}})
+- [Konsulttjänster inom molninfrastruktur]({{< relref "/services/konsulttjanster.md" >}})
+- [Utbildningar inom moln och DevOps]({{< relref "/services/utbildning/_index.md" >}})
+
 {{< ingress >}}
 Stabil infrastruktur efter behov. Med Safespring får du en effektiv modell för leverans av tjänst utan att förlora kontroll över din data.
 {{< /ingress >}}

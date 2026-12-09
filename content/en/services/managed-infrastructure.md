@@ -98,7 +98,9 @@ Maximize the potential of your machine learning and AI projects by adding a Scal
 
 ## Support and Availability
 
-This service can be delivered with up to 99.9 percent availability, provided the customer meets our data center specifications and capacity usage requirements. Details are included in the standard contract, which is made available during the sales process. Additionally, the standard support process described in [Safespring’s documentation](https://docs.safespring.com/service/policies/) applies.
+The availability objective and requirements for Safespring On-Premise Cloud are specified in the service agreement. These include requirements for the customer’s data center and capacity usage. The terms are reviewed during the sales process.
+
+Support follows Safespring’s [support process](/compliance/support_process/).
 
 ### Customer Responsibilities
 

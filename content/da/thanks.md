@@ -6,6 +6,7 @@ slug: "tak"
 intro: "Hvis du vil vide mere, kan du nemt kontakte os hos Safespring"
 date: "2020-09-25"
 draft: false
+noindex: true
 language: "da"
 section: "Safespring"
 aliases:

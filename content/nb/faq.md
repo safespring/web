@@ -49,7 +49,14 @@ Vi har tilgang til tre sikre datasentre, to i Stockholm (STO1 og STO2) og ett i 
 {{% /question %}}
 
 {{% question question="Hvilken tilgjengelighet garanterer dere?" %}}
-Safespring streber alltid etter å tilby høyest mulig tilgjengelighet for tjenestene våre. Vi tilbyr en Service Level Agreement (SLA) på 99,9 % oppetid. Tilgjengelighet beregnes i henhold til Uptime Institutes definisjon. For mer informasjon, kontakt oss og be om vår SLA.
+SLA-en angir mål for oppetid per kalendermåned for hver tjeneste.
+
+- Compute (IaaS), nettverk og blokklagring – **99,99 %**
+- Kontrollplanet i Kubernetes – **99,95 %**
+- Objektlagring (S3) – **99,95 %**
+- Backup – **99,9 %**
+
+For worker-noder i Kubernetes gjelder målet for Compute. Målene gir ingen garanti for oppetiden til hele applikasjonen din. Se vår [Service Level Agreement](/compliance/service_level_agreement/) for omfang, målemetode, unntak og kompensasjon.
 {{% /question %}}
 
 {{% question question="Har dere en policy for informasjonssikkerhet?" %}}
@@ -143,7 +150,7 @@ Ja, vi har et separat nettverk for administrasjon av virtuelle verter for å sik
 {{% /question %}}
 
 {{% question question="Hva er inkludert i SLA-en deres (Service Level Agreement)?" %}}
-Vi tilbyr en SLA på 99,9 %. Det betyr at vi garanterer 99,9 % tilgjengelighet for tjenestene våre. Dette er knyttet til våre SLA-vilkår.
+Vår [Service Level Agreement](/compliance/service_level_agreement/) beskriver hvilke tjenester som omfattes, målene for oppetid per kalendermåned, hvordan vi måler nedetid og hvilken kompensasjon du kan kreve dersom målene ikke nås. Unntakene omfatter blant annet planlagt vedlikehold og maskinvarefeil som rammer én enkelt Compute-vert. Du har ansvar for å overvåke egne instanser og kontrollere at tjenestene fungerer etter et avbrudd. I [supportprosessen](/compliance/support_process/) finner du kontaktinformasjon, prioriteringer og svartider.
 {{% /question %}}
 
 </div></div>

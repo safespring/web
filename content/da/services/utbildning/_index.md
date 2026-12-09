@@ -112,21 +112,9 @@ Vores kurser er grundigt researchet og struktureret til at give intensiv og nær
 - Interaktive rundbordssamtaler og breakout-sessions
 - Praktisk “learning by doing”
 
-## Om underviserne
+## Kontakt os om kurser
 
-Pensum er designet af eksperter, og alle vores undervisere er erfarne professionelle. Kursusmaterialet er altid aktuelt og opdateret med de seneste teknologiske fremskridt.
-
-### Max Andersson
-
-_Teknisk projektleder og softwareingeniør_
-
-Max har en baggrund inden for både datalogi og forretningsstudier. Han specialiserer sig i udvikling af distribuerede applikationer og forretningsudvikling. Tidligere arbejde har omhandlet at migrere legacy-systemer til cloud native og bygge cloud-infrastruktur til at håndtere storskala-udrulninger i hybride cloudmiljøer.
-
-### Gabriel Paues
-
-_Cloudarkitekt_
-
-Gabriel har en baggrund inden for netværk og cloud-tjenester og har flere års erfaring med professionel undervisning. Gabriels energiske tilgang sikrer, at du lærer det, du har brug for, samtidig med at det er sjovt.
+Har I spørgsmål om vores kurser, eller vil I drøfte, hvilken undervisning jeres team har brug for? Skriv til [hello@safespring.com](mailto:hello@safespring.com), eller ring på [+46 8 55 10 73 70](tel:+46855107370).
 
 <script>
 var acc = document.getElementsByClassName("accordion");

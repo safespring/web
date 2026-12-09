@@ -6,6 +6,7 @@ slug: "tack"
 intro: "Om du vill veta mer, kan du enkelt kontakta oss på Safespring"
 date: "2020-09-25"
 draft: false
+noindex: true
 language: "sv"
 section: "Safespring"
 aliases:

@@ -13,21 +13,24 @@ socialmediabild: ""
 section: "Teknologioppdatering"
 language: "nb"
 toc: ""
-sidebarlinkname: "Slik migrerer du"
-sidebarlinkurl: "https://docs.safespring.com/new/migrate-from-legacy/"
-sidebarlinkname2: "Kontakt kundestøtte"
-sidebarlinkurl2: "mailto:support@safespring.com"
+sidebarlinkname: "Kontakt kundestøtte"
+sidebarlinkurl: "mailto:support@safespring.com"
 aliases:
   - /blogg/2023/2023-04-updates-to-legacy-platform/
   - /tekniske-oppdateringer/2023-04-updates-to-legacy-platform/
 ---
+
+{{% note "Arkivert melding" %}}
+Denne meldingen er fra 2023. Migreringsveiledningen vi viste til, er fjernet. Kontakt [kundestøtte](mailto:support@safespring.com) hvis du har spørsmål.
+{{% /note %}}
+
 {{< ingress >}}
 Ettersom den gamle plattformen i STO1 nærmer seg slutten av sin livssyklus, håper vi at dere kommer godt i gang med migreringen til den nye plattformen.
 {{< /ingress >}}
 
 Ifølge vår prosjektoppfølging har de fleste av dere allerede migrert til den nye plattformen eller er i gang med å gjøre det.
 
-For dere som ikke har startet ennå, vil vi oppfordre dere til å komme i gang så snart som mulig og ta kontakt med oss hvis dere trenger hjelp. Alle nødvendige steg for å migrere instansene deres finner dere i vår [migreringsveiledning](https://docs.safespring.com/new/migrate-from-legacy/).
+For dere som ikke har startet ennå, vil vi oppfordre dere til å komme i gang så snart som mulig og ta kontakt med oss hvis dere trenger hjelp. Alle nødvendige steg for å migrere instansene deres finner dere i vår migreringsveiledning.
 
 For dere som sliter med å rekke fristen 1. mai, kan vi forsikre dere om at vi ikke sletter noen data uten deres samtykke. Vi har vært i kontakt med alle kunder for å sette opp en migreringsplan, og vi vil fortsette med dette de kommende ukene.
 

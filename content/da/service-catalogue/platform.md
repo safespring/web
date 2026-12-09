@@ -116,7 +116,7 @@ Safesprings administrerede Kubernetes-tjeneste er bygget på Compliant Kubernete
 
 ### Administreret Kubernetes – SLA
 
-Tjenesten leveres med support ”døgnets 24 timer, 7 dage om ugen” og har en tilgængeligheds-SLA på 99,9 %.
+Tjenesten omfatter support døgnet rundt, alle ugens dage. Safesprings [Service Level Agreement](/compliance/service_level_agreement/) angiver et mål for oppetid på 99,95 % pr. kalendermåned for kontrolplanet i Kubernetes. For worker-noderne gælder Compute-målet på 99,99 %. Målene giver ingen garanti for oppetiden for kundens applikationer eller øvrige platformskomponenter.
 
 ## PaaS – Administreret PostgreSQL
 

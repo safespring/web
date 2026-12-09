@@ -166,5 +166,5 @@ Dette krever at milj√∏et ditt og/eller `clouds.yaml`/`secure.yaml` inneholder n√
 [netblog]: /blogg/2022-03-network/
 [tfdocs]: https://www.terraform.io/docs
 [tfreleases]: https://releases.hashicorp.com/terraform/
-[osclidoc]: https://docs.safespring.com/new/api/
-[appcred]: https://docs.safespring.com/new/app-creds/
+[osclidoc]: https://docs.safespring.com/compute/api/
+[appcred]: https://docs.safespring.com/compute/app-creds/

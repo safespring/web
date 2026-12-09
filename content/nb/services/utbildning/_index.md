@@ -112,21 +112,9 @@ Kursene våre er grundig gjennomarbeidet og strukturert for å gi intensiv og te
 - Interaktive rundebordsdiskusjoner og gruppesesjoner
 - Praktisk «learning by doing»
 
-## Om instruktørene
+## Kontakt oss om opplæring
 
-Pensum er utarbeidet av eksperter, og instruktørene våre er erfarne fagfolk. Kursmateriellet er alltid oppdatert med de nyeste teknologiske fremskrittene.
-
-### Max Andersson
-
-_Teknisk prosjektleder og programvareingeniør_
-
-Max har bakgrunn både fra informatikk og økonomi. Han spesialiserer seg på utvikling av distribuerte applikasjoner og forretningsutvikling. Tidligere arbeid har vært knyttet til å migrere eldre systemer til sky‑native løsninger og bygge skyinfrastruktur for å håndtere utrullinger i stor skala i hybride skymiljøer.
-
-### Gabriel Paues
-
-_Skyarkitekt_
-
-Gabriel har bakgrunn innen nettverk og skytjenester og flere års erfaring med profesjonell opplæring. Gabriels energiske væremåte sørger for at du lærer det du trenger, samtidig som du har det gøy.
+Har dere spørsmål om kursene våre, eller vil dere diskutere hva slags opplæring teamet trenger? Send en e-post til [hello@safespring.com](mailto:hello@safespring.com) eller ring [+46 8 55 10 73 70](tel:+46855107370).
 
 <script>
 var acc = document.getElementsByClassName("accordion");

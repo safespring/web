@@ -4,6 +4,11 @@ title: "Run Sudo's Dockyards on Safespring's optimized servers"
 language: "en"
 date: 2023-05-19
 draft: false
+layout: "redirect"
+redirecturl: "/services/kubernetes/"
+noindex: true
+build:
+  list: never
 section: "Public Cloud"
 intro: "Powerful virtual servers with NVMe storage and an optimized network architecture for your Dockyards platform. Manage it yourself or get it as a managed service."
 background: ""

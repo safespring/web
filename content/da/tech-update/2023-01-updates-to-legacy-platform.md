@@ -13,14 +13,17 @@ socialmediabild: ""
 section: "Teknologiopdatering"
 language: "da"
 toc: ""
-sidebarlinkname: "Sådan migrerer du"
-sidebarlinkurl: "https://docs.safespring.com/new/migrate-from-legacy/"
-sidebarlinkname2: "Kontakt support"
-sidebarlinkurl2: "mailto:support@safespring.com"
+sidebarlinkname: "Kontakt support"
+sidebarlinkurl: "mailto:support@safespring.com"
 aliases:
   - /blogg/2023/2023-01-updates-to-legacy-platform/
   - /tekniske-opdateringer/2023-01-updates-to-legacy-platform/
 ---
+
+{{% note "Arkiveret meddelelse" %}}
+Denne meddelelse er fra 2023. Den migrationsvejledning, vi henviste til, er siden blevet fjernet. Kontakt [support](mailto:support@safespring.com), hvis du har spørgsmål.
+{{% /note %}}
+
 {{< ingress >}}
 Kære kunder, Vi vil gerne informere jer om, at vores legacy-platform i sto1 bliver lukket ned den 1. maj.
 {{< /ingress >}}
@@ -36,12 +39,12 @@ Vi forstår, at denne overgang kan medføre ulejlighed, og vi vil gerne forsikre
 - {{< inline "1. maj 2023:" >}} Legacy-platformen i sto1 bliver lukket ned.
 
 {{% note "Ingen ekstra omkostninger ved migrering" %}}
-Når du flytter fra den gamle platform til den nye, skal du ikke betale for to miljøer. Læs denne [vejledning om, hvordan du migrerer](https://docs.safespring.com/new/migrate-from-legacy/) for mere information
+Når du flytter fra den gamle platform til den nye, skal du ikke betale for to miljøer. Læs denne vejledning om, hvordan du migrerer for mere information
 {{% /note %}}
 
 ### Jeg bruger legacy-platformen – hvad gør jeg?
 
-- Inden 1. marts 2023: [Migrer til den nye platform](https://docs.safespring.com/new/migrate-from-legacy/), da der ikke kan oprettes nye instanser på legacy-platformen efter den dato.
+- Inden 1. marts 2023: Migrer til den nye platform, da der ikke kan oprettes nye instanser på legacy-platformen efter den dato.
 - Inden 1. april 2023: Sørg for, at I er klar til, at legacy-platformen bliver lukket ned, da supporten vil være begrænset efter den dato.
 - Inden 1. maj 2023: Gennemfør migreringen til den nye platform, da legacy-platformen i STO1 bliver lukket ned på den dato.
 - Hvis I har spørgsmål eller bekymringer, kontakt Safesprings supportteam

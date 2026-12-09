@@ -13,14 +13,17 @@ socialmediabild: ""
 section: "Teknikuppdatering"
 language: "sv"
 toc: ""
-sidebarlinkname: "Så här migrerar du"
-sidebarlinkurl: "https://docs.safespring.com/new/migrate-from-legacy/"
-sidebarlinkname2: "Kontakta supporten"
-sidebarlinkurl2: "mailto:support@safespring.com"
+sidebarlinkname: "Kontakta supporten"
+sidebarlinkurl: "mailto:support@safespring.com"
 aliases:
   - /blogg/2023/2023-01-updates-to-legacy-platform/
   - /tekniska-uppdateringar/2023-01-updates-to-legacy-platform/
 ---
+
+{{% note "Arkiverat meddelande" %}}
+Det här meddelandet är från 2023. Migreringsguiden som vi hänvisade till har tagits bort. Kontakta [supporten](mailto:support@safespring.com) om du har frågor.
+{{% /note %}}
+
 {{< ingress >}}
 Kära kunder, Vi vill informera er om att vår äldre plattform i sto1 kommer att stängas ner den 1 maj.
 {{< /ingress >}}
@@ -36,12 +39,12 @@ Vi förstår att denna övergång kan orsaka besvär och vi vill försäkra er o
 - {{< inline "1 maj 2023:" >}} Den äldre plattformen i sto1 stängs ner.
 
 {{% note "Inga extra kostnader vid migrering" %}}
-När du flyttar från den gamla plattformen till den nya behöver du inte betala för två miljöer. Läs denna [guide om hur du migrerar](https://docs.safespring.com/new/migrate-from-legacy/) för mer information
+När du flyttar från den gamla plattformen till den nya behöver du inte betala för två miljöer. Läs denna guide om hur du migrerar för mer information
 {{% /note %}}
 
 ### Jag använder den äldre plattformen, vad ska jag göra?
 
-- Före den 1 mars 2023: [Migrera till den nya plattformen](https://docs.safespring.com/new/migrate-from-legacy/) eftersom inga nya instanser kan skapas på den äldre plattformen efter det datumet.
+- Före den 1 mars 2023: Migrera till den nya plattformen eftersom inga nya instanser kan skapas på den äldre plattformen efter det datumet.
 - Före den 1 april 2023: Säkerställ att ni är redo för att den äldre plattformen ska stängas ner eftersom supporten för den blir begränsad efter det datumet.
 - Före den 1 maj 2023: Slutför migreringen till den nya plattformen eftersom den äldre plattformen i STO1 stängs ner det datumet.
 - Om du har några frågor eller funderingar, kontakta Safesprings supportteam

@@ -3,6 +3,11 @@ title: "Kör Sudo's Dockyards på Safesprings optimerade servrar"
 language: "sv"
 date: 2023-05-19
 draft: false
+layout: "redirect"
+redirecturl: "/tjanster/kubernetes/"
+noindex: true
+build:
+  list: never
 section: "Public Cloud"
 intro: "Kraftfulla virtuella servrar med NVMe-lagring och optimerad nätverksdesign för din Dockyards plattform. Hantera den själv eller köp som en managerad tjänst."
 background: ""

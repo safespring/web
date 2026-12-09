@@ -1,21 +1,23 @@
 ---
-title: "Safespring S3: Skalerbar og højtydende objektlagring"
+ai: true
+title: "S3-lagring i Sverige og Norge"
+metatitle: "S3-lagring i Sverige og Norge"
 slug: "s3"
 language: "da"
 documentation: "Storage"
-cardtitle: "Storskalig lagring"
+cardtitle: "Lagring i stor skala"
 cardicon: "fak fa-safespring-s3"
 cardcolor: "#f4670f"
 cardorder: "2"
 date: "2025-05-23"
 draft: false
-intro: "Skybaseret lagring leveret fra vores datacentre i Norden, baseret på den markedsledende lagringsteknologi Ceph."
-cardintro: "Skybaseret lagring til store datamængder leveret fra vores egne datacentre"
+intro: "S3-kompatibel objektlagring i Stockholm og Oslo. Gem filer til din applikation, lås en ekstra sikkerhedskopi eller arkivér store filer i Stockholm."
+cardintro: "S3-kompatibel objektlagring til applikationer, arkiver og ekstra sikkerhedskopier."
 background: "safespring-storage-background.svg"
-form: "yes"
-sidebarlinkname: "Kom i gang"
+form: "no"
+sidebarlinkname: "Kontakt os om S3"
 sidebarlinkurl: "#contact"
-sidebarlinkname2: "Pris for Storage"
+sidebarlinkname2: "Priser på Storage"
 sidebarlinkurl2: "/price/#safespring-storage-s3"
 section: "Public cloud"
 socialmedia: "safespring-storage.jpg"
@@ -27,85 +29,74 @@ aliases:
   - /da/tjenester/storage/
 ---
 
-{{< icon-block-container >}}
-{{< icon-block icon="fa-solid fa-shield-alt" text="Europæiske sikkerheds­værdier" link="" color="#32cd32">}}
-{{< icon-block icon="fa-solid fa-layer-group" text="Skalerbar lagring" link="" color="#417DA5">}}
-{{< icon-block icon="fa-solid fa-tachometer-alt" text="Høj ydeevne" link="" color="#3C9BCD">}}
-{{< icon-block icon="fa-kit fa-safespring-s3" text="S3-kompatibel" link="" color="#3C9BCD">}}
-{{< icon-block icon="fa-solid fa-sync-alt" text="Høj tilgængelighed" link="" color="#FA690F">}}
-{{< icon-block icon="fa-solid fa-dollar-sign" text="Omkostnings­effektiv" link="" color="#32cd32">}}
-{{< /icon-block-container >}}
+{{< icon-block-horisontal icon="fa-solid fa-layer-group" color="#3C9BCD" text="S3 Standard til applikationer" description="Til data, du ofte læser eller skriver." link="#standard" >}}
 
-## S3 Storage – lagring i skyen
+{{< icon-block-horisontal icon="fa-solid fa-boxes-packing" color="#3C9BCD" text="S3 Archive til arkivering" description="Til store filer, du sjældent henter." link="#archive" >}}
 
-{{< ingress >}}
-Safespring Storage er en S3-kompatibel objektlagringsløsning designet til at opfylde behovene hos europæiske organisationer. Med fokus på compliance, skalerbarhed og ydeevne giver Safespring Storage et pålideligt fundament for dine lagringsbehov.
-{{< /ingress >}}
+{{< icon-block-horisontal icon="fa-solid fa-cloud-arrow-up" color="#3C9BCD" text="En ekstra kopi med dit backupværktøj" description="Gem sikkerhedskopien et andet sted." link="#ekstra-kopi" >}}
 
-Med **datakryptering** kan du beskytte dine data med end-to-end-kryptering og sikre integritet og fortrolighed under overførsel og lagring. Vores funktion **objektlåsning** beskytter dine kritiske data mod utilsigtet sletning eller ransomware-angreb ved at gøre objekter uforanderlige i en specificeret tidsperiode.
+{{< distance >}}
 
-Skybaserede applikationer er afhængige af dataadgang med lav latens og hurtige overførsler. Vores **optimerede overførsler** muliggør effektiv datahåndtering gennem ydeevneforbedringer som parallelle uploads og multipart-overførsler.
+## Beskyt en filversion med S3 Object Lock {#object-lock}
 
-Derudover tilbyder vores løsning nem integration med eksisterende S3-værktøjer og applikationer, uden behov for ændringer. Med bred applikationsunderstøttelse er Safespring Storage kompatibel med populære programmer som Veeam Backup, Nextcloud, Cyberduck og flere.
+S3 Object Lock er tilgængelig på alle Safespring Storage-konti. Du kan beskytte en bestemt version af en fil mod sletning og overskrivning i en periode, du selv vælger. Aktivér funktionen, når du opretter en bucket. Du kan angive perioden, når du uploader en fil, eller vælge en standardperiode for nye objektversioner i din bucket. [Låsetilstanden](#laasetilstande) afgør, hvem der kan omgå låsen.
 
-## Safespring Storage findes i to versioner
+### En ekstra kopi med dit backupværktøj {#ekstra-kopi}
 
-Har din applikation brug for hurtig adgang til lagrede data, eller leder du efter en langsigtet lagringsløsning til offsite-backup?
+Du kan bruge dit eksisterende backupværktøj til at sende en ekstra kopi til os. Vælg et andet sted end det, hvor du normalt gemmer dine sikkerhedskopier. Kontrollér, at din version af værktøjet understøtter vores S3-adresse. Vil du låse kopien, skal værktøjet også understøtte den låsetilstand og den periode, du vælger.
 
-{{< icon-block-horisontal icon="fa-solid fa-rabbit-running" color="#3C9BCD" text="S3 Standardlagring" description="Vores standard S3-tjeneste med lav latens og høj ydeevne. Optimeret til applikationer, der kræver hurtig og pålidelig dataadgang." >}}
-{{< icon-block-horisontal icon="fa-solid fa-boxes-packing" color="#3C9BCD" text="S3 Arkivlagring" description="En omkostningseffektiv S3-tjeneste designet til arkiveringsformål, ideel til lagring af større objekter, der skrives én gang og læses sjældent." >}}
+Storage tager ikke automatisk sikkerhedskopier af dine buckets eller objekter. Du har selv ansvaret for at kopiere og gendanne data. Tag en sikkerhedskopi med dit værktøj, og prøv at gendanne en fil. Hvis kopien skal være låst, så kontrollér også, at objektversionen er låst i den valgte periode.
 
-## Nøglefunktioner
+Læs om [3-2-1-reglen for sikkerhedskopiering]({{< relref "/solution-brief/immutable-storage.md" >}}). Har du brug for backup som en tjeneste? Læs om [Safespring Backup]({{< relref "/services/backup.md" >}}).
 
-1. Ingen trafikomkostninger opkræves fra tjenesten, det der kaldes egress-cost og ingress-cost. Du kan læse mere om denne funktion i vores artikel: [Safespring tager ikke trafikafgifter](/perspektiv/safespring-opkraever-ingen-trafikgebyrer/).
-1. Safespring Storage prioriterer din datasikkerhed. Med funktioner som objektlåsning og ACL'er har du fuld kontrol over dine datas tilgængelighed og beskyttelse.
-1. Betal kun for den lagring, du bruger. Safespring Storage tilbyder [fleksible prismodeller](/price/#safespring-storage-s3), der kan tilpasses dine specifikke behov og giver omkostningsbesparelser, når du skalerer.
-1. Vores erfarne kundesupportteam er tilgængeligt til at hjælpe dig med alle spørgsmål eller udfordringer og sikrer en smidig Safespring-oplevelse.
+{{< distance >}}
 
-### Anvendelsesområder
+## Hvor vil du gemme dine data? {#placering}
 
-#### Indholdslagring og distribution
+Skal dine data blive i enten Sverige eller Norge? Angiv landet, når du bestiller. [S3-adresser efter placering](https://docs.safespring.com/storage/getting-started/#connection-details) · [Databehandleraftale](/compliance/data_processing_agreement/)
 
-Lagre og distribuer store mediefiler, dokumenter og andre digitale aktiver effektivt til dit globale publikum. Brug Safespring Storage som en medieserver til at streame video over HLS. Safespring bruger vores egne tjenester. [Vores webcasts streames fra Safespring Storage](/webinar/).
+Vores ledelsessystem for informationssikkerhed er certificeret efter ISO/IEC 27001. [Se certifikatet, og hvad det omfatter]({{< relref "/compliance/iso-27001.md" >}}).
 
-#### Big Data-analyse
+### Standard til applikationer {#standard}
 
-Udnyt Safespring Storage til at lagre store datasæt, der kræves til analyse- og machine learning-applikationer. Læs mere om, hvordan [SciLifeLab bruger Safespring til forskning inden for livsvidenskab]({{% relref "/services/case/scilifelab.md" %}}).
+Vælg Standard til for eksempel billeder i en webtjeneste eller dokumenter, som brugerne ofte henter. Standard er tilgængelig i Stockholm og Oslo. Tilslut applikationen til S3-adressen for dit projekts placering.
 
-#### Databackup og gendannelse
+### Archive til større objekter {#archive}
 
-Vores backup-tjeneste bruger Safespring Storage som grundlag for sikkert at sikkerhedskopiere dine kritiske data og sikre hurtig gendannelse ved katastrofer eller datatab.
+Archive er tilgængelig i Stockholm (STO2). Vælg arkivlagring til større filer, du skriver én gang og sjældent henter, for eksempel videooptagelser. Hvis du har en tidsfrist for at hente en fil, kan du måle, hvor lang tid det tager med en fil af typisk størrelse.
 
-#### Compliance og arkivering
+### Objektlagring i praksis
 
-Opfyld regulatoriske krav ved sikkert at lagre og arkivere data med uforanderlighed og revisionsmuligheder.
+Når du ser [vores svensksprogede webinar om fysisk sikkerhed]({{< relref "/webinar/ta-kontroll/fysisk-sakerhet.md" >}}), henter afspilleren videoen fra Storage i Stockholm. SciLifeLab bruger vores objektlagring til at [levere data til forskere]({{< relref "/services/case/scilifelab.md" >}}).
 
-## Kom i gang med vores konfigurationsguider
+{{< distance >}}
 
-{{< icon-block-small-container >}}
-{{< icon-block-small icon="fa-solid fa-terminal" text="s3fs" link="https://docs.safespring.com/storage/howto/configs/s3fs/" color="#32cd32">}}
-{{< icon-block-small icon="fa-solid fa-cloud" text="CloudBerry" link="https://docs.safespring.com/storage/howto/configs/cloudberry/" color="#417DA5">}}
-{{< icon-block-small icon="fa-solid fa-duck" text="CyberDuck" link="https://docs.safespring.com/storage/howto/configs/cyberduck/" color="#3C9BCD">}}
-{{< icon-block-small icon="fa-solid fa-duck" text="Duck CLI" link="https://docs.safespring.com/storage/howto/configs/duck-cli/" color="#3C9BCD">}}
-{{< icon-block-small icon="fa-solid fa-server" text="MinIO Client" link="https://docs.safespring.com/storage/howto/configs/minio-client/" color="#FA690F">}}
-{{< icon-block-small icon="fa-solid fa-cloud-upload-alt" text="AWS-CLI" link="https://docs.safespring.com/storage/howto/configs/aws-cli/" color="#32cd32">}}
-{{< icon-block-small icon="fa-solid fa-cloud" text="NextCloud" link="https://docs.safespring.com/storage/howto/configs/nextcloud-s3/" color="#32cd32">}}
-{{< /icon-block-small-container >}}
+## Hvad koster S3-lagring? {#pris}
 
-## Ofte stillede spørgsmål
+For 30 dages lagring koster Standard **44,50 € pr. TB** og Archive **31,15 € pr. TB**, ekskl. moms. Datatrafik til og fra vores infrastrukturtjenester er inkluderet.
 
-{{% question question="Hvad er objektlåsning, og hvordan beskytter det mine data?" %}}
-Objektlåsning er en funktion, der gør objekter uforanderlige i en angivet tidsperiode og forhindrer, at de slettes eller overskrives. Dette beskytter dine data mod utilsigtet sletning og ransomware-angreb.
-{{% /question %}}
+[Se prislisten for Storage](/price/#safespring-storage-s3)
 
-{{% question question="Er Safespring Storage kompatibelt med mine eksisterende S3-værktøjer?" %}}
-Ja, Safespring Storage er fuldt S3-kompatibelt, så du kan bruge dine eksisterende værktøjer og applikationer uden ændringer.
-{{% /question %}}
+{{< distance >}}
 
-{{< distance "contact" >}}
+## Ofte stillede spørgsmål {#sporgsmal}
 
-{{% custom-card image="/img/card/safespring-fredric.webp" cardtitle="Kontakt os i dag" alt="Kontakt Safespring" %}}
-Oplev det fulde potentiale i dine data med Safespring Storage. Vores team er klar til at hjælpe dig med at finde den perfekte lagringsløsning til din virksomheds behov.
+{{% accordion id="laasetilstande" title="Hvad er forskellen på Compliance og Governance?" %}}
+I Compliance-tilstand gælder låseperioden også for kontoejeren. Ingen kan forkorte perioden, slette den låste objektversion eller overskrive den, før perioden er udløbet. I Governance-tilstand kan en bruger med særlig tilladelse omgå låsen. [Læs vejledningen til Object Lock](https://docs.safespring.com/storage/object-locking/).
+{{% /accordion %}}
 
-[hello@safespring.com](mailto:hello@safespring.com)
-{{% /custom-card %}}
+{{% accordion title="Kan jeg købe S3 uden at købe Compute?" %}}
+Ja. Du kan køre applikationen i dit eget miljø og købe objektlagring separat. [Kom i gang med S3](https://docs.safespring.com/storage/getting-started/).
+{{% /accordion %}}
+
+{{% accordion title="Hvordan ved jeg, om mit S3-værktøj fungerer?" %}}
+Find ud af, hvilke S3-kald dit værktøj bruger, og sammenlign dem med [listen over understøttede funktioner](https://docs.safespring.com/storage/s3-compatibility/). Prøv derefter at skrive og læse et objekt på det valgte sted. Se [eksempler på opsætning af blandt andet AWS CLI og Cyberduck](https://docs.safespring.com/storage/getting-started/#client-configuration-examples).
+{{% /accordion %}}
+
+{{< distance >}}
+
+## Tal med os om dit behov for Storage {#contact}
+
+Fortæl os, hvilket værktøj og hvilken version du bruger, hvor meget data du vil gemme, og hvor du vil gemme dem. Vil du låse kopien? Angiv låsetilstanden og den ønskede periode, for eksempel 30 eller 90 dage.
+
+{{< contact-form >}}

@@ -33,6 +33,8 @@ aliases:
 Elastisys builds and operates Welkin on Safespring Compute. Customers get a secure Kubernetes platform from Elastisys, backed by Safespring's Nordic IaaS infrastructure.
 {{< /ingress >}}
 
+Planning a migration? Read our [guide to migrating from Azure Kubernetes Service to Compliant Kubernetes]({{< relref "/solution-brief/migrate-from-azure.md" >}}).
+
 Welkin is Elastisys' product. Safespring provides the Compute infrastructure, data-center location, and open-standard cloud foundation that Elastisys builds on for customers with strict security and compliance requirements.
 
 Elastisys is a certified Kubernetes service provider and the creator of the open Kubernetes distribution Welkin. They are also prominent members of the Cloud Native community.

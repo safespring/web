@@ -478,6 +478,6 @@ Hvis du fandt dette indlæg nyttigt, så tjek også resten af serien om brugen a
 [netblog]: /blogg/2022-03-network/
 [tfdocs]: https://www.terraform.io/docs
 [tfreleases]: https://releases.hashicorp.com/terraform/
-[osclidoc]: https://docs.safespring.com/new/api/
+[osclidoc]: https://docs.safespring.com/compute/api/
 [appcred]: https://docs.safespring.com/new/app-creds/
 [mcdemo]: https://github.com/safespring-community/terraform-modules/tree/main/examples/openstack-multicloud

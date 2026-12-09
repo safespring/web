@@ -27,6 +27,8 @@ aliases:
 {{< icon-block icon="fa-solid fa-user-shield" text="Behandling av person­opplysninger" linkref="/compliance/privacy_policy_web_recruitment.md" color="#3C9BCD">}}
 {{< /icon-block-container >}}
 
+For bakgrunn fra 2020, se vår [informasjonsguide om Schrems II]({{< relref "/whitepaper/schrems-ii.md" >}}) og intervjuet [Trenger vi en norsk statlig skytjeneste?]({{< relref "/blog/norsk-skytjeneste.md" >}}).
+
 ## Eksterne databeskyttelsestiltak
 
 I konteksten av databeskyttelse og GDPR diskuteres ofte tredjelands­overføringer. Et helt kapittel i GDPR handler utelukkende om begrensningene av mulighetene for å overføre data, og vi har tidligere utviklet [anbefalinger for organisasjoner]({{% relref "/whitepaper/schrems-ii.md" %}}) som fortsatt sliter med nettopp dette. Men disse er ikke de eneste kravene til databehandlere der behandlere kan hjelpe.

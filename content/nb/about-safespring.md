@@ -24,6 +24,8 @@ Med Safespring kan dere kjøre programvare og lagre data uten å kjøpe og vedli
 
 Safespring har hovedkontor i Solna. Styremedlemmene og de ansatte eier selskapet. Alle eierne holder til i EU eller et annet EØS-land. [Medarbeiderne våre]({{< relref "/contact.md" >}}#vare-ansatte) samarbeider med universiteter, offentlige etater og bedrifter, også i regulerte bransjer.
 
+Se hvordan tjenestene kan brukes i [ulike bransjer]({{< relref "/industries/_index.md" >}}).
+
 {{< /about-section >}}
 
 {{< about-section id="story" title="Historien vår" class="about-editorial-story" >}}

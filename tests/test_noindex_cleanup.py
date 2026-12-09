@@ -45,6 +45,14 @@ class NoindexCleanupTest(unittest.TestCase):
                 self.assertRegex(page.read_text(encoding="utf-8"), NOINDEX_META)
                 self.assertNotIn(f"<loc>{page_url}</loc>", sitemap)
 
+            for language, services in (("sv", "tjanster"), ("en", "services"), ("nb", "tjenester"), ("da", "tjenester")):
+                site = output_root / language
+                redirect = (site / services / "dockyards/index.html").read_text(encoding="utf-8")
+                self.assertRegex(redirect, NOINDEX_META)
+                self.assertIn(f'content="0; url=/{services}/kubernetes/"', redirect)
+                self.assertTrue((site / services / "kubernetes/index.html").exists())
+                self.assertNotIn("/dockyards/", (site / "sitemap.xml").read_text(encoding="utf-8"))
+
             for page_path, page_url in non_rendered_fragment_pages.items():
                 self.assertFalse((output_root / page_path).exists(), f"{page_path} should not render as a standalone page")
                 self.assertNotIn(f"<loc>{page_url}</loc>", sitemap)
@@ -69,13 +77,12 @@ class NoindexCleanupTest(unittest.TestCase):
                         f"{path.relative_to(repo_root)}:{line_number} should use boolean true or false",
                     )
 
-    def test_sitemap_templates_use_noindex_or_internal_rule(self):
+    def test_sitemap_template_uses_noindex_or_internal_rule(self):
         repo_root = Path(__file__).resolve().parents[1]
         rule = '(or (eq .Params.noindex true) (eq .Section "internal") (eq .Section "read-more"))'
 
-        for template_path in ("layouts/_default/sitemap.xml", "layouts/index.xml"):
-            template = (repo_root / template_path).read_text(encoding="utf-8")
-            self.assertIn(rule, template)
+        template = (repo_root / "layouts/_default/sitemap.xml").read_text(encoding="utf-8")
+        self.assertIn(rule, template)
 
 
 if __name__ == "__main__":
