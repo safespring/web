@@ -98,6 +98,7 @@ GPU-instanser er beregnet for arbeidslaster som trenger beregningsakselerasjon, 
 | FLAVOR-l2.c8r32.250.gA2  | 8    | 32       |             250 | A2   | 6,49 kr  | 4 670 kr     |
 | FLAVOR-b2.c4r8.gA2       | 4    | 8        |               0 | A2   | 3,86 kr  | 2 780 kr     |
 | FLAVOR-b2.c8r16.gA2      | 8    | 16       |               0 | A2   | 4,92 kr  | 3 540 kr     |
+| FLAVOR-b2.c28.r176.1xh.100 | 28 | 176      |               0 | H100 | 31,24 kr | 22 493 kr    |
 | FLAVOR-b2.c32.r192.gH100 | 32   | 192      |               0 | H100 NVL | 32,91 kr | 24 024 kr    |
 
 

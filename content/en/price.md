@@ -101,6 +101,7 @@ GPU instances are designed for workloads that need compute acceleration, such as
 | FLAVOR-l2.c8r32.250.gA2  | 8    | 32       | 250             | A2   | 0,58 €   | 415,63 €    |
 | FLAVOR-b2.c4r8.gA2       | 4    | 8        | 0               | A2   | 0,34 €   | 247,42 €    |
 | FLAVOR-b2.c8r16.gA2      | 8    | 16       | 0               | A2   | 0,44 €   | 315,06 €    |
+| FLAVOR-b2.c28.r176.1xh.100 | 28 | 176      | 0               | H100 | 2,77 €   | 1 995,11 €  |
 | FLAVOR-b2.c32.r192.gH100 | 32   | 192      | 0               | H100 NVL | 2,93 €   | 2 138,14 €  |
 
 
