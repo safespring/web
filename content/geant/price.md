@@ -65,12 +65,6 @@ See configurations for flavors without local storage in the [service catalogue](
 | FLAVOR-b2. c16 r32 | 16   | 32       | 0               | 0,38 € | 270,56 € |
 | FLAVOR-b2. c16 r64 | 16   | 64       | 0               | 0,59 € | 427,20 € |
 
-### GPU Flavors
-
-| Product ID                | vCPU | RAM (GB) | Local disk (GB) | GPU  | Hourly | 30 days    |
-|---------------------------|:----:|:--------:|----------------:|:----:|-------:|-----------:|
-| FLAVOR-b2.c28.r176.1xh.100 | 28   | 176      |               0 | H100 | 2,78 € | 2 001,86 € |
-
 ### Central Block Storage
 Central block storage provides three copies of the data distributed in a robust CEPH cluster.
 See configurations in the [service catalogue](/geant/service-catalogue/infrastructure/#central-block-storage).
