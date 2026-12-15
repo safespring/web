@@ -1,0 +1,119 @@
+<style>
+  #backup-planer { scroll-margin-top: 105px; }
+  #backup-planer .panel > h3 {
+    font: 300 clamp(23px, 4vw, 27px)/1.25 var(--hind-font);
+    color: var(--main-color);
+    margin-bottom: 18px;
+  }
+  #backup-intervall {
+    font: 400 16px/1.5 var(--mon-font);
+    font-variant-numeric: tabular-nums;
+    color: var(--alt-color);
+  }
+  #backup-intervall .backup-rad {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0 8px;
+  }
+  #backup-intervall output {
+    color: var(--main-color);
+    font: 600 17px var(--mon-font);
+  }
+  #backup-reduktion {
+    display: block;
+    width: 100%;
+    height: 44px;
+    margin: 0;
+    accent-color: var(--button-color);
+    cursor: pointer;
+  }
+  #backup-intervall .backup-rubrik {
+    margin: 10px 0 14px;
+    font: 300 21px/1.3 var(--hind-font);
+    color: var(--main-color);
+  }
+  #backup-intervall b { font-weight: 600; }
+  #backup-intervall .backup-skena {
+    margin: 4px 0 16px;
+    background: #dce7ed;
+    border-radius: 8px;
+  }
+  #backup-intervall .backup-skena::before {
+    content: "";
+    display: block;
+    height: 11px;
+    margin-left: var(--start, 0%);
+    margin-right: calc(100% - var(--slut, 100%));
+    background: var(--plan);
+    border-radius: inherit;
+  }
+  @media (max-width: 600px) {
+    #backup-planer .panel { padding: 0 18px !important; }
+    #backup-intervall { font-size: 14px; }
+    #backup-intervall output { font-size: 15px; }
+  }
+</style>
+
+<div id="backup-intervall">
+  <div class="backup-rad">
+    <label for="backup-reduktion">Antagen datareduktion</label>
+    <output for="backup-reduktion"></output>
+  </div>
+  <input id="backup-reduktion" type="range" min="0" max="90" value="50" step="1">
+  <div class="backup-rubrik">Lägst pris per 30 dagar</div>
+  <div aria-live="polite" aria-atomic="true">
+    <div class="backup-rad">On Demand <b></b></div>
+    <div class="backup-skena" style="--plan: var(--main-color); --slut: var(--small)"></div>
+    <div class="backup-rad">Small <b></b></div>
+    <div class="backup-skena" style="--plan: var(--clear-blue-color); --start: var(--small); --slut: var(--large)"></div>
+    <div class="backup-rad">Large <b></b></div>
+    <div class="backup-skena" style="--plan: var(--button-color); --start: var(--large)"></div>
+  </div>
+</div>
+<script>
+(() => {
+  const chart = document.getElementById('backup-intervall');
+  const slider = chart.querySelector('input');
+  const percent = chart.querySelector('output');
+  const [onDemand, small, large] = chart.querySelectorAll('b');
+  const tb = new Intl.NumberFormat('sv-SE', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+
+  // SEK per 30 days, as listed in the Swedish Backup table.
+  const onDemandRate = 2.45;
+  const smallFee = 5500, smallRate = 1.75, includedGB = 1000;
+  const largeFee = 9500, largeRate = 0.92;
+  const smallBase = smallFee - includedGB * smallRate;
+
+  function update() {
+    const stored = 1 - slider.valueAsNumber / 100;
+    // Small costs at least its fixed fee, even below the included volume.
+    const first = Math.max(smallFee / onDemandRate, smallBase / (onDemandRate - smallRate * stored));
+    const second = (largeFee - smallBase) / ((smallRate - largeRate) * stored);
+    const scale = Math.ceil(second * 1.28 / 1000) * 1000;
+    chart.style.setProperty('--small', first / scale * 100 + '%');
+    chart.style.setProperty('--large', second / scale * 100 + '%');
+    percent.value = slider.value + ' %';
+    slider.setAttribute('aria-valuetext', percent.value);
+    const firstTB = tb.format(first / 1000);
+    const secondTB = tb.format(second / 1000);
+    onDemand.textContent = '0,0–' + firstTB + ' TB';
+    small.textContent = firstTB + '–' + secondTB + ' TB';
+    large.textContent = 'Från ' + secondTB + ' TB';
+  }
+
+  slider.addEventListener('input', update);
+  update();
+
+  // The accordion measures its height when opened. Keep it in sync on reflow.
+  const panel = chart.closest('.panel');
+  if (panel && 'ResizeObserver' in window) {
+    new ResizeObserver(() => {
+      if (panel.previousElementSibling.getAttribute('aria-expanded') === 'true') {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    }).observe(chart);
+  }
+})();
+</script>

@@ -44,7 +44,7 @@ The price below covers Safespring's management of the control plane. Compute ins
 
 | Product ID            | Description                                      |   Per month |
 |-----------------------|--------------------------------------------------|------------:|
-| PAAS-man-controlplane | Managed control plane                           |    436,10 € |
+| PAAS-man-controlplane | Managed control plane                           |    434,63 € |
 | PAAS-controlplane     | Unmanaged control plane                         |      0,00 € |
 
 {{< distance >}}
@@ -56,40 +56,40 @@ Flavor is a pre-configured instance of a virtual machine with a specific combina
 {{< /ingress >}}
 
 ### Flavors with local NVMe disk
-Flavors with local NVMe storage combine 2–32 vCPUs and 4–64 GB RAM with 100–1,000 GB of local storage. Prices start at €0.06 per hour or €42.72 per 30 days.
+Flavors with local NVMe storage combine 2–32 vCPUs and 4–64 GB RAM with 100–1,000 GB of local storage. Prices start at €0.06 per hour or €42.58 per 30 days.
 
 | Product ID               | vCPU | RAM (GB) |           Local disc (GB) |                   Hourly |                 30 days |
 |--------------------------|:----:|:--------:|--------------------------:|-------------------------:|------------------------:|
-| FLAVOR-l2. c2 r4. 100    |   2  |     4    |                      100  |                  0,06 €  |                42,72 €  |
-| FLAVOR-l2. c2 r4. 500    |   2  |     4    |                      500  |                  0,11 €  |                78,32 €  |
-| FLAVOR-l2. c2 r4. 1000   |   2  |     4    |                    1 000  |                  0,17 €  |               122,82 €  |
-| FLAVOR-l2. c4 r8. 100    |   4  |     8    |                      100  |                  0,11 €  |                76,54 €  |
-| FLAVOR-l2. c4 r8. 500    |   4  |     8    |                      500  |                  0,16 €  |               112,14 €  |
-| FLAVOR-l2. c4 r8. 1000   |   4  |     8    |                    1 000  |                  0,22 €  |               156,64 €  |
-| FLAVOR-l2. c8 r16. 100   |   8  |    16    |                      100  |                  0,20 €  |               144,18 €  |
-| FLAVOR-l2. c8 r16. 500   |   8  |    16    |                      500  |                  0,25 €  |               179,78 €  |
-| FLAVOR-l2. c8 r16. 1000  |   8  |    16    |                    1 000  |                  0,31 €  |               224,28 €  |
-| FLAVOR-l2. c16 r32. 100  |  16  |    32    |                      100  |                  0,39 €  |               279,46 €  |
-| FLAVOR-l2. c16 r32. 500  |  16  |    32    |                      500  |                  0,44 €  |               315,06 €  |
-| FLAVOR-l2. c16 r32. 1000 |  16  |    32    |                    1 000  |                  0,50 €  |               359,56 €  |
-| FLAVOR-l2. c16 r64. 500  |  16  |    64    |                      500  |                  0,66 €  |               471,70 €  |
-| FLAVOR-l2. c32 r64.1000  |  32  |    64    |                    1 000  |                  0,88 €  |               630,12 €  |
+| FLAVOR-l2. c2 r4. 100    |   2  |     4    |                      100  |                  0,06 €  |                42,58 €  |
+| FLAVOR-l2. c2 r4. 500    |   2  |     4    |                      500  |                  0,11 €  |                78,06 €  |
+| FLAVOR-l2. c2 r4. 1000   |   2  |     4    |                    1 000  |                  0,17 €  |               122,41 €  |
+| FLAVOR-l2. c4 r8. 100    |   4  |     8    |                      100  |                  0,11 €  |                76,28 €  |
+| FLAVOR-l2. c4 r8. 500    |   4  |     8    |                      500  |                  0,16 €  |               111,76 €  |
+| FLAVOR-l2. c4 r8. 1000   |   4  |     8    |                    1 000  |                  0,22 €  |               156,11 €  |
+| FLAVOR-l2. c8 r16. 100   |   8  |    16    |                      100  |                  0,20 €  |               143,69 €  |
+| FLAVOR-l2. c8 r16. 500   |   8  |    16    |                      500  |                  0,25 €  |               179,17 €  |
+| FLAVOR-l2. c8 r16. 1000  |   8  |    16    |                    1 000  |                  0,31 €  |               223,52 €  |
+| FLAVOR-l2. c16 r32. 100  |  16  |    32    |                      100  |                  0,39 €  |               278,52 €  |
+| FLAVOR-l2. c16 r32. 500  |  16  |    32    |                      500  |                  0,44 €  |               314,00 €  |
+| FLAVOR-l2. c16 r32. 1000 |  16  |    32    |                    1 000  |                  0,50 €  |               358,35 €  |
+| FLAVOR-l2. c16 r64. 500  |  16  |    64    |                      500  |                  0,65 €  |               470,11 €  |
+| FLAVOR-l2. c32 r64.1000  |  32  |    64    |                    1 000  |                  0,87 €  |               628,00 €  |
 
 ### Flavors without local disk
 Safespring offers a range of cost-effective virtual machines with varying vCPUs and RAM. Central block storage can be purchased for the instances.
 
 | Product ID         | vCPU | RAM (GB) | Local disc (GB) |                  Hourly |                 30 days |
 |--------------------|:----:|:--------:|----------------:|------------------------:|------------------------:|
-| FLAVOR-b2. c1 r2   |   1  |     2    |        0        |                 0,02 €  |                16,91 €  |
-| FLAVOR-b2. c1 r4   |   1  |     4    |        0        |                 0,04 €  |                26,70 €  |
-| FLAVOR-b2. c2 r4   |   2  |     4    |        0        |                 0,05 €  |                33,82 €  |
-| FLAVOR-b2. c2 r8   |   2  |     8    |        0        |                 0,07 €  |                53,40 €  |
-| FLAVOR-b2 .c4 r8   |   4  |     8    |        0        |                 0,09 €  |                67,64 €  |
-| FLAVOR-b2. c4 r16  |   4  |    16    |        0        |                 0,15 €  |               106,80 €  |
-| FLAVOR-b2. c8 r16  |   8  |    16    |        0        |                 0,19 €  |               135,28 €  |
-| FLAVOR-b2. c8 r32  |   8  |    32    |        0        |                 0,30 €  |               213,60 €  |
-| FLAVOR-b2. c16 r32 |  16  |    32    |        0        |                 0,38 €  |               270,56 €  |
-| FLAVOR-b2. c16 r64 |  16  |    64    |        0        |                 0,59 €  |               427,20 €  |
+| FLAVOR-b2. c1 r2   |   1  |     2    |        0        |                 0,02 €  |                16,85 €  |
+| FLAVOR-b2. c1 r4   |   1  |     4    |        0        |                 0,04 €  |                26,61 €  |
+| FLAVOR-b2. c2 r4   |   2  |     4    |        0        |                 0,05 €  |                33,71 €  |
+| FLAVOR-b2. c2 r8   |   2  |     8    |        0        |                 0,07 €  |                53,22 €  |
+| FLAVOR-b2 .c4 r8   |   4  |     8    |        0        |                 0,09 €  |                67,41 €  |
+| FLAVOR-b2. c4 r16  |   4  |    16    |        0        |                 0,15 €  |               106,44 €  |
+| FLAVOR-b2. c8 r16  |   8  |    16    |        0        |                 0,19 €  |               134,82 €  |
+| FLAVOR-b2. c8 r32  |   8  |    32    |        0        |                 0,30 €  |               212,88 €  |
+| FLAVOR-b2. c16 r32 |  16  |    32    |        0        |                 0,37 €  |               269,65 €  |
+| FLAVOR-b2. c16 r64 |  16  |    64    |        0        |                 0,59 €  |               425,76 €  |
 
 
 ### GPU Flavors
@@ -97,23 +97,23 @@ GPU instances are designed for workloads that need compute acceleration, such as
 
 | Product ID               | vCPU | RAM (GB) | Local Disk (GB) | GPU  | Per Hour | Per 30 Days |
 |--------------------------|:----:|:--------:|----------------:|:----:|---------:|------------:|
-| FLAVOR-l2.c4r16.125.gA2  | 4    | 16       | 125             | A2   | 0,41 €   | 297,71 €    |
-| FLAVOR-l2.c8r32.250.gA2  | 8    | 32       | 250             | A2   | 0,58 €   | 415,63 €    |
-| FLAVOR-b2.c4r8.gA2       | 4    | 8        | 0               | A2   | 0,34 €   | 247,42 €    |
-| FLAVOR-b2.c8r16.gA2      | 8    | 16       | 0               | A2   | 0,44 €   | 315,06 €    |
+| FLAVOR-l2.c4r16.125.gA2  | 4    | 16       | 125             | A2   | 0,41 €   | 296,70 €    |
+| FLAVOR-l2.c8r32.250.gA2  | 8    | 32       | 250             | A2   | 0,58 €   | 414,23 €    |
+| FLAVOR-b2.c4r8.gA2       | 4    | 8        | 0               | A2   | 0,34 €   | 246,59 €    |
+| FLAVOR-b2.c8r16.gA2      | 8    | 16       | 0               | A2   | 0,44 €   | 314,00 €    |
 | FLAVOR-b2.c28.r176.1xh.100 | 28 | 176      | 0               | H100 | 2,77 €   | 1 995,11 €  |
-| FLAVOR-b2.c32.r192.gH100 | 32   | 192      | 0               | H100 NVL | 2,93 €   | 2 138,14 €  |
+| FLAVOR-b2.c32.r192.gH100 | 32   | 192      | 0               | H100 NVL | 2,92 €   | 2 130,93 €  |
 
 
 
 ### Central Block Storage
-Central block storage provides three copies of data spread out in a robust CEPH cluster. Get fast and reliable storage with Safespring from only €0.107 per GB per 30 days.
+Central block storage provides three copies of data spread out in a robust CEPH cluster. Get fast and reliable storage with Safespring from only €0.1064 per GB per 30 days.
 
 | Product ID      | Description               |        Hourly        |              30 days |
 |-----------------|---------------------------|:--------------------:|---------------------:|
-| VOLUME-large    | HDD-backed 3-replica Ceph |            0,0001 €  |            0,1068 €  |
-| VOLUME-fast     | SSD-backed 3-replica Ceph |            0,0004 €  |            0,3204 €  |
-<!--| VOLUME-snapshot | Snapshot of image         |            0,0001 €  |            0,1068 €  |-->
+| VOLUME-large    | HDD-backed 3-replica Ceph |            0,0001 €  |            0,1064 €  |
+| VOLUME-fast     | SSD-backed 3-replica Ceph |            0,0004 €  |            0,3193 €  |
+| VOLUME-snapshot | Snapshot of image         |            0,0001 €  |            0,1064 €  |
 
 {{< distance >}}
 
@@ -126,8 +126,8 @@ Safespring offers two tailored S3 products for different storage needs: S3-archi
 
 | Product ID | Description                                                  |      Per TB for 30 days |
 |------------|--------------------------------------------------------------|------------------------:|
-| S3-archive | Tailored for larger storage volumes over longer periods.     |                31,15 €  |
-| S3-storage | Tailored for applications that actively use the S3 protocol. |               44,50 €   |
+| S3-archive | Tailored for larger storage volumes over longer periods.     |                31,05 €  |
+| S3-storage | Tailored for applications that actively use the S3 protocol. |               44,35 €   |
 
 
 {{< distance >}}
@@ -173,8 +173,8 @@ Safespring Backup offers data reduction technology <sup>1</sup> in the service w
 | Product ID       |    Fixed monthly price |        Per GB / 30 days |
 |------------------|-----------------------:|------------------------:|
 | BAAS-on.demand <sup>2</sup> |                    N/A |                 0,22 €  |
-| BAAS-small <sup>3</sup>     |                 490 €  |                 0,16 €  |
-| BAAS-large <sup>4</sup>     |                 846 €  |                0,08 €   |
+| BAAS-small <sup>3</sup>     |                 488 €  |                 0,16 €  |
+| BAAS-large <sup>4</sup>     |                 843 €  |                0,08 €   |
 
 
 
@@ -189,22 +189,22 @@ Safespring offers IPv4 and IPv6 public IP addresses, data traffic (ingress and e
 
 | Product ID   |  Type                      | Description                                   | Billing per |         Monthly |
 |--------------|----------------------------|-----------------------------------------------|-------------|----------------:|
-| NET-publicv4 | IPv4                       | Public                                        | IP-address  |          2,23 € |
+| NET-publicv4 | IPv4                       | Public                                        | IP-address  |          2,22 € |
 | NET-publicv6 | IPv6                       | Public                                        | N/A         |          0,00 € |
 | NET-ingress  | Data transfer              |                                               | GB          |          0,00 € |
 | NET-egress   | Data transfer              |                                               | GB          |          0,00 € |
 | NET-mgn.slb  | Managed SLB                | Load balancers that require their own servers | Instance    | Request a quote |
-<!--| NET-rdns     | Reverse DNS names          |                                               | N/A         |          0,00 € |
-| NET-byoip    | Bring your own IP prefixes |                                               | N/A         |          0,00 € |-->
+| NET-rdns     | Reverse DNS names          |                                               | N/A         |          0,00 € |
+| NET-byoip    | Bring your own IP prefixes |                                               | N/A         |          0,00 € |
 
 ### Software and Licenses
 Maximize your infrastructure with software optimized to run on Safespring's platform.
 
 | Product ID        | Description                     | Billing per |         Monthly |
 |-------------------|---------------------------------|-------------|----------------:|
-| SW-win.ser.2022   | Microsoft Windows Server        | vCPU        |         15,58 € |
-| SW-ms.sql.ser     | Microsoft SQL Server standard   | vCPU        |        109,38 € |
-| SW-ms.sql.ser.ent | Microsoft SQL Server Enterprise | vCPU        |        424,17 € |
+| SW-win.ser.2022   | Microsoft Windows Server        | vCPU        |         15,52 € |
+| SW-ms.sql.ser     | Microsoft SQL Server standard   | vCPU        |        109,01 € |
+| SW-ms.sql.ser.ent | Microsoft SQL Server Enterprise | vCPU        |        422,74 € |
 
 ### Platform services
 
@@ -220,9 +220,9 @@ The prices below are for Elasticsearch, Redis and NATS, separately from CCX Clou
 
 | Product ID               | Description           | From per hour |
 |--------------------------|-----------------------|--------------:|
-| PAAS-man.elasticsearch   | Managed Elasticsearch |        €0.18  |
-| PAAS-man.redis           | Managed Redis         |        €0.18  |
-| PAAS-man.nats            | Managed NATS          |        €0.18  |
+| PAAS-man.elasticsearch   | Managed Elasticsearch |       0,18 €  |
+| PAAS-man.redis           | Managed Redis         |       0,18 €  |
+| PAAS-man.nats            | Managed NATS          |       0,18 €  |
 
 ## Support and Consulting Services
 
@@ -237,16 +237,16 @@ We offer various levels of support for cloud infrastructure. In addition, we off
 | SUPPORT-premium  | Dedicated Service Manager with quarterly operations meetings | Hour         |                  Request a quote |
 
 ### Consulting Services
-Access our experienced consultants and project managers to optimize your cloud infrastructure at competitive prices, with junior experts starting at €100.43 per hour and senior experts reaching up to €122.38 per hour.
+Access our experienced consultants and project managers to optimize your cloud infrastructure at competitive prices, with junior experts starting at €99.96 per hour and senior experts reaching up to €121.87 per hour.
 
-| Product ID       | Description                                                       | Billing per |  Monthly |
+| Product ID       | Description                                                       | Billing per |    Price |
 |------------------|-------------------------------------------------------------------|-------------|---------:|
-| PS-consult.jun   | Cloud Infrastructure Consultant, junior expertise level           | Hour        | 100,30 € |
-| PS-consult.sen   | Cloud infrastructure Consultant, senior expertise level           | Hour        | 122,29 € |
-| PS-cloudarch.jun | Cloud Infrastructure Architect Consultant, junior expertise level | Hour        | 113,65 € |
-| PS-cloudarch.sen | Cloud Infrastructure Architect Consultant, senior expertise level | Hour        | 122,29 € |
-| PS-pm.jun        | Project Manager, junior expertise level                           | Hour        | 101,37 € |
-| PS-pm.sen        | Project Manager, senior expertise level                           | Hour        | 122,29 € |
+| PS-consult.jun   | Cloud Infrastructure Consultant, junior expertise level           | Hour        |  99,96 € |
+| PS-consult.sen   | Cloud infrastructure Consultant, senior expertise level           | Hour        | 121,87 € |
+| PS-cloudarch.jun | Cloud Infrastructure Architect Consultant, junior expertise level | Hour        | 113,27 € |
+| PS-cloudarch.sen | Cloud Infrastructure Architect Consultant, senior expertise level | Hour        | 121,87 € |
+| PS-pm.jun        | Project Manager, junior expertise level                           | Hour        | 101,03 € |
+| PS-pm.sen        | Project Manager, senior expertise level                           | Hour        | 121,87 € |
 
 ___
 
@@ -254,6 +254,6 @@ Notes
 
 1. Deduplication is a data reduction done in the service. Depending on the data, it usually varies between 45% -90%
 2. The price is per protected GB on the client.
-3. The price is per GB stored in the service after deduplication and compression.
-4. The price is per GB stored in the service after deduplication and compression. The service includes 1000 GB in the fixed monthly price.
-5. The support fee is charged at 3 % of the total volume with a minimum fee of 150 EUR per month.
+3. The price is per GB stored in the service after deduplication and compression. The fixed monthly price includes 1,000 GB.
+4. The price is per GB stored in the service after deduplication and compression.
+5. The support fee is charged at 3 % of the total volume with a minimum fee of 133.05 EUR per month.

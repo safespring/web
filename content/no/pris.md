@@ -190,8 +190,8 @@ Safespring tilbyr IPv4 og IPv6 offentlige IP-adresser, datatrafikk (innkommende 
 | NET-ingress  | Datatrafikk                |                                       | GB             |   0,00 kr |
 | NET-egress   | Datatrafikk                |                                       | GB             |   0,00 kr |
 | NET-mgn.slb  | Managed SLB                | Lastbalansere som krever egne servere | Instans        |    Tilbud |
-<!--| NET-rdns     | Reverse DNS names          |                                       | N/A            |   0,00 kr |
-| NET-byoip    | Bring your own IP prefixes |                                       | N/A            |   0,00 kr |-->
+| NET-rdns     | Reverse DNS names          |                                       | N/A            |   0,00 kr |
+| NET-byoip    | Bring your own IP prefixes |                                       | N/A            |   0,00 kr |
 
 ### Programvare og Lisenser
 Maksimer infrastrukturen din med programvare som kjører optimalt på Safesprings plattform.

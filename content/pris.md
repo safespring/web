@@ -133,32 +133,10 @@ Safespring erbjuder tre olika backuplösningar. Priserna per GB börjar så låg
 
 Safespring Backup erbjuder datareduktionsteknik <sup>1</sup> i tjänsten som vanligtvis minskar datamängden mellan 45%-90%. Priset är fastställt per skyddad GB på klienten och per lagrad GB i tjänsten efter deduplicering och komprimering. Dessutom ingår 1 TB i det fasta månadspriset för BAAS-small.
 
-{{% accordion title="Vilken plan är bäst?" %}}
+{{< accordion title="Vilken plan är bäst?" id="backup-planer" >}}
+  {{< backup-intervall >}}
+{{< /accordion >}}
 
-<table class="width100" style="margin-bottom:40px;">
-    <thead>
-        <tr>
-            <th>Data Usage (GB)</th>
-            <th>Most Cost-effective Service</th>
-        </tr>
-    </thead>
-    <tbody>
-    <tr>
-        <td>0 - 5 000</td>
-        <td>Backup on Demand</td>
-    </tr>
-    <tr>
-        <td>5 001 - 7 000</td>
-        <td>Backup Small</td>
-    </tr>
-    <tr>
-        <td>7 001</td>
-        <td>Backup Large</td>
-    </tr>
-</tbody>
-</table>
-
-{{% /accordion %}}
 {{< accordion-script >}}
 
 | Produkt ID       | Fast månadspris        | Per GB i 30 dagar |
