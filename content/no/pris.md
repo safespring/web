@@ -98,6 +98,7 @@ GPU-instanser er beregnet for arbeidslaster som trenger beregningsakselerasjon, 
 | FLAVOR-l2.c8r32.250.gA2  | 8    | 32       |             250 | A2   | 6,49 kr  | 4 670 kr     |
 | FLAVOR-b2.c4r8.gA2       | 4    | 8        |               0 | A2   | 3,86 kr  | 2 780 kr     |
 | FLAVOR-b2.c8r16.gA2      | 8    | 16       |               0 | A2   | 4,92 kr  | 3 540 kr     |
+| FLAVOR-b2.c28.r176.1xh.100 | 28 | 176      |               0 | H100 | 31,24 kr | 22 493 kr    |
 | FLAVOR-b2.c32.r192.gH100 | 32   | 192      |               0 | H100 NVL | 32,91 kr | 24 024 kr    |
 
 
@@ -189,8 +190,8 @@ Safespring tilbyr IPv4 og IPv6 offentlige IP-adresser, datatrafikk (innkommende 
 | NET-ingress  | Datatrafikk                |                                       | GB             |   0,00 kr |
 | NET-egress   | Datatrafikk                |                                       | GB             |   0,00 kr |
 | NET-mgn.slb  | Managed SLB                | Lastbalansere som krever egne servere | Instans        |    Tilbud |
-<!--| NET-rdns     | Reverse DNS names          |                                       | N/A            |   0,00 kr |
-| NET-byoip    | Bring your own IP prefixes |                                       | N/A            |   0,00 kr |-->
+| NET-rdns     | Reverse DNS names          |                                       | N/A            |   0,00 kr |
+| NET-byoip    | Bring your own IP prefixes |                                       | N/A            |   0,00 kr |
 
 ### Programvare og Lisenser
 Maksimer infrastrukturen din med programvare som kjører optimalt på Safesprings plattform.

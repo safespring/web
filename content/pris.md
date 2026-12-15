@@ -97,6 +97,7 @@ GPU-instanser är avsedda för arbetslaster som behöver beräkningsacceleration
 | FLAVOR-l2.c8r32.250.gA2  | 8    | 32       |             250 | A2    | 6,49 kr   | 4 670 kr     |
 | FLAVOR-b2.c4r8.gA2       | 4    | 8        |               0 | A2    | 3,86 kr   | 2 780 kr     |
 | FLAVOR-b2.c8r16.gA2      | 8    | 16       |               0 | A2    | 4,92 kr   | 3 540 kr     |
+| FLAVOR-b2.c28.r176.1xh.100 | 28 | 176      |               0 | H100  | 31,24 kr  | 22 493 kr    |
 | FLAVOR-b2.c32.r192.gH100 | 32   | 192      |               0 | H100 NVL | 32,91 kr  | 24 024 kr    |
 
 
@@ -132,32 +133,10 @@ Safespring erbjuder tre olika backuplösningar. Priserna per GB börjar så låg
 
 Safespring Backup erbjuder datareduktionsteknik <sup>1</sup> i tjänsten som vanligtvis minskar datamängden mellan 45%-90%. Priset är fastställt per skyddad GB på klienten och per lagrad GB i tjänsten efter deduplicering och komprimering. Dessutom ingår 1 TB i det fasta månadspriset för BAAS-small.
 
-{{% accordion title="Vilken plan är bäst?" %}}
+{{< accordion title="Vilken plan är bäst?" id="backup-planer" >}}
+  {{< backup-intervall >}}
+{{< /accordion >}}
 
-<table class="width100" style="margin-bottom:40px;">
-    <thead>
-        <tr>
-            <th>Data Usage (GB)</th>
-            <th>Most Cost-effective Service</th>
-        </tr>
-    </thead>
-    <tbody>
-    <tr>
-        <td>0 - 5 000</td>
-        <td>Backup on Demand</td>
-    </tr>
-    <tr>
-        <td>5 001 - 7 000</td>
-        <td>Backup Small</td>
-    </tr>
-    <tr>
-        <td>7 001</td>
-        <td>Backup Large</td>
-    </tr>
-</tbody>
-</table>
-
-{{% /accordion %}}
 {{< accordion-script >}}
 
 | Produkt ID       | Fast månadspris        | Per GB i 30 dagar |
