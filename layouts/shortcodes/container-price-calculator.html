@@ -4,42 +4,24 @@
 {{- $script := resources.Get "js/container-price-calculator.js" | fingerprint -}}
 <link rel="stylesheet" href="{{ $style.RelPermalink }}">
 <section class="container-calculator" lang="{{ $t.ui.locale }}" data-strings="{{ $t.ui | jsonify }}" id="price-calculator" aria-labelledby="{{ $t.headingId }}">
-  {{ partial "container-calculator-preview.html" . }}
   <h2 id="{{ $t.headingId }}">{{ $t.heading }}</h2>
   <p>{{ $t.intro }}</p>
   <noscript>{{ $t.noScript }} <a href="#get-started">{{ $t.ask }}</a>.</noscript>
 
   <div class="kc-panel" hidden>
     <div class="kc-summary">
-      <div class="kc-amount">
-        <div role="status" aria-atomic="true">
-          <h3>{{ $t.monthly }}</h3>
-          <div class="kc-price"><strong data-total></strong> SEK{{ $t.ui.month }}</div>
-          <span class="kc-rate"><span data-hourly></span> · {{ $t.vat }}</span>
-        </div>
-        <svg class="kc-chart" viewBox="0 0 100 100" aria-hidden="true">
-          <g fill="none" stroke-width="10" transform="rotate(-90 50 50)">
-            <circle cx="50" cy="50" r="44" pathLength="100" stroke="var(--storage)"/>
-            <circle cx="50" cy="50" r="44" pathLength="100" stroke="var(--workers)" data-nodes-share="true"/>
-            <circle cx="50" cy="50" r="44" pathLength="100" stroke="var(--control)" data-cp-share="true"/>
-          </g>
-          <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round">
-            <path id="kc-cube" d="M50 28l11 6v12l-11 6-11-6V34z M39 34l11 6 11-6 M50 40v12"/>
-            <use href="#kc-cube" x="-13" y="21"/>
-            <use href="#kc-cube" x="13" y="21"/>
-          </g>
-        </svg>
+      <div role="status" aria-atomic="true">
+        <h3>{{ $t.monthly }}</h3>
+        <div class="kc-price"><strong data-total></strong> SEK{{ $t.ui.month }}</div>
+        <span>{{ $t.ui.included }}</span>
       </div>
-      <dl>
-        <div><dt>{{ $t.ui.control }}</dt><dd data-cp-total></dd></div>
-        <div><dt>{{ $t.ui.workers }}</dt><dd data-worker-total></dd></div>
-        <div><dt>{{ $t.storage }}</dt><dd data-storage-total></dd></div>
-      </dl>
+      <svg class="kc-visual" viewBox="0 0 360 180" fill="#134769" role="img"></svg>
     </div>
 
     <div class="kc-form">
       <section class="kc-group" aria-labelledby="kc-cp">
-        <h3 id="kc-cp">{{ $t.ui.control }}</h3>
+        <h3 id="kc-cp">{{ $t.ui.controlNodes }}</h3>
+        <span class="kc-subtotal" data-cp-total data-period="{{ $t.ui.month }}"></span>
         <div class="kc-row">
           <div class="kc-options" role="radiogroup" aria-label="{{ $t.ui.controlNodes }}">
             <label><input type="radio" name="container-cp-nodes" value="3"><span>3 {{ $t.nodes }}</span></label>
@@ -53,7 +35,8 @@
       </section>
 
       <section class="kc-group" aria-labelledby="kc-workers">
-        <h3 id="kc-workers">{{ $t.ui.workers }} <small>{{ $t.limit }}</small></h3>
+        <h3 id="kc-workers">{{ $t.ui.workers }}</h3>
+        <span class="kc-subtotal" data-worker-total data-period="{{ $t.ui.month }}"></span>
         <div>
           <div data-worker-list></div>
           <template data-worker-template>
@@ -72,11 +55,13 @@
           </template>
           {{/* Multiple worker instance types have not launched yet. */}}
           <button class="kc-add" type="button" data-add-worker hidden><span aria-hidden="true">+</span> {{ $t.add }}</button>
+          <small>{{ $t.limit }}</small>
         </div>
       </section>
 
       <section class="kc-group" aria-labelledby="kc-storage">
         <h3 id="kc-storage">{{ $t.central }}</h3>
+        <span class="kc-subtotal" data-storage-total data-period="{{ $t.ui.month }}"></span>
         <div>
           <div class="kc-options" role="radiogroup" aria-label="{{ $t.central }}">
             <label><input type="radio" name="container-storage-type" value="none"><span>{{ $t.noExtra }}</span></label>
@@ -97,7 +82,7 @@
 
       <div class="kc-footer">
         <button type="button" class="kc-explain" aria-expanded="false" aria-controls="kc-method">{{ $t.how }}</button>
-        <a class="kc-action" href="#get-started" data-calculator-cta="{{ $t.talk }}">{{ $t.talk }} <span aria-hidden="true">→</span></a>
+        <a class="button" href="#get-started" data-calculator-cta="{{ $t.talk }}">{{ $t.talk }}</a>
         <div id="kc-method" hidden>
           <p>{{ printf $t.method "<span data-fee></span>" "<span data-cp-cost></span>" "<span data-disk-cost></span>" "<span data-disk-size></span>" | safeHTML }}</p>
           <p>{{ $t.details }}</p>
