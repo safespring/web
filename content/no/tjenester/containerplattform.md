@@ -86,6 +86,12 @@ Hvis du vil forstå tjenesten mer teknisk, er dette de mest nyttige neste lesnin
 
 {{< distance >}}
 
+{{< container-price-calculator >}}
+
+{{< distance >}}
+
+<div id="get-started"></div>
+
 ## Snakk med oss om deres behov
 
 {{% custom-card image="/img/card/safespring-fredric.webp" cardtitle="Kontakt oss" alt="Fredric Wallsten på Safespring" %}}

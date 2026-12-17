@@ -1,0 +1,4 @@
+{{- $styles := resources.Get "css/container-calculator-preview.css" | fingerprint -}}
+{{- $script := resources.Get "js/container-calculator-preview.js" | fingerprint -}}
+<link rel="stylesheet" href="{{ $styles.RelPermalink }}">
+<script defer src="{{ $script.RelPermalink }}"></script>

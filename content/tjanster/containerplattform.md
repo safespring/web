@@ -154,10 +154,6 @@ När du vill validera arkitektur, ansvarsfördelning och driftmodell är det hä
 
 {{< distance >}}
 
-## Räkna på en ungefärlig månadskostnad
-
-Använd kalkylatorn för att uppskatta kostnaden för kontrollplan, worker-noder och central blocklagring. Den är tänkt som en snabb fingervisning inför teknisk och kommersiell utvärdering.
-
 {{< container-price-calculator >}}
 
 {{< distance >}}
