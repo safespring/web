@@ -52,6 +52,8 @@ Vi använde Coriolis för att kopiera Windows-serverns diskar från VMware till 
 
 De två miljöerna låg i separata nät. Vi kopplade ihop dem tillfälligt med en krypterad förbindelse via NetBird. Eftersom NetBird-noden i det externa datacentret startade anslutningen behövde vi inte öppna brandväggen för nya inkommande anslutningar från internet.
 
+{{< diagram-zoom src="/img/graphics/vmware-to-openstack.png" title="Från VMware till Safespring Compute" alt="Windows-servern i VMware visas till vänster och NetBird i mitten. Till höger visas Coriolis och den nya KVM-servern hos Safespring." >}}
+
 ## Fyra saker att ordna före flytten
 
 Gå igenom listan i god tid tillsammans med den som sköter er VMware-miljö.

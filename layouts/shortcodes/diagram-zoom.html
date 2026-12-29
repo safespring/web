@@ -1,0 +1,103 @@
+{{- $src := .Get "src" -}}
+{{- $alt := .Get "alt" -}}
+{{- $image := imageConfig (printf "static%s" $src) -}}
+<style>
+  .diagram-zoom { margin: 1.5rem 0; color: var(--main-color); font: 500 15px/1.5 var(--mon-font); }
+  .diagram-zoom > a { display: block; color: inherit; text-align: center; cursor: zoom-in; text-decoration: none; }
+  .diagram-zoom > a img { display: block; width: 100%; background: var(--cloud-blue-color); border-radius: 8px; }
+  .diagram-zoom > a span { display: inline-block; padding: 10px 0; }
+  .diagram-zoom > a:hover span { text-decoration: underline; }
+  .diagram-zoom i { margin-right: 4px; }
+  .diagram-zoom dialog { width: 96vw; max-width: 96vw; height: 92vh; height: clamp(70dvh, calc(36.53vw + 56px), 94dvh); padding: 0; margin: auto;
+    border: 0; border-radius: 10px; color: inherit; background: var(--cloud-blue-color); }
+  .diagram-zoom dialog:not([open]) { display: none; }
+  .diagram-zoom dialog[open] { display: flex; flex-direction: column; }
+  .diagram-zoom dialog::backdrop { background: rgb(8 29 44 / 78%); }
+  html:has(.diagram-zoom dialog[open]) { overflow: hidden; }
+  .diagram-zoom form { display: flex; align-items: center; gap: 6px; box-sizing: border-box;
+    width: 100%; margin: 0; padding: 6px 12px; background: white; }
+  .diagram-zoom button { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; height: 44px;
+    background: transparent; padding: 0 8px; color: inherit; border: 0; border-radius: 6px; transform: none; font: 600 14px var(--mon-font); text-transform: none; letter-spacing: normal; }
+  .diagram-zoom button:last-child { margin-left: auto; gap: 6px; }
+  .diagram-zoom button[data-out], .diagram-zoom button[data-in], .diagram-zoom button span { font-size: 24px; }
+  .diagram-zoom button:disabled:hover { color: inherit !important; }
+  .diagram-zoom button:disabled { opacity: .4; cursor: default; }
+  .diagram-zoom button:enabled:hover { background: var(--main-color); }
+  @media (max-width: 370px) {
+    .diagram-zoom form { gap: 0; padding: 4px; }
+    .diagram-zoom button { padding: 0 4px; font-size: 13px; }
+  }
+  .diagram-zoom :focus-visible { outline: 2px solid var(--main-color); outline-offset: -2px; }
+  .diagram-zoom dialog > div { min-height: 0; flex: 1; display: flex; overflow: auto; overscroll-behavior: contain; }
+  .diagram-zoom dialog img { width: 100%; flex: none; max-width: none; margin: auto; height: auto; cursor: zoom-in; }
+</style>
+<figure class="diagram-zoom">
+  <a href="{{ $src }}" target="_blank" rel="noopener">
+    <img src="{{ $src }}" alt="{{ $alt }}" width="{{ $image.Width }}" height="{{ $image.Height }}" loading="lazy">
+    <span><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Förstora arkitekturbilden</span>
+  </a>
+  <dialog aria-label="{{ .Get "title" }}">
+    <form method="dialog">
+      <button type="button" data-out aria-label="Zooma ut" title="Zooma ut">−</button>
+      <button type="button" data-in aria-label="Zooma in" title="Zooma in">+</button>
+      <button type="button" data-fit>Visa hela bilden</button>
+      <button autofocus>Stäng <span aria-hidden="true">×</span></button>
+    </form>
+    <div tabindex="0" role="region" aria-label="{{ .Get "title" }}">
+      <img src="{{ $src }}" alt="{{ $alt }}" width="{{ $image.Width }}" height="{{ $image.Height }}" loading="lazy">
+    </div>
+  </dialog>
+<script>
+(() => {
+  const figure = document.currentScript.closest('figure');
+  const dialog = figure.querySelector('dialog');
+  if (!dialog.showModal) return;
+
+  const link = figure.querySelector('a');
+  const view = dialog.querySelector('div');
+  const image = view.querySelector('img');
+  const plus = dialog.querySelector('[data-in]');
+  const minus = dialog.querySelector('[data-out]');
+  const ratio = {{ $image.Width }} / {{ $image.Height }};
+  const full = {{ $image.Width }};
+  let width = 0;
+
+  function zoom(next, x = view.clientWidth / 2, y = view.clientHeight / 2) {
+    const fit = Math.min(view.clientWidth, view.clientHeight * ratio);
+    const old = image.getBoundingClientRect();
+    const frame = view.getBoundingClientRect();
+    const u = (frame.left + x - old.left) / old.width;
+    const v = (frame.top + y - old.top) / old.height;
+    width = Math.min(full, Math.max(fit, next));
+    image.style.width = width + 'px';
+    view.scrollLeft = u * width - x;
+    view.scrollTop = v * width / ratio - y;
+    minus.disabled = width <= fit;
+    plus.disabled = width >= full;
+    image.style.cursor = plus.disabled ? 'zoom-out' : 'zoom-in';
+  }
+
+  function openView() {
+    // Use the available height on narrow screens so the first column opens enlarged.
+    zoom(view.clientWidth < 1000 ? Math.max(1300, view.clientHeight * ratio) : 0);
+    view.scrollTo(0, 0);
+  }
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    dialog.showModal();
+    openView();
+  });
+  plus.onclick = () => zoom(width * 2);
+  minus.onclick = () => zoom(width / 2);
+  dialog.querySelector('[data-fit]').onclick = () => zoom(0);
+  image.onclick = event => {
+    const box = view.getBoundingClientRect();
+    zoom(plus.disabled ? 0 : width * 2, event.clientX - box.left, event.clientY - box.top);
+  };
+  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+  window.addEventListener('resize', () => { if (dialog.open) zoom(width); });
+})();
+</script>
+</figure>
