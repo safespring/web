@@ -47,3 +47,20 @@ chapters:
     time: 356
     timeFormatted: "5:56"
 ---
+
+Vi använde Coriolis för att kopiera Windows-serverns diskar från VMware till Safespring Compute. Det krävde ingen agent på Windows-servern.
+
+De två miljöerna låg i separata nät. Vi kopplade ihop dem tillfälligt med en krypterad förbindelse via NetBird. Eftersom NetBird-noden i det externa datacentret startade anslutningen behövde vi inte öppna brandväggen för nya inkommande anslutningar från internet.
+
+## Fyra saker att ordna före flytten
+
+Gå igenom listan i god tid tillsammans med den som sköter er VMware-miljö.
+
+- **Servicekonto.** Kontot i vSphere eller ESXi behöver läsbehörighet till inventariet, datalagren och diskarna. Det ska också kunna skapa och ta bort ögonblicksbilder (snapshots).
+- **Changed Block Tracking.** Aktivera funktionen på diskarna. Efter den första kopieringen behöver Coriolis då bara överföra de block som har ändrats.
+- **Nätverksåtkomst.** Kontrollera att det går att slå upp ESXi-värdens namn och nå både API:et och dataporten från Safespring via NetBird.
+- **Tid för övergången.** Kom överens om när ni kan stänga av Windows-servern i VMware och starta den i Safespring Compute.
+
+## Så kontrollerade vi databasen
+
+Vi körde SQL Servers konsistenskontroll (`DBCC CHECKDB`) före och efter flytten. Båda körningarna gick igenom utan anmärkning. Vi jämförde också antalet rader i varje tabell i databasen AdventureWorks. Antalet stämde i alla 72 tabeller, med totalt 1 160 837 rader.
